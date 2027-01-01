@@ -1,6 +1,6 @@
 # Missing Transcripts — PISV Talks पराङ्कुशाचार्य-वैदिक-शोध-संस्था
 
-Videos/episodes lacking reliable YouTube transcripts (**1255** missing out of **1255** total; **0** archived).
+Videos/episodes lacking reliable YouTube transcripts (**1198** missing out of **1255** total; **57** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/@parankushacharinstituteofvedic
@@ -10,310 +10,254 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 | Reason | Count |
 |---|---:|
-| Not fetched | 1255 |
+| Garbled / hallucinated ASR | 4 |
+| Misdetected caption language | 231 |
+| Not fetched | 955 |
+| Transcripts disabled on YouTube | 8 |
 
-## Not fetched (1255)
+## Garbled / hallucinated ASR (4)
 
-- [ ] `wYW3hpWHzO8` | - | - | [Kuñjararañjanam - कुञ्जररञ्जनम् - (Sadas) - Dr. P. Sogathur Dr. P. Ramanujachar Swami.](https://www.youtube.com/watch?v=wYW3hpWHzO8) — Raw caption JSON not fetched
-- [ ] `zvAdiMM8GTk` | - | - | [Thiruvaimozhi  4th Pāttu @Andavan Ashramam -  Sogathur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=zvAdiMM8GTk) — Raw caption JSON not fetched
-- [ ] `f4eYYhh7pxE` | - | - | [Smt. Perundevi - Sampradaya Sadas 2.1](https://www.youtube.com/watch?v=f4eYYhh7pxE) — Raw caption JSON not fetched
-- [ ] `IEtbl3RuscU` | - | - | [Sri. Salem Badri - Sampradaya Sadas 1.1](https://www.youtube.com/watch?v=IEtbl3RuscU) — Raw caption JSON not fetched
-- [ ] `P0QUFQZfR2k` | - | - | [Sri. Sundararaman - Sampradaya Sadas 1.1](https://www.youtube.com/watch?v=P0QUFQZfR2k) — Raw caption JSON not fetched
-- [ ] `-EB-N0Ae7Bw` | - | - | [Chi.Malolan - Sampradaya Sadas 1.1](https://www.youtube.com/watch?v=-EB-N0Ae7Bw) — Raw caption JSON not fetched
-- [ ] `XjHzIp2EGyI` | - | - | [Sri. Rangarajan Swami - Sampradaya Sadas 1.1](https://www.youtube.com/watch?v=XjHzIp2EGyI) — Raw caption JSON not fetched
-- [ ] `sWGbtuK6kA4` | - | - | [Swami's Anugraha Bhashanam Sampradaya Sadas 1.1](https://www.youtube.com/watch?v=sWGbtuK6kA4) — Raw caption JSON not fetched
-- [ ] `yRXDXdX4Rw0` | - | - | [Śāstrīya Niyamanādhikāram Kārikā & Ślokārtha - Upanyasam by U.Ve.Sohattūr Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=yRXDXdX4Rw0) — Raw caption JSON not fetched
-- [ ] `1pTxuJfvv48` | - | - | [Manuscripts, Textual traditions and the transmission of Indic Knowledge - Dr. P. Ramanujan @Melkote](https://www.youtube.com/watch?v=1pTxuJfvv48) — Raw caption JSON not fetched
-- [ ] `K2U_1XAV1E8` | - | - | [Anugrahabhāṣaṇam @ Ādivan Śaṭakopa Swami's Bṛndāvanam - U. Ve. Sogathur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=K2U_1XAV1E8) — Raw caption JSON not fetched
-- [ ] `sDAQZhAwkGU` | - | - | [The Significance of Somayaga - U. Ve. Sohathur Dr. P. Ramanujachar Swami - Sep 30, 2026](https://www.youtube.com/watch?v=sDAQZhAwkGU) — Raw caption JSON not fetched
-- [ ] `AoUidToqsbc` | - | - | [“Aruna Ketuka Cayana: A Significant Srauta Homa”](https://www.youtube.com/watch?v=AoUidToqsbc) — Raw caption JSON not fetched
-- [ ] `MNQLbIgmy2M` | - | - | [6.श्रीतत्वम् from Srimad Azhagiyasingar's श्री तत्वदीपिका - Sri.U.Ve.Raghunathachar Swami](https://www.youtube.com/watch?v=MNQLbIgmy2M) — Raw caption JSON not fetched
-- [ ] `NXzL7N03_p4` | - | - | [5.श्रीतत्वम् from Srimad Azhagiyasingar's श्री तत्वदीपिका - U. Ve. Sogathur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=NXzL7N03_p4) — Raw caption JSON not fetched
-- [ ] `ayABIsLvHLc` | - | - | [4.श्रीतत्वम् from Srimad Azhagiyasingar's श्री तत्वदीपिका - U. Ve. Sogathur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=ayABIsLvHLc) — Raw caption JSON not fetched
-- [ ] `aVjcw3dChYk` | - | - | [3.श्रीतत्वम् from Srimad Azhagiyasingar's श्री तत्वदीपिका - U. Ve. Sogathur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=aVjcw3dChYk) — Raw caption JSON not fetched
-- [ ] `x_smogvuIwg` | - | - | [2.श्रीतत्वम् from Srimad Azhagiyasingar's श्री तत्वदीपिका - U. Ve. Sogathur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=x_smogvuIwg) — Raw caption JSON not fetched
-- [ ] `j2x5OV0en_o` | - | - | [1.श्रीतत्वम् from Srimad Azhagiyasingar's श्री तत्वदीपिका - U. Ve. Sogathur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=j2x5OV0en_o) — Raw caption JSON not fetched
-- [ ] `i5CUXuqcBiQ` | - | - | [Krishna Yajur Veda Books Release ( in Kannada) -  Talk by U.Ve.Sogathur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=i5CUXuqcBiQ) — Raw caption JSON not fetched
-- [ ] `z7BrfOu0rcU` | - | - | [Mukkur Azhagiya Singar Mahima - Sogathur U.Ve.Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=z7BrfOu0rcU) — Raw caption JSON not fetched
-- [ ] `JycD_jVlz_Q` | - | - | [शास्त्रीयनियमनाधिकारम् - Śāstrīyaniyamanādhikāram - U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=JycD_jVlz_Q) — Raw caption JSON not fetched
-- [ ] `rkZdZRqe22g` | - | - | [Adani Global Indology Conclave Life Time Achievement (Award by Adani to Dr P  Ramanujachar Swami)](https://www.youtube.com/watch?v=rkZdZRqe22g) — Raw caption JSON not fetched
-- [ ] `xfLMfnGl7CA` | - | - | [101st Tirunakshatram of Mahāmahōpādhyāya Tirumalai ChaturvedaSatakratu Sri U.Ve. Varadāchār Swāmi](https://www.youtube.com/watch?v=xfLMfnGl7CA) — Raw caption JSON not fetched
-- [ ] `_XOJ45jTzS4` | - | - | [38 இரண்டாம் திருவந்தாதி (Iraṇḍām Tiruvandādi)](https://www.youtube.com/watch?v=_XOJ45jTzS4) — Raw caption JSON not fetched
-- [ ] `RK4GhYUgVrQ` | - | - | [47 Ramanuja Noothandadhi](https://www.youtube.com/watch?v=RK4GhYUgVrQ) — Raw caption JSON not fetched
-- [ ] `OeYmD4b9BVQ` | - | - | [39 மூன்றாம் திருவந்தாதி (Mūṉṟām Tiruvandādi)](https://www.youtube.com/watch?v=OeYmD4b9BVQ) — Raw caption JSON not fetched
-- [ ] `wZAeIAxwO-M` | - | - | [37 முதல் திருவந்தாதி (Mudal Tiruvandādi)](https://www.youtube.com/watch?v=wZAeIAxwO-M) — Raw caption JSON not fetched
-- [ ] `X57S1XmJjto` | - | - | [12 அமலனாதிபிரான் (Amalaṉādipirāṉ)](https://www.youtube.com/watch?v=X57S1XmJjto) — Raw caption JSON not fetched
-- [ ] `wqJ0oD3A9eo` | - | - | [40 நான்முகன் திருவந்தாதி (Nāṉmugaṉ Tiruvandādi)](https://www.youtube.com/watch?v=wqJ0oD3A9eo) — Raw caption JSON not fetched
-- [ ] `8dhK9k4AT8o` | - | - | [09 திருச்சந்தவிருத்தம் (Tiruccandaviruttam)](https://www.youtube.com/watch?v=8dhK9k4AT8o) — Raw caption JSON not fetched
-- [ ] `M7fc6RirABY` | - | - | [11 திருப்பள்ளியெழுச்சி (Tiruppaḷḷiyeẕucci)](https://www.youtube.com/watch?v=M7fc6RirABY) — Raw caption JSON not fetched
-- [ ] `4hd9U5Yifzc` | - | - | [43 பெரிய திருவந்தாதி (Periya Tiruvandādi)](https://www.youtube.com/watch?v=4hd9U5Yifzc) — Raw caption JSON not fetched
-- [ ] `50PWqXsBlvU` | - | - | [42 திருவாசிரியம் (Tiruvāsiriyam)](https://www.youtube.com/watch?v=50PWqXsBlvU) — Raw caption JSON not fetched
-- [ ] `5Qs6s6Prwhg` | - | - | [10 திருமாலை (Tirumālai)](https://www.youtube.com/watch?v=5Qs6s6Prwhg) — Raw caption JSON not fetched
-- [ ] `0wDQSP_M9Lw` | - | - | [24 பெரிய திருமொழி (Periya Tirumoẕi) பதினோராம் பத்து (Eleventh Centum)](https://www.youtube.com/watch?v=0wDQSP_M9Lw) — Raw caption JSON not fetched
-- [ ] `er56vxLGjtQ` | - | - | [23 பெரிய திருமொழி (Periya Tirumoẕi) | பத்தாம் பத்து (Tenth Centum)](https://www.youtube.com/watch?v=er56vxLGjtQ) — Raw caption JSON not fetched
-- [ ] `ZoVczBVyD4Y` | - | - | [22 பெரிய திருமொழி (Periya Tirumoẕi) | ஒன்பதாம் பத்து (Ninth Centum)](https://www.youtube.com/watch?v=ZoVczBVyD4Y) — Raw caption JSON not fetched
-- [ ] `QVev9x1TtsU` | - | - | [21 பெரிய திருமொழி (Periya Tirumoẕi) | எட்டாம் பத்து (Eighth Centum)](https://www.youtube.com/watch?v=QVev9x1TtsU) — Raw caption JSON not fetched
-- [ ] `lIBwEuNS7go` | - | - | [20 பெரிய திருமொழி (Periya Tirumoẕi) | ஏழாம் பத்து (Seventh Centum)](https://www.youtube.com/watch?v=lIBwEuNS7go) — Raw caption JSON not fetched
-- [ ] `rSu3diHnQU0` | - | - | [19 பெரிய திருமொழி (Periya Tirumoẕi) | ஆறாம் பத்து (Sixth Centum)](https://www.youtube.com/watch?v=rSu3diHnQU0) — Raw caption JSON not fetched
-- [ ] `4tIcCbZY0fo` | - | - | [18 பெரிய திருமொழி (Periya Tirumoẕi) | ஐந்தாம் பத்து (Fifth Centum)](https://www.youtube.com/watch?v=4tIcCbZY0fo) — Raw caption JSON not fetched
-- [ ] `JAChM5CxoQw` | - | - | [17 பெரிய திருமொழி (Periya Tirumoẕi) | நான்காம் பத்து (Fourth Centum)](https://www.youtube.com/watch?v=JAChM5CxoQw) — Raw caption JSON not fetched
-- [ ] `k1Jy-I3X2cI` | - | - | [16 பெரிய திருமொழி (Periya Tirumoẕi) | மூன்றாம் பத்து (Third Centum)](https://www.youtube.com/watch?v=k1Jy-I3X2cI) — Raw caption JSON not fetched
-- [ ] `dqgEIaBRoBE` | - | - | [15 பெரிய திருமொழி (Periya Tirumoẕi) | இரண்டாம் பத்து (Second Centum)](https://www.youtube.com/watch?v=dqgEIaBRoBE) — Raw caption JSON not fetched
-- [ ] `oUk8zkIi-I0` | - | - | [14 பெரிய திருமொழி (Periya Tirumoẕi) | முதற் பத்து (First Centum)](https://www.youtube.com/watch?v=oUk8zkIi-I0) — Raw caption JSON not fetched
-- [ ] `YUs43F8K6OI` | - | - | [36 திருவாய்மொழி (Tiruvāymoẕi) | பத்தாம் பத்து (Tenth Centum)](https://www.youtube.com/watch?v=YUs43F8K6OI) — Raw caption JSON not fetched
-- [ ] `nunO2sN-_lQ` | - | - | [35 திருவாய்மொழி (Tiruvāymoẕi) | ஒன்பதாம் பத்து (Ninth Centum)](https://www.youtube.com/watch?v=nunO2sN-_lQ) — Raw caption JSON not fetched
-- [ ] `-UXWEcvwEkQ` | - | - | [34 திருவாய்மொழி (Tiruvāymoẕi) | எட்டாம் பத்து (Eighth Centum)](https://www.youtube.com/watch?v=-UXWEcvwEkQ) — Raw caption JSON not fetched
-- [ ] `a9ZR9aVsjjU` | - | - | [33 திருவாய்மொழி (Tiruvāymoẕi) | ஏழாம் பத்து (Seventh Centum)](https://www.youtube.com/watch?v=a9ZR9aVsjjU) — Raw caption JSON not fetched
-- [ ] `b2gjUC8Ip2w` | - | - | [32 திருவாய்மொழி (Tiruvāymoẕi) | ஆறாம் பத்து (Sixth Centum)](https://www.youtube.com/watch?v=b2gjUC8Ip2w) — Raw caption JSON not fetched
-- [ ] `kWMn_43S4Qk` | - | - | [31 திருவாய்மொழி (Tiruvāymoẕi) | ஐந்தாம் பத்து (Fifth Centum)](https://www.youtube.com/watch?v=kWMn_43S4Qk) — Raw caption JSON not fetched
-- [ ] `E3qetw8vA9o` | - | - | [30 திருவாய்மொழி (Tiruvāymoẕi) | நான்காம் பத்து (Fourth Centum)](https://www.youtube.com/watch?v=E3qetw8vA9o) — Raw caption JSON not fetched
-- [ ] `hP3hk7FNhOg` | - | - | [29 திருவாய்மொழி (Tiruvāymoẕi) | மூன்றாம் பத்து (Third Centum)](https://www.youtube.com/watch?v=hP3hk7FNhOg) — Raw caption JSON not fetched
-- [ ] `Gyl3Or-B37w` | - | - | [28 Tiruvāymoẕi | Second Centum](https://www.youtube.com/watch?v=Gyl3Or-B37w) — Raw caption JSON not fetched
-- [ ] `lXlFKtaDAYc` | - | - | [27 திருவாய்மொழி (Tiruvāymoẕi) | முதற் பத்து (First Centum)](https://www.youtube.com/watch?v=lXlFKtaDAYc) — Raw caption JSON not fetched
-- [ ] `nFui9O9d1Dc` | - | - | [Vedartha Sangraha -  Sri .U .Ve.Sohattur Dr .P. Ramanujachar Swami](https://www.youtube.com/watch?v=nFui9O9d1Dc) — Raw caption JSON not fetched
-- [ ] `D_s1Xpf0nQk` | - | - | [श्री कामासिकाष्टकम् (Śrī Kāmāsikāṣṭakam) - 05](https://www.youtube.com/watch?v=D_s1Xpf0nQk) — Raw caption JSON not fetched
-- [ ] `Fo4IbEbf81U` | - | - | [श्री कामासिकाष्टकम् (Śrī Kāmāsikāṣṭakam) - 06](https://www.youtube.com/watch?v=Fo4IbEbf81U) — Raw caption JSON not fetched
-- [ ] `6ImK-i5lhb0` | - | - | [वेदभाष्यसदस् - स्वर्णघर्मानुवाकार्थः - आस्थानविद्वान् वेदवारिधिः प. रामानुजाचार्यः​](https://www.youtube.com/watch?v=6ImK-i5lhb0) — Raw caption JSON not fetched
-- [ ] `NLfZvLgyqRY` | - | - | [श्री कामासिकाष्टकम् (Śrī Kāmāsikāṣṭakam) - 04](https://www.youtube.com/watch?v=NLfZvLgyqRY) — Raw caption JSON not fetched
-- [ ] `gcbizXG1joY` | - | - | [இராப்பத்து உத்ஸவம் - திருவாய்மொழி நாலாம்பத்து உபந்யாஸம் - ஶ்ரீஉ.வே. சோகத்தூர் ராமாநுஜாசார்யஸ்வாமி](https://www.youtube.com/watch?v=gcbizXG1joY) — Raw caption JSON not fetched
-- [ ] `-99ikA8vjaU` | - | - | [Śikṣā - (VEDĀṄGA & VEDA BHĀṢYA Workshop) at Sastra University ) - Dr. P. Ramanujachar](https://www.youtube.com/watch?v=-99ikA8vjaU) — Raw caption JSON not fetched
-- [ ] `KFvK95UoRv0` | - | - | [VEDĀṄGA & VEDA BHĀṢYA Workshop - Keynote Address @ Sastra University - Dr. P. Ramanujachar](https://www.youtube.com/watch?v=KFvK95UoRv0) — Raw caption JSON not fetched
-- [ ] `AErAnAEdpFI` | - | - | [श्री कामासिकाष्टकम् (Śrī Kāmāsikāṣṭakam) - 03](https://www.youtube.com/watch?v=AErAnAEdpFI) — Raw caption JSON not fetched
-- [ ] `w6yoeKiNyrM` | - | - | [श्री कामासिकाष्टकम् (Śrī Kāmāsikāṣṭakam) - 02](https://www.youtube.com/watch?v=w6yoeKiNyrM) — Raw caption JSON not fetched
-- [ ] `Fs-PckOJpbs` | - | - | [श्री कामासिकाष्टकम् (Śrī Kāmāsikāṣṭakam) - 01](https://www.youtube.com/watch?v=Fs-PckOJpbs) — Raw caption JSON not fetched
-- [ ] `Sh4iZ8CoOZw` | - | - | [Vedartha-Sadas - अश्वप्रतिग्रहेष्टिः  Vishnu Vardhan (Sishya of Sohattur Dr P Ramanujachar Swami).](https://www.youtube.com/watch?v=Sh4iZ8CoOZw) — Raw caption JSON not fetched
-- [ ] `OpKdMffzjFM` | - | - | [Vedartha-Sadas-1-Introduction-Vijayadashami (13-10-2024) - Sri U Ve Sohattur Dr P Ramanujachar Swami](https://www.youtube.com/watch?v=OpKdMffzjFM) — Raw caption JSON not fetched
-- [ ] `mFWNB8WeiVc` | - | - | [Addressing by PujyaSri MadhavaPriyadas Swamiji, SwamiNarayanVedaPathashala, Ahmedabad](https://www.youtube.com/watch?v=mFWNB8WeiVc) — Raw caption JSON not fetched
-- [ ] `VXXo2O2OSaI` | - | - | [पुरुषसूक्तम् - Presentation by R.Vasudevan (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=VXXo2O2OSaI) — Raw caption JSON not fetched
-- [ ] `3UOlV_cGTSA` | - | - | [पदप्रक्रिया - Presentation by Vedanga Atreya (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=3UOlV_cGTSA) — Raw caption JSON not fetched
-- [ ] `drUksojTiJQ` | - | - | [INNOVATIVE VEDIC LEARNING COURSE (IVLC) Inauguration - 22.01.2024](https://www.youtube.com/watch?v=drUksojTiJQ) — Raw caption JSON not fetched
-- [ ] `8vyg-9XNTHc` | - | - | [Atharvaveda Samhitha_Validation - (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=8vyg-9XNTHc) — Raw caption JSON not fetched
-- [ ] `Z53TyNwCiVA` | - | - | [सामस्वरगणना - Presentation by Akash Tiwari (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=Z53TyNwCiVA) — Raw caption JSON not fetched
-- [ ] `ZlNh3g0YR7c` | - | - | [वेदे सूर्य-नक्षत्र-विज्ञानम् - Presentation by Chilkoor Laxmi Narasimhan (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=ZlNh3g0YR7c) — Raw caption JSON not fetched
-- [ ] `n-_zrWfKEPs` | - | - | [ऋ॒ता॒षाडृ॒तधा॑मा॒ (राष्ट्रभृदम् ) Srivatsan.K - Presentation By Srivathsan.K (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=n-_zrWfKEPs) — Raw caption JSON not fetched
-- [ ] `-7Wh59bdcC8` | - | - | [काठकम् (तैत्तिरीयम् - एकः टिपण्णी) - Ramanathan & Thopul Venkatesh Sridharan.K](https://www.youtube.com/watch?v=-7Wh59bdcC8) — Raw caption JSON not fetched
-- [ ] `X5S_yJQvK0U` | - | - | [About Vedas & types of Vedas - Srivatsan.K - Presentation By Srivathsan.K (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=X5S_yJQvK0U) — Raw caption JSON not fetched
-- [ ] `eUwRJroxlf0` | - | - | [Introduction to Vedas - Presentation By Srivathsan.K (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=eUwRJroxlf0) — Raw caption JSON not fetched
-- [ ] `JNuj-nCz0bw` | - | - | [अपौरुषेयत्वम् - Presentation By Rajagopalan & Malolan (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=JNuj-nCz0bw) — Raw caption JSON not fetched
-- [ ] `eWrGZ6bgKCQ` | - | - | [वंशब्राह्मणम् - Presentation By Shreyas Sarangan (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=eWrGZ6bgKCQ) — Raw caption JSON not fetched
-- [ ] `2t4flp0FoI0` | - | - | [चत्वार ऋत्विजः समुक्षन्ति (तै.ब्र.3.8.5) & few doubts cleared by Sri. U. Ve. Sohattur Swami.](https://www.youtube.com/watch?v=2t4flp0FoI0) — Raw caption JSON not fetched
-- [ ] `AVrCfvD2OZk` | - | - | [प्रजापतये त्वा(तै.ब्र.3.8.7) - Presentation By Vishnu Vardhan (PIVS-IVLC_Salakshana)& Discussions](https://www.youtube.com/watch?v=AVrCfvD2OZk) — Raw caption JSON not fetched
-- [ ] `O3coQS_9oGU` | - | - | [अप्रतिरथम् - नवपदशय्या - Presentation By Narasimhan (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=O3coQS_9oGU) — Raw caption JSON not fetched
-- [ ] `Z6VUWTi5KHc` | - | - | [समुद्रङ्गच्छ स्वाहा (तै.सं.1.3.11.1) - Presentation By Vishnu Vardhan (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=Z6VUWTi5KHc) — Raw caption JSON not fetched
-- [ ] `JAZ8eeT--OQ` | - | - | [सामवेद परिचयः - Presentation By Sankara Narayan.B (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=JAZ8eeT--OQ) — Raw caption JSON not fetched
-- [ ] `ewn19KZinhU` | - | - | [Tiruppavai - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami.](https://www.youtube.com/watch?v=ewn19KZinhU) — Raw caption JSON not fetched
-- [ ] `lRch99DurvA` | - | - | [திருவாய்மொழி 5ம் பத்து - Tiruvaimozhi (5th Centum Sāram) - 27-12-2023 (शोभकृत् संवत्सरः)](https://www.youtube.com/watch?v=lRch99DurvA) — Raw caption JSON not fetched
-- [ ] `N2ZIQRAd6vA` | - | - | [Gita Bhāshya -  ಆಚಾರ್ಯ ರಾಮಾನುಜರ ಗೀತಾಚಿಂತನೆ - 23-12-2023 (शोभकृत् संवत्सरः)](https://www.youtube.com/watch?v=N2ZIQRAd6vA) — Raw caption JSON not fetched
-- [ ] `N0vqDCUVzDU` | - | - | [Prapannā's  - Uttarakṛtya- Sri. U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=N0vqDCUVzDU) — Raw caption JSON not fetched
-- [ ] `8M_AjC7Ku0I` | - | - | [Vēdaḥ, Purāṇa, Divyaprabandhaṃ (TTD organized ) -  Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=8M_AjC7Ku0I) — Raw caption JSON not fetched
-- [ ] `wXv-qW7S3F8` | - | - | [वेदेषु भक्तिः - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami.](https://www.youtube.com/watch?v=wXv-qW7S3F8) — Raw caption JSON not fetched
-- [ ] `MBN4MsTu960` | - | - | [वैदिक अनुसन्धान संशोधने आधुनिक सङ्गणक दूरसम्पर्क माध्यमसहायता](https://www.youtube.com/watch?v=MBN4MsTu960) — Raw caption JSON not fetched
-- [ ] `qUormYbCACM` | - | - | [Part 9 - Objections in Bhāṭṭa Rahasyam to being not linked to strong adversity](https://www.youtube.com/watch?v=qUormYbCACM) — Raw caption JSON not fetched
-- [ ] `42kKue7pVSs` | - | - | [Part 10 - Replies to Bhāṭṭa Rahasyam Queries](https://www.youtube.com/watch?v=42kKue7pVSs) — Raw caption JSON not fetched
-- [ ] `7fSEndUobmE` | - | - | [Part 11 - Conclusion](https://www.youtube.com/watch?v=7fSEndUobmE) — Raw caption JSON not fetched
-- [ ] `rQFlSmmf1pk` | - | - | [Part 5  - Logicians View](https://www.youtube.com/watch?v=rQFlSmmf1pk) — Raw caption JSON not fetched
-- [ ] `hx6xDgz3bVI` | - | - | [Part 6 - New ViewPoint - Vishistadvaita](https://www.youtube.com/watch?v=hx6xDgz3bVI) — Raw caption JSON not fetched
-- [ ] `UmTf6A7I6BY` | - | - | [Part 4 - View of Mimamsakas Epistemologists](https://www.youtube.com/watch?v=UmTf6A7I6BY) — Raw caption JSON not fetched
-- [ ] `mUSU-xm-ls0` | - | - | [Part 3 - Grammarians View](https://www.youtube.com/watch?v=mUSU-xm-ls0) — Raw caption JSON not fetched
-- [ ] `VymJKpHb1CI` | - | - | [Part 2 - Introduction and Definition of Main Qualificand](https://www.youtube.com/watch?v=VymJKpHb1CI) — Raw caption JSON not fetched
-- [ ] `SCoMrsK0HpQ` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=SCoMrsK0HpQ) — Raw caption JSON not fetched
-- [ ] `u-FBM1Kr1wk` | - | - | [Part 8 - Replies to TarkaTāṇḍava Queries](https://www.youtube.com/watch?v=u-FBM1Kr1wk) — Raw caption JSON not fetched
-- [ ] `h_wpUi7cPsA` | - | - | [Part 7 - Objections in TarkaTāṇḍava to being not linked to strong adversity](https://www.youtube.com/watch?v=h_wpUi7cPsA) — Raw caption JSON not fetched
-- [ ] `6AxqenqwoYE` | - | - | [Part 6 - Objections by Khaṇḍadeva in Bhāṭṭa Rahasyam, Replies](https://www.youtube.com/watch?v=6AxqenqwoYE) — Raw caption JSON not fetched
-- [ ] `ubXEqDJHvHU` | - | - | [Part 5 - Replies to Kusumāñjali Queries](https://www.youtube.com/watch?v=ubXEqDJHvHU) — Raw caption JSON not fetched
-- [ ] `LoawLg_RyK4` | - | - | [Part 6 - Difference in knowledge as substrate and attribute](https://www.youtube.com/watch?v=LoawLg_RyK4) — Raw caption JSON not fetched
-- [ ] `S3KeuXRG-0s` | - | - | [Part 4  - Objections in Kusumāñjali to Injunction As Means of Desire](https://www.youtube.com/watch?v=S3KeuXRG-0s) — Raw caption JSON not fetched
-- [ ] `fVSR-ZM1BGg` | - | - | [Part 4 - Uniqueness of Madhva Bhashya, duties must even for seekers](https://www.youtube.com/watch?v=fVSR-ZM1BGg) — Raw caption JSON not fetched
-- [ ] `GRCJ-r_Culc` | - | - | [Part 3 - Preamble of Madhva Bhasya, Lord's Incarnations etc](https://www.youtube.com/watch?v=GRCJ-r_Culc) — Raw caption JSON not fetched
-- [ ] `hHFVA3SPx34` | - | - | [Part 3 - Views of Grammarians etc , On Injunction](https://www.youtube.com/watch?v=hHFVA3SPx34) — Raw caption JSON not fetched
-- [ ] `IylocSOsDfU` | - | - | [Part 2  - Meaning of Injunction is the tried means of Desire, Do Ability and Non Linkage to Strong.](https://www.youtube.com/watch?v=IylocSOsDfU) — Raw caption JSON not fetched
-- [ ] `aFOFNQ0f4uc` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=aFOFNQ0f4uc) — Raw caption JSON not fetched
-- [ ] `WGvfWzrAv8s` | - | - | [Part 14 - Questions and Answer Session](https://www.youtube.com/watch?v=WGvfWzrAv8s) — Raw caption JSON not fetched
-- [ ] `wEdEFtsWTOM` | - | - | [Part 12 - Waking and Dream States](https://www.youtube.com/watch?v=wEdEFtsWTOM) — Raw caption JSON not fetched
-- [ ] `T7KFU9m5Ssc` | - | - | [Part 13 - Difference between them](https://www.youtube.com/watch?v=T7KFU9m5Ssc) — Raw caption JSON not fetched
-- [ ] `3IIztrWmdyA` | - | - | [Part 11 - Doctrine of Three States](https://www.youtube.com/watch?v=3IIztrWmdyA) — Raw caption JSON not fetched
-- [ ] `Ht-GKXEMYm8` | - | - | [Part 10 - About Knowledge of Self](https://www.youtube.com/watch?v=Ht-GKXEMYm8) — Raw caption JSON not fetched
-- [ ] `f9AKVAOAYWc` | - | - | [Part 9 - Various Doctrines in Upanishads doctrine of course effect](https://www.youtube.com/watch?v=f9AKVAOAYWc) — Raw caption JSON not fetched
-- [ ] `dilVpSzJdD8` | - | - | [Part 8 - Meaning of ‘I’, Question & Answer on Nescience](https://www.youtube.com/watch?v=dilVpSzJdD8) — Raw caption JSON not fetched
-- [ ] `lgiGTktfqLs` | - | - | [Part 7 - Erroneous Cognition, its Denial by Scripture, Doctrine of Superimposition](https://www.youtube.com/watch?v=lgiGTktfqLs) — Raw caption JSON not fetched
-- [ ] `Z0Po7yD8vQ0` | - | - | [Part 6 - Summary of 10 Upanishads, specific Doctrines on Nescince](https://www.youtube.com/watch?v=Z0Po7yD8vQ0) — Raw caption JSON not fetched
-- [ ] `NPhzwKZ8dgc` | - | - | [Part 5 - Four General, Universal Attributes As Prerequisites](https://www.youtube.com/watch?v=NPhzwKZ8dgc) — Raw caption JSON not fetched
-- [ ] `HKdJFM_6Aps` | - | - | [Part 4 - Upanishads - Numbers, etc 10 or 13](https://www.youtube.com/watch?v=HKdJFM_6Aps) — Raw caption JSON not fetched
-- [ ] `4zbIf6Y-p6k` | - | - | [Part 3 - Four fold Appendages – Authority, Topic, Relation, Purpose](https://www.youtube.com/watch?v=4zbIf6Y-p6k) — Raw caption JSON not fetched
-- [ ] `4_agk_uU40A` | - | - | [Part 2 - Introduction to Upanishat - Vedanta, Brahma Vidya Meditation, Knowledge of Soul, Secret](https://www.youtube.com/watch?v=4_agk_uU40A) — Raw caption JSON not fetched
-- [ ] `LONJmmpC3-8` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=LONJmmpC3-8) — Raw caption JSON not fetched
-- [ ] `9Gar0JpWXr8` | - | - | [Part 9 - Maxims in Support of such position, Conclusion](https://www.youtube.com/watch?v=9Gar0JpWXr8) — Raw caption JSON not fetched
-- [ ] `9IvRRlEYDa8` | - | - | [Part 8 - Establishing Auspicious Qualities, 'Yoga Rudhi', Connotation of Learned Seers](https://www.youtube.com/watch?v=9IvRRlEYDa8) — Raw caption JSON not fetched
-- [ ] `b9WMr6V5I5s` | - | - | [Part 7 - Scriptures, Reasoning, Explaining Inactiveness of Brahman](https://www.youtube.com/watch?v=b9WMr6V5I5s) — Raw caption JSON not fetched
-- [ ] `V8IHHm8J3kM` | - | - | [Part 6 - Established View, Importance of Universal Cause, Sources](https://www.youtube.com/watch?v=V8IHHm8J3kM) — Raw caption JSON not fetched
-- [ ] `ToN-cLDXqbA` | - | - | [Part 3 - Line of thought, cause effects in prima facie view, maxim of Rathakara Adhikara in Mimamsa](https://www.youtube.com/watch?v=ToN-cLDXqbA) — Raw caption JSON not fetched
-- [ ] `nkgPUnCvEVI` | - | - | [Part 2 - Introduction, Sutra 1 1 2, Prima Facie, Brahman Denotes Soul](https://www.youtube.com/watch?v=nkgPUnCvEVI) — Raw caption JSON not fetched
-- [ ] `BpTehLTmTT8` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=BpTehLTmTT8) — Raw caption JSON not fetched
-- [ ] `7kjue6EN8DU` | - | - | [Part 11 - Related Topic, Unafflicated by pain, on Visavrupa](https://www.youtube.com/watch?v=7kjue6EN8DU) — Raw caption JSON not fetched
-- [ ] `GDDNunjGIfI` | - | - | [Part 10 - A Possible Solution](https://www.youtube.com/watch?v=GDDNunjGIfI) — Raw caption JSON not fetched
-- [ ] `bYp_jmi2ARM` | - | - | [Part 9 - Experience of pain and pleasure due to mistaken](https://www.youtube.com/watch?v=bYp_jmi2ARM) — Raw caption JSON not fetched
-- [ ] `NMzI6yNt4l0` | - | - | [Part 8 - Incidental Discussion, Conclusion of Matra Sparsa](https://www.youtube.com/watch?v=NMzI6yNt4l0) — Raw caption JSON not fetched
-- [ ] `b57ajhJWLAY` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=b57ajhJWLAY) — Raw caption JSON not fetched
-- [ ] `ZaOXGrs44sE` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=ZaOXGrs44sE) — Raw caption JSON not fetched
-- [ ] `gIKwiO7BYJA` | - | - | [Part 10 - Aitereyopanishad - श्री. प्रा. ए. हरिदास भट्टः](https://www.youtube.com/watch?v=gIKwiO7BYJA) — Raw caption JSON not fetched
-- [ ] `OFfq4QRpLAE` | - | - | [Part 9 - Taittiriyopanishad](https://www.youtube.com/watch?v=OFfq4QRpLAE) — Raw caption JSON not fetched
-- [ ] `3ramrfXJEyQ` | - | - | [Part 2 - Introduction, Greatness of Gita](https://www.youtube.com/watch?v=3ramrfXJEyQ) — Raw caption JSON not fetched
-- [ ] `88f0oANZYmY` | - | - | [Part 11 - Sutra Atmeti Toopagacchanti, Meaning of Atma, Jiva and Isvara](https://www.youtube.com/watch?v=88f0oANZYmY) — Raw caption JSON not fetched
-- [ ] `-eUFxrNri2A` | - | - | [Part 10 - Sutra Angitvanupapa, Anyathanupapa](https://www.youtube.com/watch?v=-eUFxrNri2A) — Raw caption JSON not fetched
-- [ ] `ARfxQYZqOw0` | - | - | [Part 9 - Alternatives in Sankhya Objective, Sutra Purushasma](https://www.youtube.com/watch?v=ARfxQYZqOw0) — Raw caption JSON not fetched
-- [ ] `OWwT8Z29MY0` | - | - | [Part 8 - Sutras, Trnadivat, Abhyupagame, Explaining Lack of Utility](https://www.youtube.com/watch?v=OWwT8Z29MY0) — Raw caption JSON not fetched
-- [ ] `BQ2viixA61g` | - | - | [Part 7 - Sutras Payombuvaccet, Upasamhara, Vyatirekanavas](https://www.youtube.com/watch?v=BQ2viixA61g) — Raw caption JSON not fetched
-- [ ] `CmCFG1MSos4` | - | - | [Part 6 - On Atma, Essence, Endeavours, Q & A, Theory of ‘Avidya’](https://www.youtube.com/watch?v=CmCFG1MSos4) — Raw caption JSON not fetched
-- [ ] `p704A-C8f1s` | - | - | [Part 5 - Query of Opponent, on Pravrtti, Reply, Conclusion, Carvaka refuted](https://www.youtube.com/watch?v=p704A-C8f1s) — Raw caption JSON not fetched
-- [ ] `WTLtRGMAMpo` | - | - | [Part 4 - Fitness, Meaning of ‘Ca’, Refuting ‘due to pravrtti’, reason](https://www.youtube.com/watch?v=WTLtRGMAMpo) — Raw caption JSON not fetched
-- [ ] `AatRRi1FazI` | - | - | [Part 3 - 1st Sutra - Sankhya’s View, Inanimate Example, Query on Animate](https://www.youtube.com/watch?v=AatRRi1FazI) — Raw caption JSON not fetched
-- [ ] `PHVttzvXN_U` | - | - | [Part 2 - Introduction, Justifying Refutation of Opposite views, Prima Facie View](https://www.youtube.com/watch?v=PHVttzvXN_U) — Raw caption JSON not fetched
-- [ ] `8odY1UH9hYw` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=8odY1UH9hYw) — Raw caption JSON not fetched
-- [ ] `Ihk20pLL8tI` | - | - | [Part 2 - Introduction, Gita is the Gist of Vedas, Six parameters for purport](https://www.youtube.com/watch?v=Ihk20pLL8tI) — Raw caption JSON not fetched
-- [ ] `FEwOTvLvvsA` | - | - | [Part 13 - About Surrender, Concluding Purport Deciders](https://www.youtube.com/watch?v=FEwOTvLvvsA) — Raw caption JSON not fetched
-- [ ] `1vO7zmEtyn0` | - | - | [Part 12 - Devotion, Dharma, Attached and Detached Activities](https://www.youtube.com/watch?v=1vO7zmEtyn0) — Raw caption JSON not fetched
-- [ ] `0iFH8uwYl0k` | - | - | [Part 11 - Enumeration of Summary of Chapters, Karma and Jnana Interrelation](https://www.youtube.com/watch?v=0iFH8uwYl0k) — Raw caption JSON not fetched
-- [ ] `cZCUXXkEivI` | - | - | [Part 10 - (8,9,10,11 Chapters Summary), Omkara, Paramatma, Visvarupa](https://www.youtube.com/watch?v=cZCUXXkEivI) — Raw caption JSON not fetched
-- [ ] `-38E6Ob1iOo` | - | - | [Part 9 - 6th & 7th Chap Summary, Meditation, About Yogis, (4 types)](https://www.youtube.com/watch?v=-38E6Ob1iOo) — Raw caption JSON not fetched
-- [ ] `v5hAsIND0hI` | - | - | [Part 8 - 5th Chap Summary, Elucidation of the Word 'Yoga'](https://www.youtube.com/watch?v=v5hAsIND0hI) — Raw caption JSON not fetched
-- [ ] `pUns2wa0Zlg` | - | - | [Part 7 - 4th Chap Summary on Incarnation, Figurative Use, Knowing Self, Guru](https://www.youtube.com/watch?v=pUns2wa0Zlg) — Raw caption JSON not fetched
-- [ ] `-zZ_7WBuhxU` | - | - | [Part 6 - Meanings of Words, Sankhya, Yoga, Karma, Jnana etc](https://www.youtube.com/watch?v=-zZ_7WBuhxU) — Raw caption JSON not fetched
-- [ ] `Vd9JEmTJKck` | - | - | [Part 5 - Summary of 1st and 2nd Chapter Meanings](https://www.youtube.com/watch?v=Vd9JEmTJKck) — Raw caption JSON not fetched
-- [ ] `9MDroMvCqMI` | - | - | [Part 4 -  Clearing Sorrow and Illusion, Start and End in Tune, Karma Bhakti etc](https://www.youtube.com/watch?v=9MDroMvCqMI) — Raw caption JSON not fetched
-- [ ] `1AqtAeVSpKY` | - | - | [Part 3 - Four Relata, Sorrow and Illusion cause bondage, Right Knowledge needed](https://www.youtube.com/watch?v=1AqtAeVSpKY) — Raw caption JSON not fetched
-- [ ] `mz3Jp34TlLs` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=mz3Jp34TlLs) — Raw caption JSON not fetched
-- [ ] `V17SqAUhZPI` | - | - | [Part 7 - Reasoning Behind Established View](https://www.youtube.com/watch?v=V17SqAUhZPI) — Raw caption JSON not fetched
-- [ ] `LYQdQ5IEp2Y` | - | - | [Part 6 - Conclusion of Prima Facie View, its Rejection, Alternative](https://www.youtube.com/watch?v=LYQdQ5IEp2Y) — Raw caption JSON not fetched
-- [ ] `VwEr2eJWllo` | - | - | [Part 5 - Query Reply and Refinements to Definition](https://www.youtube.com/watch?v=VwEr2eJWllo) — Raw caption JSON not fetched
-- [ ] `LL1iGo8blzQ` | - | - | [Part 4 - Old and New views, Prima Facie Objection, Examination](https://www.youtube.com/watch?v=LL1iGo8blzQ) — Raw caption JSON not fetched
-- [ ] `fi_B35Arqg0` | - | - | [Part 3  - Inference its Components has Cause in Probans, Discussion](https://www.youtube.com/watch?v=fi_B35Arqg0) — Raw caption JSON not fetched
-- [ ] `K_BIFwMOFHI` | - | - | [Part 2 - Introduction, 1st Sutra, Permanent Cessation of Sorrow is Goal](https://www.youtube.com/watch?v=K_BIFwMOFHI) — Raw caption JSON not fetched
-- [ ] `vHDqxSoy0f0` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=vHDqxSoy0f0) — Raw caption JSON not fetched
-- [ ] `KZSwVwPkWQ0` | - | - | [Part 8 - Modern View, Query Reply](https://www.youtube.com/watch?v=KZSwVwPkWQ0) — Raw caption JSON not fetched
-- [ ] `HGCUuhYbIxI` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=HGCUuhYbIxI) — Raw caption JSON not fetched
-- [ ] `iwYCr_M4oNI` | - | - | [Part 2 - Introducrion, Inference, Need of Concomitance](https://www.youtube.com/watch?v=iwYCr_M4oNI) — Raw caption JSON not fetched
-- [ ] `shF_LVHxn4U` | - | - | [Part 3 - Invatriable Concomitance,5 Definitions, Fidelity, Valid Cause](https://www.youtube.com/watch?v=shF_LVHxn4U) — Raw caption JSON not fetched
-- [ ] `_fnYTrhJmIY` | - | - | [Part 4 - 1st Definition, Examination for Overunder Reach, Refinements](https://www.youtube.com/watch?v=_fnYTrhJmIY) — Raw caption JSON not fetched
-- [ ] `OnOqQLC7p0U` | - | - | [Part 5 - Various Examples As Illustrations of Definitions and Refinements](https://www.youtube.com/watch?v=OnOqQLC7p0U) — Raw caption JSON not fetched
-- [ ] `WuGTwhjn2pw` | - | - | [Part 6 - Solutions by Gadadhara, Mthuranatha, Non Existance Based.](https://www.youtube.com/watch?v=WuGTwhjn2pw) — Raw caption JSON not fetched
-- [ ] `aKZPdz_Gxn0` | - | - | [Part 7 - Examination of Under Reach Situations](https://www.youtube.com/watch?v=aKZPdz_Gxn0) — Raw caption JSON not fetched
-- [ ] `BcMH80o4nA8` | - | - | [Part 8 - Exclusive Substrate Cases Examined, Illustrations.](https://www.youtube.com/watch?v=BcMH80o4nA8) — Raw caption JSON not fetched
-- [ ] `FFULbRKcH5A` | - | - | [Part 9 - Commanlity in 5 Definitions, Examining Forward Concomitance](https://www.youtube.com/watch?v=FFULbRKcH5A) — Raw caption JSON not fetched
-- [ ] `ojP9j6IL6vM` | - | - | [Part 10 - Fourteen Definitions, View of Sondalacaraya](https://www.youtube.com/watch?v=ojP9j6IL6vM) — Raw caption JSON not fetched
-- [ ] `B6fVcG5IEIE` | - | - | [Part 11 - Solution To Under Reach Problem](https://www.youtube.com/watch?v=B6fVcG5IEIE) — Raw caption JSON not fetched
-- [ ] `O33immfYZYs` | - | - | [Part 12 - Conclusion Definition, Explanation of Test Cases, Dual Absence](https://www.youtube.com/watch?v=O33immfYZYs) — Raw caption JSON not fetched
-- [ ] `12ta52Hq7ho` | - | - | [Part 7 -  If Sounds are Eternal , How will they get Augmented](https://www.youtube.com/watch?v=12ta52Hq7ho) — Raw caption JSON not fetched
-- [ ] `BZyFAW5TOHk` | - | - | [Part 6 -  Current Matarule is Transitory Illustration](https://www.youtube.com/watch?v=BZyFAW5TOHk) — Raw caption JSON not fetched
-- [ ] `l-XNQxf8THo` | - | - | [Part 5  - Logician's Views Examined w.r.t  Part Whole, Query & Reply](https://www.youtube.com/watch?v=l-XNQxf8THo) — Raw caption JSON not fetched
-- [ ] `6B14RUe-jfk` | - | - | [Part 4 -  Explanation of Metarule and Solution to Objection](https://www.youtube.com/watch?v=6B14RUe-jfk) — Raw caption JSON not fetched
-- [ ] `qHJujE5ULm0` | - | - | [Part 3 - Preamble to 'Yadagama' Metarule, Objection..](https://www.youtube.com/watch?v=qHJujE5ULm0) — Raw caption JSON not fetched
-- [ ] `Ls8eAYyf1Do` | - | - | [Part 2 - Introduction, Need for Paribhasha Metarule  and Definition](https://www.youtube.com/watch?v=Ls8eAYyf1Do) — Raw caption JSON not fetched
-- [ ] `Qw0qqk5Shlk` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=Qw0qqk5Shlk) — Raw caption JSON not fetched
-- [ ] `9FSVmiEP1EA` | - | - | [Part 8 - Illustrating Inapplicability of this Metarule wherein Inference](https://www.youtube.com/watch?v=9FSVmiEP1EA) — Raw caption JSON not fetched
-- [ ] `2VqiP9u89KI` | - | - | [Part 9 - Technical Terms and Metarules maybe need based Andor Enumerated](https://www.youtube.com/watch?v=2VqiP9u89KI) — Raw caption JSON not fetched
-- [ ] `Et33BgrhIbE` | - | - | [Part 10 -  Explaining the Metarule under need based](https://www.youtube.com/watch?v=Et33BgrhIbE) — Raw caption JSON not fetched
-- [ ] `t6KGaXOm4rE` | - | - | [Part 4 - Kenopanishad](https://www.youtube.com/watch?v=t6KGaXOm4rE) — Raw caption JSON not fetched
-- [ ] `TMtw7ws8BKY` | - | - | [Part 5 - Kathopanishad](https://www.youtube.com/watch?v=TMtw7ws8BKY) — Raw caption JSON not fetched
-- [ ] `GgSD6FVcIX8` | - | - | [Part 6 - Prasnopanishad](https://www.youtube.com/watch?v=GgSD6FVcIX8) — Raw caption JSON not fetched
-- [ ] `TsgPVBSJW1k` | - | - | [Part 7 - Mundakopanishad](https://www.youtube.com/watch?v=TsgPVBSJW1k) — Raw caption JSON not fetched
-- [ ] `vUwyjdLl3cM` | - | - | [Part 8 - Mandukyopanishad](https://www.youtube.com/watch?v=vUwyjdLl3cM) — Raw caption JSON not fetched
-- [ ] `GBN6bopHFys` | - | - | [Part 2 - Upanishad Prasthana - Dwaita Vedanta](https://www.youtube.com/watch?v=GBN6bopHFys) — Raw caption JSON not fetched
-- [ ] `5vfEmqScUyI` | - | - | [Part 3 - Isovasyopanishad](https://www.youtube.com/watch?v=5vfEmqScUyI) — Raw caption JSON not fetched
-- [ ] `LVQDLZqUSlY` | - | - | [Part 9 - Granting fruits of actions](https://www.youtube.com/watch?v=LVQDLZqUSlY) — Raw caption JSON not fetched
-- [ ] `rnjahNL2pcM` | - | - | [Part 13 - Validity of Vedas, Systems of Sankhya](https://www.youtube.com/watch?v=rnjahNL2pcM) — Raw caption JSON not fetched
-- [ ] `0mPHa4ie9v4` | - | - | [Part 10 - Second and Third Sections](https://www.youtube.com/watch?v=0mPHa4ie9v4) — Raw caption JSON not fetched
-- [ ] `GBFklu97Fic` | - | - | [Part 9 - Five Conceptual Differences](https://www.youtube.com/watch?v=GBFklu97Fic) — Raw caption JSON not fetched
-- [ ] `_PSiX6SVxxA` | - | - | [Part 8 - Upanishadic Scriptural Authorities](https://www.youtube.com/watch?v=_PSiX6SVxxA) — Raw caption JSON not fetched
-- [ ] `B-flyfjb3Ko` | - | - | [Part 7 - Means of release from bondage; meaning of tat tvam asi](https://www.youtube.com/watch?v=B-flyfjb3Ko) — Raw caption JSON not fetched
-- [ ] `CGMv9FYU2_U` | - | - | [Part 6 - Differences between Brahman and souls, authority for dualism](https://www.youtube.com/watch?v=CGMv9FYU2_U) — Raw caption JSON not fetched
-- [ ] `ajCvLWsfYHg` | - | - | [Part 5 - Vedas extol Vishnu's supermacy, cognition of existing things](https://www.youtube.com/watch?v=ajCvLWsfYHg) — Raw caption JSON not fetched
-- [ ] `I7KrSAqmXRY` | - | - | [Part 4 - Validity of knowledge intrinsic invalidity extrinsic   sources](https://www.youtube.com/watch?v=I7KrSAqmXRY) — Raw caption JSON not fetched
-- [ ] `3ZY8vb6gpWc` | - | - | [Part 3 - Authorlessness of Vedas](https://www.youtube.com/watch?v=3ZY8vb6gpWc) — Raw caption JSON not fetched
-- [ ] `y2JalJdjvi8` | - | - | [Part 2 - Invocation and Agamas under means of knowledge](https://www.youtube.com/watch?v=y2JalJdjvi8) — Raw caption JSON not fetched
-- [ ] `ryy0YTfPsAQ` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=ryy0YTfPsAQ) — Raw caption JSON not fetched
-- [ ] `wZQfzp2VI9Y` | - | - | [Part 11 - Chandogyopanishad](https://www.youtube.com/watch?v=wZQfzp2VI9Y) — Raw caption JSON not fetched
-- [ ] `gbyOIRX6AcI` | - | - | [Part 6 - Prasnopanishad](https://www.youtube.com/watch?v=gbyOIRX6AcI) — Raw caption JSON not fetched
-- [ ] `_8KqNEm_czg` | - | - | [Part 12 - Brhadaranyakopanishad](https://www.youtube.com/watch?v=_8KqNEm_czg) — Raw caption JSON not fetched
-- [ ] `CtssumCkMqU` | - | - | [Part 6 - Another doubt on substrate in bhashya, diff of 'tin' and 'krt'](https://www.youtube.com/watch?v=CtssumCkMqU) — Raw caption JSON not fetched
-- [ ] `AzTQBBY-nnM` | - | - | [Part 6 - Reasons for Vyakarana as Vedanga 5 Preservation, Substitution, Augmenting, Brevity, Clarity](https://www.youtube.com/watch?v=AzTQBBY-nnM) — Raw caption JSON not fetched
-- [ ] `aG2EK8dIYyQ` | - | - | [Part 10 - Activity Inhertiance Vs Object Inherence, different subject](https://www.youtube.com/watch?v=aG2EK8dIYyQ) — Raw caption JSON not fetched
-- [ ] `ZEDzkB7bjBY` | - | - | [Part 11 - Third Distinction, Doubt and Clarification](https://www.youtube.com/watch?v=ZEDzkB7bjBY) — Raw caption JSON not fetched
-- [ ] `fJg0XHVEU9w` | - | - | [Part 9 - Basic Distinction 'Like Substance'](https://www.youtube.com/watch?v=fJg0XHVEU9w) — Raw caption JSON not fetched
-- [ ] `6qx9Jl1EYQM` | - | - | [Part 8 - Interim Discussion, view in bhasya](https://www.youtube.com/watch?v=6qx9Jl1EYQM) — Raw caption JSON not fetched
-- [ ] `3X3xI01X7ic` | - | - | [Part 7 - Number in impersonal usage in 'titi' based on unique utility](https://www.youtube.com/watch?v=3X3xI01X7ic) — Raw caption JSON not fetched
-- [ ] `OudAYuvL330` | - | - | [Part 5 - Doubts, discussion on Potency and Potent, Kaiyata and Sekhara](https://www.youtube.com/watch?v=OudAYuvL330) — Raw caption JSON not fetched
-- [ ] `q80PPyrsO-k` | - | - | [Part 4 - Verbal  and primary derivative difference, Solution in Mahabhasya](https://www.youtube.com/watch?v=q80PPyrsO-k) — Raw caption JSON not fetched
-- [ ] `snOXAmy3ZFQ` | - | - | [Part 3 -On Meanings, Discussion in bhasya, impersonal issue](https://www.youtube.com/watch?v=snOXAmy3ZFQ) — Raw caption JSON not fetched
-- [ ] `WfBu3Sk1_AU` | - | - | [Part 2 -  Invocation, Vikarana suffix about its meaning](https://www.youtube.com/watch?v=WfBu3Sk1_AU) — Raw caption JSON not fetched
-- [ ] `Go-gg0MIQK4` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=Go-gg0MIQK4) — Raw caption JSON not fetched
-- [ ] `9vMhE-RJYpc` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=9vMhE-RJYpc) — Raw caption JSON not fetched
-- [ ] `zUpOVq_woTU` | - | - | [Part 12 - Final Distinction and Conclusion](https://www.youtube.com/watch?v=zUpOVq_woTU) — Raw caption JSON not fetched
-- [ ] `USZKPHkNGiU` | - | - | [Part 2 - First Sutra – ‘Henceforth, the Doctrine of Words’](https://www.youtube.com/watch?v=USZKPHkNGiU) — Raw caption JSON not fetched
-- [ ] `KVvgJXVCqb0` | - | - | [Part 3  - Accented speech common to colloquial use and scriptures](https://www.youtube.com/watch?v=KVvgJXVCqb0) — Raw caption JSON not fetched
-- [ ] `algACrm3AXc` | - | - | [Part 4 - Sanskrit was spoken from Ages](https://www.youtube.com/watch?v=algACrm3AXc) — Raw caption JSON not fetched
-- [ ] `gxnGtx0Mdmw` | - | - | [Part 5 - Vedic Grammar and derivative school](https://www.youtube.com/watch?v=gxnGtx0Mdmw) — Raw caption JSON not fetched
-- [ ] `hDBvmdAEY8E` | - | - | [Part 8 - On literals and their characteristics](https://www.youtube.com/watch?v=hDBvmdAEY8E) — Raw caption JSON not fetched
-- [ ] `sgfC9Klkrm4` | - | - | [Part 9 - Study of Vyakarana essential at three levels](https://www.youtube.com/watch?v=sgfC9Klkrm4) — Raw caption JSON not fetched
-- [ ] `QNU5UDyPQgM` | - | - | [Part 10 - Women had authority - Case of ‘Anyatarasyam’ option](https://www.youtube.com/watch?v=QNU5UDyPQgM) — Raw caption JSON not fetched
-- [ ] `r_-3IDRCOYE` | - | - | [Part 11 - Speech Purification by Vēdāṅga and its greatness](https://www.youtube.com/watch?v=r_-3IDRCOYE) — Raw caption JSON not fetched
-- [ ] `gK21mm2bqgs` | - | - | [Part 12 - Panini's grammar help all Shastras and on its commentaries](https://www.youtube.com/watch?v=gK21mm2bqgs) — Raw caption JSON not fetched
-- [ ] `YtX_UtHOtTE` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=YtX_UtHOtTE) — Raw caption JSON not fetched
-- [ ] `c9mq75Y1I3I` | - | - | [Part 13 - Review of Vartika and Bhasya in sutra splitting](https://www.youtube.com/watch?v=c9mq75Y1I3I) — Raw caption JSON not fetched
-- [ ] `PWKszgQU5oA` | - | - | [Part 7 - Special Explanation for the mantra “with 4 horns, 3 legs etc” - Form of Lord Nrisimha](https://www.youtube.com/watch?v=PWKszgQU5oA) — Raw caption JSON not fetched
-- [ ] `1lNvVFTv4qg` | - | - | [Part 2 - Views on the Authorship of 'Unadi' Section](https://www.youtube.com/watch?v=1lNvVFTv4qg) — Raw caption JSON not fetched
-- [ ] `3q7tGxoRX2A` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=3q7tGxoRX2A) — Raw caption JSON not fetched
-- [ ] `uJ3HlSYxfBw` | - | - | [Part 3 -  Conclusion thereof](https://www.youtube.com/watch?v=uJ3HlSYxfBw) — Raw caption JSON not fetched
-- [ ] `f25mu6Cffj8` | - | - | [Part 4 - Views Regarding Unadis being derived](https://www.youtube.com/watch?v=f25mu6Cffj8) — Raw caption JSON not fetched
-- [ ] `DBPU4u90P5Q` | - | - | [Part 5 - Derivability Acceptable to Bhashyakara](https://www.youtube.com/watch?v=DBPU4u90P5Q) — Raw caption JSON not fetched
-- [ ] `741q6COq27g` | - | - | [Part 6 - Component Meaning Consistency in Unadis](https://www.youtube.com/watch?v=741q6COq27g) — Raw caption JSON not fetched
-- [ ] `30eQgADCKfc` | - | - | [Part 7 - Relation Between Unadi section and Panini's Grammer](https://www.youtube.com/watch?v=30eQgADCKfc) — Raw caption JSON not fetched
-- [ ] `lOCWIkGLA1c` | - | - | [Part 8 - Utility of Unadi Section to Sanskrit Literature](https://www.youtube.com/watch?v=lOCWIkGLA1c) — Raw caption JSON not fetched
-- [ ] `fySCt229LKE` | - | - | [Part 10 - Aitereyopanishad](https://www.youtube.com/watch?v=fySCt229LKE) — Raw caption JSON not fetched
-- [ ] `XXodFXxMk3k` | - | - | [Part 4 - Objections and Answers to prima facie view, mean of the word brahman by denotation vs Conn](https://www.youtube.com/watch?v=XXodFXxMk3k) — Raw caption JSON not fetched
-- [ ] `yges3C8B7gE` | - | - | [Part 5 - Further Objections and answers, meaning of the word Brahman by Denotation and Connotation](https://www.youtube.com/watch?v=yges3C8B7gE) — Raw caption JSON not fetched
-- [ ] `9b2Gd9OacpU` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=9b2Gd9OacpU) — Raw caption JSON not fetched
-- [ ] `-u81_WPz-Ng` | - | - | [Part 3 -   Definition of Verbal Root, its Meaning as Activity](https://www.youtube.com/watch?v=-u81_WPz-Ng) — Raw caption JSON not fetched
-- [ ] `YGVkKvZ2VCw` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=YGVkKvZ2VCw) — Raw caption JSON not fetched
-- [ ] `4wuca5fW95U` | - | - | [Part 2 -  Introduction, Creation from Word, Sentence, Sphota, root born](https://www.youtube.com/watch?v=4wuca5fW95U) — Raw caption JSON not fetched
-- [ ] `7UiEkhswdWk` | - | - | [Part 4 - Meaning of the rules 1.3.1 and 3.1.32, Defining Roots](https://www.youtube.com/watch?v=7UiEkhswdWk) — Raw caption JSON not fetched
-- [ ] `2Lqti1xqhgA` | - | - | [Part 5 - Refining Definition of Activity and Result](https://www.youtube.com/watch?v=2Lqti1xqhgA) — Raw caption JSON not fetched
-- [ ] `FY3bsjELdCk` | - | - | [Part 6 - Activity Definition, Explanation of Vakyapadiya Verse](https://www.youtube.com/watch?v=FY3bsjELdCk) — Raw caption JSON not fetched
-- [ ] `PIAH2yeNT9Q` | - | - | [Part 8 - Meanings of Verbal roots and Suffixes](https://www.youtube.com/watch?v=PIAH2yeNT9Q) — Raw caption JSON not fetched
-- [ ] `-LnJOizdbik` | - | - | [Part 7 - Decision on denotership delimitation](https://www.youtube.com/watch?v=-LnJOizdbik) — Raw caption JSON not fetched
-- [ ] `-53FGFux9gY` | - | - | [Part 9 - Meaning of Lakaras Tenses and Moods](https://www.youtube.com/watch?v=-53FGFux9gY) — Raw caption JSON not fetched
-- [ ] `O4arOnr-V6M` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=O4arOnr-V6M) — Raw caption JSON not fetched
-- [ ] `GLm_kvnh7q8` | - | - | [Part3 - Recourse to Unreal only Apperent system to explain, Discussion on potent words form compound](https://www.youtube.com/watch?v=GLm_kvnh7q8) — Raw caption JSON not fetched
-- [ ] `6NVeUM7aGic` | - | - | [Part4 - Worldy Example in Commentary to Illustrate leaving one's own sense discussion about Manjusha](https://www.youtube.com/watch?v=6NVeUM7aGic) — Raw caption JSON not fetched
-- [ ] `K04kHdAr9ng` | - | - | [Part 5 -  On Sense denoting potency of words, relations between parts and whole](https://www.youtube.com/watch?v=K04kHdAr9ng) — Raw caption JSON not fetched
-- [ ] `oLYyDDWDJh4` | - | - | [Part 6 -  If experts are divided in their opinion, what would grammarians do](https://www.youtube.com/watch?v=oLYyDDWDJh4) — Raw caption JSON not fetched
-- [ ] `wtYNXDR7xYk` | - | - | [Part 7 - Holding sound, meaning and relation eternal,grammarians  are caught in quicksand on this.](https://www.youtube.com/watch?v=wtYNXDR7xYk) — Raw caption JSON not fetched
-- [ ] `bkgNtDX7MAA` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=bkgNtDX7MAA) — Raw caption JSON not fetched
-- [ ] `daajWcpJNuI` | - | - | [Part 2 - Introduction to the Augment 'it in ashtadhyayi](https://www.youtube.com/watch?v=daajWcpJNuI) — Raw caption JSON not fetched
-- [ ] `QRnMN1hjhY4` | - | - | [Part 3 - Four Types of Suffixes prescribed after roots in 3rd chap](https://www.youtube.com/watch?v=QRnMN1hjhY4) — Raw caption JSON not fetched
-- [ ] `7kjGXjH5Ofk` | - | - | [Part 4 - Roots with and without 'it'](https://www.youtube.com/watch?v=7kjGXjH5Ofk) — Raw caption JSON not fetched
-- [ ] `i6hXaMgrqew` | - | - | [Part 5 - Particulars of Augment 'it' for suffix 'lit'](https://www.youtube.com/watch?v=i6hXaMgrqew) — Raw caption JSON not fetched
-- [ ] `9yQdxh3X0rY` | - | - | [Part 6 - Particulars of Augment 'it' for suffix 'ksavu'](https://www.youtube.com/watch?v=9yQdxh3X0rY) — Raw caption JSON not fetched
-- [ ] `18I-bKxCQdM` | - | - | [Part 7 - Particulars of augment 'it' for suffix 'sya'](https://www.youtube.com/watch?v=18I-bKxCQdM) — Raw caption JSON not fetched
-- [ ] `U9wgfei7JvE` | - | - | [Part 8  - Particulars of Augment 'it' for suffix 'kse' , 'se', 'sen', 'sip', 'sic', 'san'](https://www.youtube.com/watch?v=U9wgfei7JvE) — Raw caption JSON not fetched
-- [ ] `QHkC_cW_VVk` | - | - | [Part 9 - Particulars of Augment 'it' for suffix  'siyut', and 'tas'](https://www.youtube.com/watch?v=QHkC_cW_VVk) — Raw caption JSON not fetched
-- [ ] `I-JsKOpfGKs` | - | - | [Part 10  - Particulars of Augment 'it for suffix Trc, Trumun to Ktin](https://www.youtube.com/watch?v=I-JsKOpfGKs) — Raw caption JSON not fetched
-- [ ] `2c_-z-la3uU` | - | - | [Part 11 - Particulars of Augment 'it' for suffix 'ktva'](https://www.youtube.com/watch?v=2c_-z-la3uU) — Raw caption JSON not fetched
-- [ ] `2xQB--KNsVo` | - | - | [Part 6 - Discussion in TatvaMuktaKalapa](https://www.youtube.com/watch?v=2xQB--KNsVo) — Raw caption JSON not fetched
-- [ ] `CnadY1tljjQ` | - | - | [Part 12 -  Particulars of Augment 'it' for suffix 'kta' and 'ktavatu'](https://www.youtube.com/watch?v=CnadY1tljjQ) — Raw caption JSON not fetched
-- [ ] `KbHCOGvwYNM` | - | - | [प्रा. पण्डितराजः एन्. टी. श्रीनिवास अय्यङ्गार -  व्याकरण शास्त्र परिचयः](https://www.youtube.com/watch?v=KbHCOGvwYNM) — Raw caption JSON not fetched
-- [ ] `2EzAjD-XvlY` | - | - | [Part 3 - Preamble of Madhva Bhasya, Lord's Incarnations etc](https://www.youtube.com/watch?v=2EzAjD-XvlY) — Raw caption JSON not fetched
-- [ ] `TQr5xQBuFjs` | - | - | [Part 4 - Uniqueness of Madhva Bhashya, Duties must even for Seekers](https://www.youtube.com/watch?v=TQr5xQBuFjs) — Raw caption JSON not fetched
-- [ ] `Y_SzDGK1nUo` | - | - | [Part 5 - On Entrants and Accomplished & Self Dharma, Social etc](https://www.youtube.com/watch?v=Y_SzDGK1nUo) — Raw caption JSON not fetched
-- [ ] `ptlwahWWHhA` | - | - | [Part 6 - Regarding Meaning of the Word Prajna Vada](https://www.youtube.com/watch?v=ptlwahWWHhA) — Raw caption JSON not fetched
-- [ ] `jK8VF8euXbs` | - | - | [Part 7 - Sample Special Comments in Madhva Bhasya](https://www.youtube.com/watch?v=jK8VF8euXbs) — Raw caption JSON not fetched
-- [ ] `Po-uCZS_Swk` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=Po-uCZS_Swk) — Raw caption JSON not fetched
-- [ ] `jYwwXV85poo` | - | - | [Part 2 - Structure and Contents of Mimamsa](https://www.youtube.com/watch?v=jYwwXV85poo) — Raw caption JSON not fetched
-- [ ] `5ng9IoWbxB8` | - | - | [Part 3 - Bhatta and Prabhakara Systems, works in both](https://www.youtube.com/watch?v=5ng9IoWbxB8) — Raw caption JSON not fetched
-- [ ] `Qd-69UgB0R4` | - | - | [Part 4 - Bhatta & Prabhakara Khyati Vada and Sentential import.](https://www.youtube.com/watch?v=Qd-69UgB0R4) — Raw caption JSON not fetched
-- [ ] `Os3liBXVSrI` | - | - | [Part 5 - Akhyati Vada of Prabhakara](https://www.youtube.com/watch?v=Os3liBXVSrI) — Raw caption JSON not fetched
-- [ ] `6cdJB3YW8RY` | - | - | [Part 6 - Abhinava Anyathakhyati of Dvaita](https://www.youtube.com/watch?v=6cdJB3YW8RY) — Raw caption JSON not fetched
-- [ ] `jFhmvQlFwxA` | - | - | [Part 7 - Satkhyati Vada of Vishistadvaita](https://www.youtube.com/watch?v=jFhmvQlFwxA) — Raw caption JSON not fetched
-- [ ] `NefjHJYm4co` | - | - | [Part 9 - Q & A Session](https://www.youtube.com/watch?v=NefjHJYm4co) — Raw caption JSON not fetched
+- [ ] `N0vqDCUVzDU` | - | 55:28 | [Prapannā's  - Uttarakṛtya- Sri. U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=N0vqDCUVzDU) — en: noise/foreign ratio 42%
+- [ ] `5ng9IoWbxB8` | - | 8:48 | [Part 3 - Bhatta and Prabhakara Systems, works in both](https://www.youtube.com/watch?v=5ng9IoWbxB8) — en: noise/foreign ratio 38%
+- [ ] `Os3liBXVSrI` | - | 6:15 | [Part 5 - Akhyati Vada of Prabhakara](https://www.youtube.com/watch?v=Os3liBXVSrI) — en: noise/foreign ratio 68%
+- [ ] `6cdJB3YW8RY` | - | 4:34 | [Part 6 - Abhinava Anyathakhyati of Dvaita](https://www.youtube.com/watch?v=6cdJB3YW8RY) — en: noise/foreign ratio 42%
+
+## Misdetected caption language (231)
+
+- [ ] `i5CUXuqcBiQ` | - | 1:11:06 | [Krishna Yajur Veda Books Release ( in Kannada) -  Talk by U.Ve.Sogathur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=i5CUXuqcBiQ) — available=[kn]
+- [ ] `JycD_jVlz_Q` | - | 1:05:00 | [शास्त्रीयनियमनाधिकारम् - Śāstrīyaniyamanādhikāram - U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=JycD_jVlz_Q) — available=[kn]
+- [ ] `_XOJ45jTzS4` | - | 28:48 | [38 இரண்டாம் திருவந்தாதி (Iraṇḍām Tiruvandādi)](https://www.youtube.com/watch?v=_XOJ45jTzS4) — available=[ml]
+- [ ] `OeYmD4b9BVQ` | - | 28:10 | [39 மூன்றாம் திருவந்தாதி (Mūṉṟām Tiruvandādi)](https://www.youtube.com/watch?v=OeYmD4b9BVQ) — available=[ml]
+- [ ] `wZAeIAxwO-M` | - | 29:20 | [37 முதல் திருவந்தாதி (Mudal Tiruvandādi)](https://www.youtube.com/watch?v=wZAeIAxwO-M) — available=[ml]
+- [ ] `M7fc6RirABY` | - | 6:38 | [11 திருப்பள்ளியெழுச்சி (Tiruppaḷḷiyeẕucci)](https://www.youtube.com/watch?v=M7fc6RirABY) — available=[ml]
+- [ ] `5Qs6s6Prwhg` | - | 16:32 | [10 திருமாலை (Tirumālai)](https://www.youtube.com/watch?v=5Qs6s6Prwhg) — available=[ml]
+- [ ] `0wDQSP_M9Lw` | - | 34:31 | [24 பெரிய திருமொழி (Periya Tirumoẕi) பதினோராம் பத்து (Eleventh Centum)](https://www.youtube.com/watch?v=0wDQSP_M9Lw) — available=[ml]
+- [ ] `ZoVczBVyD4Y` | - | 38:36 | [22 பெரிய திருமொழி (Periya Tirumoẕi) | ஒன்பதாம் பத்து (Ninth Centum)](https://www.youtube.com/watch?v=ZoVczBVyD4Y) — available=[ml]
+- [ ] `QVev9x1TtsU` | - | 38:07 | [21 பெரிய திருமொழி (Periya Tirumoẕi) | எட்டாம் பத்து (Eighth Centum)](https://www.youtube.com/watch?v=QVev9x1TtsU) — available=[ml]
+- [ ] `lIBwEuNS7go` | - | 38:24 | [20 பெரிய திருமொழி (Periya Tirumoẕi) | ஏழாம் பத்து (Seventh Centum)](https://www.youtube.com/watch?v=lIBwEuNS7go) — available=[ml]
+- [ ] `rSu3diHnQU0` | - | 34:45 | [19 பெரிய திருமொழி (Periya Tirumoẕi) | ஆறாம் பத்து (Sixth Centum)](https://www.youtube.com/watch?v=rSu3diHnQU0) — available=[ml]
+- [ ] `4tIcCbZY0fo` | - | 37:38 | [18 பெரிய திருமொழி (Periya Tirumoẕi) | ஐந்தாம் பத்து (Fifth Centum)](https://www.youtube.com/watch?v=4tIcCbZY0fo) — available=[ml]
+- [ ] `JAChM5CxoQw` | - | 35:18 | [17 பெரிய திருமொழி (Periya Tirumoẕi) | நான்காம் பத்து (Fourth Centum)](https://www.youtube.com/watch?v=JAChM5CxoQw) — available=[ml]
+- [ ] `k1Jy-I3X2cI` | - | 44:21 | [16 பெரிய திருமொழி (Periya Tirumoẕi) | மூன்றாம் பத்து (Third Centum)](https://www.youtube.com/watch?v=k1Jy-I3X2cI) — available=[ml]
+- [ ] `dqgEIaBRoBE` | - | 42:45 | [15 பெரிய திருமொழி (Periya Tirumoẕi) | இரண்டாம் பத்து (Second Centum)](https://www.youtube.com/watch?v=dqgEIaBRoBE) — available=[ml]
+- [ ] `oUk8zkIi-I0` | - | 42:04 | [14 பெரிய திருமொழி (Periya Tirumoẕi) | முதற் பத்து (First Centum)](https://www.youtube.com/watch?v=oUk8zkIi-I0) — available=[ml]
+- [ ] `YUs43F8K6OI` | - | 55:15 | [36 திருவாய்மொழி (Tiruvāymoẕi) | பத்தாம் பத்து (Tenth Centum)](https://www.youtube.com/watch?v=YUs43F8K6OI) — available=[ml]
+- [ ] `nunO2sN-_lQ` | - | 45:10 | [35 திருவாய்மொழி (Tiruvāymoẕi) | ஒன்பதாம் பத்து (Ninth Centum)](https://www.youtube.com/watch?v=nunO2sN-_lQ) — available=[ml]
+- [ ] `-UXWEcvwEkQ` | - | 33:54 | [34 திருவாய்மொழி (Tiruvāymoẕi) | எட்டாம் பத்து (Eighth Centum)](https://www.youtube.com/watch?v=-UXWEcvwEkQ) — available=[ml]
+- [ ] `a9ZR9aVsjjU` | - | 38:31 | [33 திருவாய்மொழி (Tiruvāymoẕi) | ஏழாம் பத்து (Seventh Centum)](https://www.youtube.com/watch?v=a9ZR9aVsjjU) — available=[ml]
+- [ ] `kWMn_43S4Qk` | - | 36:55 | [31 திருவாய்மொழி (Tiruvāymoẕi) | ஐந்தாம் பத்து (Fifth Centum)](https://www.youtube.com/watch?v=kWMn_43S4Qk) — available=[ml]
+- [ ] `Gyl3Or-B37w` | - | 30:29 | [28 Tiruvāymoẕi | Second Centum](https://www.youtube.com/watch?v=Gyl3Or-B37w) — available=[ml]
+- [ ] `nFui9O9d1Dc` | - | 1:08:27 | [Vedartha Sangraha -  Sri .U .Ve.Sohattur Dr .P. Ramanujachar Swami](https://www.youtube.com/watch?v=nFui9O9d1Dc) — available=[kn]
+- [ ] `KFvK95UoRv0` | - | 38:59 | [VEDĀṄGA & VEDA BHĀṢYA Workshop - Keynote Address @ Sastra University - Dr. P. Ramanujachar](https://www.youtube.com/watch?v=KFvK95UoRv0) — available=[kn]
+- [ ] `Sh4iZ8CoOZw` | - | 31:45 | [Vedartha-Sadas - अश्वप्रतिग्रहेष्टिः  Vishnu Vardhan (Sishya of Sohattur Dr P Ramanujachar Swami).](https://www.youtube.com/watch?v=Sh4iZ8CoOZw) — available=[id]
+- [ ] `OpKdMffzjFM` | - | 1:02:25 | [Vedartha-Sadas-1-Introduction-Vijayadashami (13-10-2024) - Sri U Ve Sohattur Dr P Ramanujachar Swami](https://www.youtube.com/watch?v=OpKdMffzjFM) — available=[ar]
+- [ ] `mFWNB8WeiVc` | - | 3:36 | [Addressing by PujyaSri MadhavaPriyadas Swamiji, SwamiNarayanVedaPathashala, Ahmedabad](https://www.youtube.com/watch?v=mFWNB8WeiVc) — available=[hi]
+- [ ] `3UOlV_cGTSA` | - | 49:51 | [पदप्रक्रिया - Presentation by Vedanga Atreya (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=3UOlV_cGTSA) — available=[kn]
+- [ ] `Z6VUWTi5KHc` | - | 12:47 | [समुद्रङ्गच्छ स्वाहा (तै.सं.1.3.11.1) - Presentation By Vishnu Vardhan (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=Z6VUWTi5KHc) — available=[te]
+- [ ] `ewn19KZinhU` | - | 25:44 | [Tiruppavai - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami.](https://www.youtube.com/watch?v=ewn19KZinhU) — available=[ar]
+- [ ] `lRch99DurvA` | - | 1:18:00 | [திருவாய்மொழி 5ம் பத்து - Tiruvaimozhi (5th Centum Sāram) - 27-12-2023 (शोभकृत् संवत्सरः)](https://www.youtube.com/watch?v=lRch99DurvA) — available=[id]
+- [ ] `N2ZIQRAd6vA` | - | 37:39 | [Gita Bhāshya -  ಆಚಾರ್ಯ ರಾಮಾನುಜರ ಗೀತಾಚಿಂತನೆ - 23-12-2023 (शोभकृत् संवत्सरः)](https://www.youtube.com/watch?v=N2ZIQRAd6vA) — available=[id]
+- [ ] `8M_AjC7Ku0I` | - | 1:07:17 | [Vēdaḥ, Purāṇa, Divyaprabandhaṃ (TTD organized ) -  Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=8M_AjC7Ku0I) — available=[ar]
+- [ ] `wXv-qW7S3F8` | - | 16:29 | [वेदेषु भक्तिः - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami.](https://www.youtube.com/watch?v=wXv-qW7S3F8) — available=[hi]
+- [ ] `MBN4MsTu960` | - | 1:54:27 | [वैदिक अनुसन्धान संशोधने आधुनिक सङ्गणक दूरसम्पर्क माध्यमसहायता](https://www.youtube.com/watch?v=MBN4MsTu960) — available=[hi]
+- [ ] `qUormYbCACM` | - | 4:30 | [Part 9 - Objections in Bhāṭṭa Rahasyam to being not linked to strong adversity](https://www.youtube.com/watch?v=qUormYbCACM) — available=[tr]
+- [ ] `42kKue7pVSs` | - | 3:25 | [Part 10 - Replies to Bhāṭṭa Rahasyam Queries](https://www.youtube.com/watch?v=42kKue7pVSs) — available=[tr]
+- [ ] `7fSEndUobmE` | - | 5:12 | [Part 11 - Conclusion](https://www.youtube.com/watch?v=7fSEndUobmE) — available=[ar]
+- [ ] `rQFlSmmf1pk` | - | 13:40 | [Part 5  - Logicians View](https://www.youtube.com/watch?v=rQFlSmmf1pk) — available=[hi]
+- [ ] `hx6xDgz3bVI` | - | 6:21 | [Part 6 - New ViewPoint - Vishistadvaita](https://www.youtube.com/watch?v=hx6xDgz3bVI) — available=[hi]
+- [ ] `UmTf6A7I6BY` | - | 2:57 | [Part 4 - View of Mimamsakas Epistemologists](https://www.youtube.com/watch?v=UmTf6A7I6BY) — available=[hi]
+- [ ] `mUSU-xm-ls0` | - | 21:48 | [Part 3 - Grammarians View](https://www.youtube.com/watch?v=mUSU-xm-ls0) — available=[hi]
+- [ ] `VymJKpHb1CI` | - | 10:52 | [Part 2 - Introduction and Definition of Main Qualificand](https://www.youtube.com/watch?v=VymJKpHb1CI) — available=[ar]
+- [ ] `SCoMrsK0HpQ` | - | 1:01 | [Part 1 - Overview](https://www.youtube.com/watch?v=SCoMrsK0HpQ) — available=[hi]
+- [ ] `u-FBM1Kr1wk` | - | 15:02 | [Part 8 - Replies to TarkaTāṇḍava Queries](https://www.youtube.com/watch?v=u-FBM1Kr1wk) — available=[ar]
+- [ ] `h_wpUi7cPsA` | - | 5:31 | [Part 7 - Objections in TarkaTāṇḍava to being not linked to strong adversity](https://www.youtube.com/watch?v=h_wpUi7cPsA) — available=[tr]
+- [ ] `6AxqenqwoYE` | - | 22:59 | [Part 6 - Objections by Khaṇḍadeva in Bhāṭṭa Rahasyam, Replies](https://www.youtube.com/watch?v=6AxqenqwoYE) — available=[ar]
+- [ ] `ubXEqDJHvHU` | - | 5:27 | [Part 5 - Replies to Kusumāñjali Queries](https://www.youtube.com/watch?v=ubXEqDJHvHU) — available=[ar]
+- [ ] `LoawLg_RyK4` | - | 4:15 | [Part 6 - Difference in knowledge as substrate and attribute](https://www.youtube.com/watch?v=LoawLg_RyK4) — available=[hi]
+- [ ] `S3KeuXRG-0s` | - | 11:16 | [Part 4  - Objections in Kusumāñjali to Injunction As Means of Desire](https://www.youtube.com/watch?v=S3KeuXRG-0s) — available=[ar]
+- [ ] `fVSR-ZM1BGg` | - | 1:06 | [Part 4 - Uniqueness of Madhva Bhashya, duties must even for seekers](https://www.youtube.com/watch?v=fVSR-ZM1BGg) — available=[hi]
+- [ ] `GRCJ-r_Culc` | - | 12:57 | [Part 3 - Preamble of Madhva Bhasya, Lord's Incarnations etc](https://www.youtube.com/watch?v=GRCJ-r_Culc) — available=[ar]
+- [ ] `hHFVA3SPx34` | - | 12:05 | [Part 3 - Views of Grammarians etc , On Injunction](https://www.youtube.com/watch?v=hHFVA3SPx34) — available=[ar]
+- [ ] `IylocSOsDfU` | - | 7:52 | [Part 2  - Meaning of Injunction is the tried means of Desire, Do Ability and Non Linkage to Strong.](https://www.youtube.com/watch?v=IylocSOsDfU) — available=[hi]
+- [ ] `aFOFNQ0f4uc` | - | 1:57 | [Part 1 - Overview](https://www.youtube.com/watch?v=aFOFNQ0f4uc) — available=[hi]
+- [ ] `WGvfWzrAv8s` | - | 27:20 | [Part 14 - Questions and Answer Session](https://www.youtube.com/watch?v=WGvfWzrAv8s) — available=[ar]
+- [ ] `wEdEFtsWTOM` | - | 8:20 | [Part 12 - Waking and Dream States](https://www.youtube.com/watch?v=wEdEFtsWTOM) — available=[hi]
+- [ ] `T7KFU9m5Ssc` | - | 7:18 | [Part 13 - Difference between them](https://www.youtube.com/watch?v=T7KFU9m5Ssc) — available=[hi]
+- [ ] `3IIztrWmdyA` | - | 13:46 | [Part 11 - Doctrine of Three States](https://www.youtube.com/watch?v=3IIztrWmdyA) — available=[ar]
+- [ ] `Ht-GKXEMYm8` | - | 3:19 | [Part 10 - About Knowledge of Self](https://www.youtube.com/watch?v=Ht-GKXEMYm8) — available=[hi]
+- [ ] `f9AKVAOAYWc` | - | 5:53 | [Part 9 - Various Doctrines in Upanishads doctrine of course effect](https://www.youtube.com/watch?v=f9AKVAOAYWc) — available=[ar]
+- [ ] `dilVpSzJdD8` | - | 8:02 | [Part 8 - Meaning of ‘I’, Question & Answer on Nescience](https://www.youtube.com/watch?v=dilVpSzJdD8) — available=[hi]
+- [ ] `lgiGTktfqLs` | - | 7:35 | [Part 7 - Erroneous Cognition, its Denial by Scripture, Doctrine of Superimposition](https://www.youtube.com/watch?v=lgiGTktfqLs) — available=[hi]
+- [ ] `Z0Po7yD8vQ0` | - | 6:51 | [Part 6 - Summary of 10 Upanishads, specific Doctrines on Nescince](https://www.youtube.com/watch?v=Z0Po7yD8vQ0) — available=[hi]
+- [ ] `NPhzwKZ8dgc` | - | 6:52 | [Part 5 - Four General, Universal Attributes As Prerequisites](https://www.youtube.com/watch?v=NPhzwKZ8dgc) — available=[hi]
+- [ ] `HKdJFM_6Aps` | - | 6:03 | [Part 4 - Upanishads - Numbers, etc 10 or 13](https://www.youtube.com/watch?v=HKdJFM_6Aps) — available=[ar]
+- [ ] `4zbIf6Y-p6k` | - | 4:23 | [Part 3 - Four fold Appendages – Authority, Topic, Relation, Purpose](https://www.youtube.com/watch?v=4zbIf6Y-p6k) — available=[hi]
+- [ ] `4_agk_uU40A` | - | 8:49 | [Part 2 - Introduction to Upanishat - Vedanta, Brahma Vidya Meditation, Knowledge of Soul, Secret](https://www.youtube.com/watch?v=4_agk_uU40A) — available=[hi]
+- [ ] `LONJmmpC3-8` | - | 2:05 | [Part 1 - Overview](https://www.youtube.com/watch?v=LONJmmpC3-8) — available=[ar]
+- [ ] `9Gar0JpWXr8` | - | 4:53 | [Part 9 - Maxims in Support of such position, Conclusion](https://www.youtube.com/watch?v=9Gar0JpWXr8) — available=[hi]
+- [ ] `9IvRRlEYDa8` | - | 4:08 | [Part 8 - Establishing Auspicious Qualities, 'Yoga Rudhi', Connotation of Learned Seers](https://www.youtube.com/watch?v=9IvRRlEYDa8) — available=[hi]
+- [ ] `b9WMr6V5I5s` | - | 6:19 | [Part 7 - Scriptures, Reasoning, Explaining Inactiveness of Brahman](https://www.youtube.com/watch?v=b9WMr6V5I5s) — available=[hi]
+- [ ] `V8IHHm8J3kM` | - | 8:22 | [Part 6 - Established View, Importance of Universal Cause, Sources](https://www.youtube.com/watch?v=V8IHHm8J3kM) — available=[hi]
+- [ ] `ToN-cLDXqbA` | - | 11:21 | [Part 3 - Line of thought, cause effects in prima facie view, maxim of Rathakara Adhikara in Mimamsa](https://www.youtube.com/watch?v=ToN-cLDXqbA) — available=[hi]
+- [ ] `nkgPUnCvEVI` | - | 8:36 | [Part 2 - Introduction, Sutra 1 1 2, Prima Facie, Brahman Denotes Soul](https://www.youtube.com/watch?v=nkgPUnCvEVI) — available=[hi]
+- [ ] `BpTehLTmTT8` | - | 1:57 | [Part 1 - Overview](https://www.youtube.com/watch?v=BpTehLTmTT8) — available=[ar]
+- [ ] `7kjue6EN8DU` | - | 4:26 | [Part 11 - Related Topic, Unafflicated by pain, on Visavrupa](https://www.youtube.com/watch?v=7kjue6EN8DU) — available=[hi]
+- [ ] `GDDNunjGIfI` | - | 4:04 | [Part 10 - A Possible Solution](https://www.youtube.com/watch?v=GDDNunjGIfI) — available=[hi]
+- [ ] `bYp_jmi2ARM` | - | 4:58 | [Part 9 - Experience of pain and pleasure due to mistaken](https://www.youtube.com/watch?v=bYp_jmi2ARM) — available=[hi]
+- [ ] `NMzI6yNt4l0` | - | 8:48 | [Part 8 - Incidental Discussion, Conclusion of Matra Sparsa](https://www.youtube.com/watch?v=NMzI6yNt4l0) — available=[hi]
+- [ ] `b57ajhJWLAY` | - | 1:42 | [Part 1 - Overview](https://www.youtube.com/watch?v=b57ajhJWLAY) — available=[ar]
+- [ ] `ZaOXGrs44sE` | - | 4:07 | [Part 1 - Overview](https://www.youtube.com/watch?v=ZaOXGrs44sE) — available=[hi]
+- [ ] `gIKwiO7BYJA` | - | 6:20 | [Part 10 - Aitereyopanishad - श्री. प्रा. ए. हरिदास भट्टः](https://www.youtube.com/watch?v=gIKwiO7BYJA) — available=[hi]
+- [ ] `OFfq4QRpLAE` | - | 3:26 | [Part 9 - Taittiriyopanishad](https://www.youtube.com/watch?v=OFfq4QRpLAE) — available=[hi]
+- [ ] `3ramrfXJEyQ` | - | 6:53 | [Part 2 - Introduction, Greatness of Gita](https://www.youtube.com/watch?v=3ramrfXJEyQ) — available=[hi]
+- [ ] `88f0oANZYmY` | - | 3:59 | [Part 11 - Sutra Atmeti Toopagacchanti, Meaning of Atma, Jiva and Isvara](https://www.youtube.com/watch?v=88f0oANZYmY) — available=[hi]
+- [ ] `-eUFxrNri2A` | - | 3:47 | [Part 10 - Sutra Angitvanupapa, Anyathanupapa](https://www.youtube.com/watch?v=-eUFxrNri2A) — available=[hi]
+- [ ] `ARfxQYZqOw0` | - | 5:30 | [Part 9 - Alternatives in Sankhya Objective, Sutra Purushasma](https://www.youtube.com/watch?v=ARfxQYZqOw0) — available=[hi]
+- [ ] `OWwT8Z29MY0` | - | 3:33 | [Part 8 - Sutras, Trnadivat, Abhyupagame, Explaining Lack of Utility](https://www.youtube.com/watch?v=OWwT8Z29MY0) — available=[hi]
+- [ ] `BQ2viixA61g` | - | 5:43 | [Part 7 - Sutras Payombuvaccet, Upasamhara, Vyatirekanavas](https://www.youtube.com/watch?v=BQ2viixA61g) — available=[hi]
+- [ ] `CmCFG1MSos4` | - | 3:13 | [Part 6 - On Atma, Essence, Endeavours, Q & A, Theory of ‘Avidya’](https://www.youtube.com/watch?v=CmCFG1MSos4) — available=[hi]
+- [ ] `p704A-C8f1s` | - | 4:17 | [Part 5 - Query of Opponent, on Pravrtti, Reply, Conclusion, Carvaka refuted](https://www.youtube.com/watch?v=p704A-C8f1s) — available=[hi]
+- [ ] `WTLtRGMAMpo` | - | 6:00 | [Part 4 - Fitness, Meaning of ‘Ca’, Refuting ‘due to pravrtti’, reason](https://www.youtube.com/watch?v=WTLtRGMAMpo) — available=[hi]
+- [ ] `AatRRi1FazI` | - | 5:15 | [Part 3 - 1st Sutra - Sankhya’s View, Inanimate Example, Query on Animate](https://www.youtube.com/watch?v=AatRRi1FazI) — available=[hi]
+- [ ] `PHVttzvXN_U` | - | 5:07 | [Part 2 - Introduction, Justifying Refutation of Opposite views, Prima Facie View](https://www.youtube.com/watch?v=PHVttzvXN_U) — available=[hi]
+- [ ] `8odY1UH9hYw` | - | 3:32 | [Part 1 - Overview](https://www.youtube.com/watch?v=8odY1UH9hYw) — available=[hi]
+- [ ] `Ihk20pLL8tI` | - | 4:53 | [Part 2 - Introduction, Gita is the Gist of Vedas, Six parameters for purport](https://www.youtube.com/watch?v=Ihk20pLL8tI) — available=[hi]
+- [ ] `FEwOTvLvvsA` | - | 4:01 | [Part 13 - About Surrender, Concluding Purport Deciders](https://www.youtube.com/watch?v=FEwOTvLvvsA) — available=[hi]
+- [ ] `1vO7zmEtyn0` | - | 2:26 | [Part 12 - Devotion, Dharma, Attached and Detached Activities](https://www.youtube.com/watch?v=1vO7zmEtyn0) — available=[hi]
+- [ ] `0iFH8uwYl0k` | - | 4:54 | [Part 11 - Enumeration of Summary of Chapters, Karma and Jnana Interrelation](https://www.youtube.com/watch?v=0iFH8uwYl0k) — available=[hi]
+- [ ] `cZCUXXkEivI` | - | 3:08 | [Part 10 - (8,9,10,11 Chapters Summary), Omkara, Paramatma, Visvarupa](https://www.youtube.com/watch?v=cZCUXXkEivI) — available=[hi]
+- [ ] `-38E6Ob1iOo` | - | 6:40 | [Part 9 - 6th & 7th Chap Summary, Meditation, About Yogis, (4 types)](https://www.youtube.com/watch?v=-38E6Ob1iOo) — available=[hi]
+- [ ] `v5hAsIND0hI` | - | 4:04 | [Part 8 - 5th Chap Summary, Elucidation of the Word 'Yoga'](https://www.youtube.com/watch?v=v5hAsIND0hI) — available=[hi]
+- [ ] `pUns2wa0Zlg` | - | 5:01 | [Part 7 - 4th Chap Summary on Incarnation, Figurative Use, Knowing Self, Guru](https://www.youtube.com/watch?v=pUns2wa0Zlg) — available=[hi]
+- [ ] `-zZ_7WBuhxU` | - | 3:35 | [Part 6 - Meanings of Words, Sankhya, Yoga, Karma, Jnana etc](https://www.youtube.com/watch?v=-zZ_7WBuhxU) — available=[hi]
+- [ ] `Vd9JEmTJKck` | - | 4:57 | [Part 5 - Summary of 1st and 2nd Chapter Meanings](https://www.youtube.com/watch?v=Vd9JEmTJKck) — available=[hi]
+- [ ] `9MDroMvCqMI` | - | 7:01 | [Part 4 -  Clearing Sorrow and Illusion, Start and End in Tune, Karma Bhakti etc](https://www.youtube.com/watch?v=9MDroMvCqMI) — available=[hi]
+- [ ] `1AqtAeVSpKY` | - | 6:16 | [Part 3 - Four Relata, Sorrow and Illusion cause bondage, Right Knowledge needed](https://www.youtube.com/watch?v=1AqtAeVSpKY) — available=[hi]
+- [ ] `mz3Jp34TlLs` | - | 3:18 | [Part 1 - Overview](https://www.youtube.com/watch?v=mz3Jp34TlLs) — available=[hi]
+- [ ] `V17SqAUhZPI` | - | 5:28 | [Part 7 - Reasoning Behind Established View](https://www.youtube.com/watch?v=V17SqAUhZPI) — available=[hi]
+- [ ] `LYQdQ5IEp2Y` | - | 4:17 | [Part 6 - Conclusion of Prima Facie View, its Rejection, Alternative](https://www.youtube.com/watch?v=LYQdQ5IEp2Y) — available=[ar]
+- [ ] `VwEr2eJWllo` | - | 7:17 | [Part 5 - Query Reply and Refinements to Definition](https://www.youtube.com/watch?v=VwEr2eJWllo) — available=[hi]
+- [ ] `LL1iGo8blzQ` | - | 7:02 | [Part 4 - Old and New views, Prima Facie Objection, Examination](https://www.youtube.com/watch?v=LL1iGo8blzQ) — available=[hi]
+- [ ] `fi_B35Arqg0` | - | 4:45 | [Part 3  - Inference its Components has Cause in Probans, Discussion](https://www.youtube.com/watch?v=fi_B35Arqg0) — available=[hi]
+- [ ] `K_BIFwMOFHI` | - | 7:10 | [Part 2 - Introduction, 1st Sutra, Permanent Cessation of Sorrow is Goal](https://www.youtube.com/watch?v=K_BIFwMOFHI) — available=[hi]
+- [ ] `vHDqxSoy0f0` | - | 1:20 | [Part 1 - Overview](https://www.youtube.com/watch?v=vHDqxSoy0f0) — available=[ar]
+- [ ] `KZSwVwPkWQ0` | - | 6:34 | [Part 8 - Modern View, Query Reply](https://www.youtube.com/watch?v=KZSwVwPkWQ0) — available=[hi]
+- [ ] `HGCUuhYbIxI` | - | 1:08 | [Part 1 - Overview](https://www.youtube.com/watch?v=HGCUuhYbIxI) — available=[ar]
+- [ ] `iwYCr_M4oNI` | - | 4:08 | [Part 2 - Introducrion, Inference, Need of Concomitance](https://www.youtube.com/watch?v=iwYCr_M4oNI) — available=[hi]
+- [ ] `_fnYTrhJmIY` | - | 5:05 | [Part 4 - 1st Definition, Examination for Overunder Reach, Refinements](https://www.youtube.com/watch?v=_fnYTrhJmIY) — available=[hi]
+- [ ] `OnOqQLC7p0U` | - | 6:52 | [Part 5 - Various Examples As Illustrations of Definitions and Refinements](https://www.youtube.com/watch?v=OnOqQLC7p0U) — available=[id]
+- [ ] `WuGTwhjn2pw` | - | 7:22 | [Part 6 - Solutions by Gadadhara, Mthuranatha, Non Existance Based.](https://www.youtube.com/watch?v=WuGTwhjn2pw) — available=[id]
+- [ ] `aKZPdz_Gxn0` | - | 6:33 | [Part 7 - Examination of Under Reach Situations](https://www.youtube.com/watch?v=aKZPdz_Gxn0) — available=[hi]
+- [ ] `BcMH80o4nA8` | - | 7:45 | [Part 8 - Exclusive Substrate Cases Examined, Illustrations.](https://www.youtube.com/watch?v=BcMH80o4nA8) — available=[id]
+- [ ] `FFULbRKcH5A` | - | 5:39 | [Part 9 - Commanlity in 5 Definitions, Examining Forward Concomitance](https://www.youtube.com/watch?v=FFULbRKcH5A) — available=[hi]
+- [ ] `B6fVcG5IEIE` | - | 7:03 | [Part 11 - Solution To Under Reach Problem](https://www.youtube.com/watch?v=B6fVcG5IEIE) — available=[hi]
+- [ ] `O33immfYZYs` | - | 6:08 | [Part 12 - Conclusion Definition, Explanation of Test Cases, Dual Absence](https://www.youtube.com/watch?v=O33immfYZYs) — available=[id]
+- [ ] `12ta52Hq7ho` | - | 3:32 | [Part 7 -  If Sounds are Eternal , How will they get Augmented](https://www.youtube.com/watch?v=12ta52Hq7ho) — available=[hi]
+- [ ] `l-XNQxf8THo` | - | 4:12 | [Part 5  - Logician's Views Examined w.r.t  Part Whole, Query & Reply](https://www.youtube.com/watch?v=l-XNQxf8THo) — available=[hi]
+- [ ] `6B14RUe-jfk` | - | 5:28 | [Part 4 -  Explanation of Metarule and Solution to Objection](https://www.youtube.com/watch?v=6B14RUe-jfk) — available=[hi]
+- [ ] `qHJujE5ULm0` | - | 6:33 | [Part 3 - Preamble to 'Yadagama' Metarule, Objection..](https://www.youtube.com/watch?v=qHJujE5ULm0) — available=[hi]
+- [ ] `Ls8eAYyf1Do` | - | 3:51 | [Part 2 - Introduction, Need for Paribhasha Metarule  and Definition](https://www.youtube.com/watch?v=Ls8eAYyf1Do) — available=[hi]
+- [ ] `Qw0qqk5Shlk` | - | 1:38 | [Part 1 - Overview](https://www.youtube.com/watch?v=Qw0qqk5Shlk) — available=[th]
+- [ ] `9FSVmiEP1EA` | - | 8:07 | [Part 8 - Illustrating Inapplicability of this Metarule wherein Inference](https://www.youtube.com/watch?v=9FSVmiEP1EA) — available=[hi]
+- [ ] `2VqiP9u89KI` | - | 6:07 | [Part 9 - Technical Terms and Metarules maybe need based Andor Enumerated](https://www.youtube.com/watch?v=2VqiP9u89KI) — available=[hi]
+- [ ] `Et33BgrhIbE` | - | 3:10 | [Part 10 -  Explaining the Metarule under need based](https://www.youtube.com/watch?v=Et33BgrhIbE) — available=[hi]
+- [ ] `t6KGaXOm4rE` | - | 7:07 | [Part 4 - Kenopanishad](https://www.youtube.com/watch?v=t6KGaXOm4rE) — available=[hi]
+- [ ] `TMtw7ws8BKY` | - | 11:38 | [Part 5 - Kathopanishad](https://www.youtube.com/watch?v=TMtw7ws8BKY) — available=[hi]
+- [ ] `GgSD6FVcIX8` | - | 1:36:35 | [Part 6 - Prasnopanishad](https://www.youtube.com/watch?v=GgSD6FVcIX8) — available=[hi]
+- [ ] `TsgPVBSJW1k` | - | 17:49 | [Part 7 - Mundakopanishad](https://www.youtube.com/watch?v=TsgPVBSJW1k) — available=[hi]
+- [ ] `vUwyjdLl3cM` | - | 5:51 | [Part 8 - Mandukyopanishad](https://www.youtube.com/watch?v=vUwyjdLl3cM) — available=[hi]
+- [ ] `GBN6bopHFys` | - | 2:09 | [Part 2 - Upanishad Prasthana - Dwaita Vedanta](https://www.youtube.com/watch?v=GBN6bopHFys) — available=[hi]
+- [ ] `5vfEmqScUyI` | - | 7:48 | [Part 3 - Isovasyopanishad](https://www.youtube.com/watch?v=5vfEmqScUyI) — available=[hi]
+- [ ] `rnjahNL2pcM` | - | 6:27 | [Part 13 - Validity of Vedas, Systems of Sankhya](https://www.youtube.com/watch?v=rnjahNL2pcM) — available=[hi]
+- [ ] `0mPHa4ie9v4` | - | 5:29 | [Part 10 - Second and Third Sections](https://www.youtube.com/watch?v=0mPHa4ie9v4) — available=[hi]
+- [ ] `GBFklu97Fic` | - | 2:23 | [Part 9 - Five Conceptual Differences](https://www.youtube.com/watch?v=GBFklu97Fic) — available=[hi]
+- [ ] `_PSiX6SVxxA` | - | 5:31 | [Part 8 - Upanishadic Scriptural Authorities](https://www.youtube.com/watch?v=_PSiX6SVxxA) — available=[hi]
+- [ ] `B-flyfjb3Ko` | - | 6:00 | [Part 7 - Means of release from bondage; meaning of tat tvam asi](https://www.youtube.com/watch?v=B-flyfjb3Ko) — available=[hi]
+- [ ] `CGMv9FYU2_U` | - | 7:22 | [Part 6 - Differences between Brahman and souls, authority for dualism](https://www.youtube.com/watch?v=CGMv9FYU2_U) — available=[hi]
+- [ ] `ajCvLWsfYHg` | - | 2:45 | [Part 5 - Vedas extol Vishnu's supermacy, cognition of existing things](https://www.youtube.com/watch?v=ajCvLWsfYHg) — available=[hi]
+- [ ] `I7KrSAqmXRY` | - | 6:05 | [Part 4 - Validity of knowledge intrinsic invalidity extrinsic   sources](https://www.youtube.com/watch?v=I7KrSAqmXRY) — available=[hi]
+- [ ] `3ZY8vb6gpWc` | - | 7:20 | [Part 3 - Authorlessness of Vedas](https://www.youtube.com/watch?v=3ZY8vb6gpWc) — available=[hi]
+- [ ] `y2JalJdjvi8` | - | 4:33 | [Part 2 - Invocation and Agamas under means of knowledge](https://www.youtube.com/watch?v=y2JalJdjvi8) — available=[hi]
+- [ ] `ryy0YTfPsAQ` | - | 1:21 | [Part 1 - Overview](https://www.youtube.com/watch?v=ryy0YTfPsAQ) — available=[th]
+- [ ] `wZQfzp2VI9Y` | - | 2:27 | [Part 11 - Chandogyopanishad](https://www.youtube.com/watch?v=wZQfzp2VI9Y) — available=[hi]
+- [ ] `gbyOIRX6AcI` | - | 4:58 | [Part 6 - Prasnopanishad](https://www.youtube.com/watch?v=gbyOIRX6AcI) — available=[hi]
+- [ ] `_8KqNEm_czg` | - | 3:25 | [Part 12 - Brhadaranyakopanishad](https://www.youtube.com/watch?v=_8KqNEm_czg) — available=[hi]
+- [ ] `CtssumCkMqU` | - | 6:20 | [Part 6 - Another doubt on substrate in bhashya, diff of 'tin' and 'krt'](https://www.youtube.com/watch?v=CtssumCkMqU) — available=[hi]
+- [ ] `AzTQBBY-nnM` | - | 3:20 | [Part 6 - Reasons for Vyakarana as Vedanga 5 Preservation, Substitution, Augmenting, Brevity, Clarity](https://www.youtube.com/watch?v=AzTQBBY-nnM) — available=[ar]
+- [ ] `aG2EK8dIYyQ` | - | 3:51 | [Part 10 - Activity Inhertiance Vs Object Inherence, different subject](https://www.youtube.com/watch?v=aG2EK8dIYyQ) — available=[hi]
+- [ ] `ZEDzkB7bjBY` | - | 4:42 | [Part 11 - Third Distinction, Doubt and Clarification](https://www.youtube.com/watch?v=ZEDzkB7bjBY) — available=[hi]
+- [ ] `fJg0XHVEU9w` | - | 5:13 | [Part 9 - Basic Distinction 'Like Substance'](https://www.youtube.com/watch?v=fJg0XHVEU9w) — available=[hi]
+- [ ] `6qx9Jl1EYQM` | - | 4:50 | [Part 8 - Interim Discussion, view in bhasya](https://www.youtube.com/watch?v=6qx9Jl1EYQM) — available=[hi]
+- [ ] `3X3xI01X7ic` | - | 7:50 | [Part 7 - Number in impersonal usage in 'titi' based on unique utility](https://www.youtube.com/watch?v=3X3xI01X7ic) — available=[hi]
+- [ ] `OudAYuvL330` | - | 3:15 | [Part 5 - Doubts, discussion on Potency and Potent, Kaiyata and Sekhara](https://www.youtube.com/watch?v=OudAYuvL330) — available=[hi]
+- [ ] `q80PPyrsO-k` | - | 5:23 | [Part 4 - Verbal  and primary derivative difference, Solution in Mahabhasya](https://www.youtube.com/watch?v=q80PPyrsO-k) — available=[hi]
+- [ ] `snOXAmy3ZFQ` | - | 6:41 | [Part 3 -On Meanings, Discussion in bhasya, impersonal issue](https://www.youtube.com/watch?v=snOXAmy3ZFQ) — available=[hi]
+- [ ] `WfBu3Sk1_AU` | - | 6:25 | [Part 2 -  Invocation, Vikarana suffix about its meaning](https://www.youtube.com/watch?v=WfBu3Sk1_AU) — available=[hi]
+- [ ] `Go-gg0MIQK4` | - | 1:31 | [Part 1 - Overview](https://www.youtube.com/watch?v=Go-gg0MIQK4) — available=[ar]
+- [ ] `9vMhE-RJYpc` | - | 0:34 | [Part 1 - Overview](https://www.youtube.com/watch?v=9vMhE-RJYpc) — available=[ar]
+- [ ] `zUpOVq_woTU` | - | 2:34 | [Part 12 - Final Distinction and Conclusion](https://www.youtube.com/watch?v=zUpOVq_woTU) — available=[hi]
+- [ ] `USZKPHkNGiU` | - | 2:56 | [Part 2 - First Sutra – ‘Henceforth, the Doctrine of Words’](https://www.youtube.com/watch?v=USZKPHkNGiU) — available=[ar]
+- [ ] `KVvgJXVCqb0` | - | 3:02 | [Part 3  - Accented speech common to colloquial use and scriptures](https://www.youtube.com/watch?v=KVvgJXVCqb0) — available=[ar]
+- [ ] `gxnGtx0Mdmw` | - | 2:41 | [Part 5 - Vedic Grammar and derivative school](https://www.youtube.com/watch?v=gxnGtx0Mdmw) — available=[hi]
+- [ ] `hDBvmdAEY8E` | - | 1:18 | [Part 8 - On literals and their characteristics](https://www.youtube.com/watch?v=hDBvmdAEY8E) — available=[hi]
+- [ ] `QNU5UDyPQgM` | - | 7:05 | [Part 10 - Women had authority - Case of ‘Anyatarasyam’ option](https://www.youtube.com/watch?v=QNU5UDyPQgM) — available=[ar]
+- [ ] `r_-3IDRCOYE` | - | 7:01 | [Part 11 - Speech Purification by Vēdāṅga and its greatness](https://www.youtube.com/watch?v=r_-3IDRCOYE) — available=[ar]
+- [ ] `gK21mm2bqgs` | - | 6:27 | [Part 12 - Panini's grammar help all Shastras and on its commentaries](https://www.youtube.com/watch?v=gK21mm2bqgs) — available=[ar]
+- [ ] `YtX_UtHOtTE` | - | 1:59 | [Part 1 - Overview](https://www.youtube.com/watch?v=YtX_UtHOtTE) — available=[hi]
+- [ ] `c9mq75Y1I3I` | - | 7:21 | [Part 13 - Review of Vartika and Bhasya in sutra splitting](https://www.youtube.com/watch?v=c9mq75Y1I3I) — available=[ar]
+- [ ] `PWKszgQU5oA` | - | 3:20 | [Part 7 - Special Explanation for the mantra “with 4 horns, 3 legs etc” - Form of Lord Nrisimha](https://www.youtube.com/watch?v=PWKszgQU5oA) — available=[ar]
+- [ ] `1lNvVFTv4qg` | - | 10:02 | [Part 2 - Views on the Authorship of 'Unadi' Section](https://www.youtube.com/watch?v=1lNvVFTv4qg) — available=[ar]
+- [ ] `3q7tGxoRX2A` | - | 1:09 | [Part 1 - Overview](https://www.youtube.com/watch?v=3q7tGxoRX2A) — available=[hi]
+- [ ] `uJ3HlSYxfBw` | - | 3:43 | [Part 3 -  Conclusion thereof](https://www.youtube.com/watch?v=uJ3HlSYxfBw) — available=[hi]
+- [ ] `f25mu6Cffj8` | - | 5:22 | [Part 4 - Views Regarding Unadis being derived](https://www.youtube.com/watch?v=f25mu6Cffj8) — available=[hi]
+- [ ] `DBPU4u90P5Q` | - | 3:39 | [Part 5 - Derivability Acceptable to Bhashyakara](https://www.youtube.com/watch?v=DBPU4u90P5Q) — available=[hi]
+- [ ] `741q6COq27g` | - | 1:52 | [Part 6 - Component Meaning Consistency in Unadis](https://www.youtube.com/watch?v=741q6COq27g) — available=[hi]
+- [ ] `30eQgADCKfc` | - | 3:24 | [Part 7 - Relation Between Unadi section and Panini's Grammer](https://www.youtube.com/watch?v=30eQgADCKfc) — available=[hi]
+- [ ] `fySCt229LKE` | - | 6:02 | [Part 10 - Aitereyopanishad](https://www.youtube.com/watch?v=fySCt229LKE) — available=[hi]
+- [ ] `XXodFXxMk3k` | - | 10:15 | [Part 4 - Objections and Answers to prima facie view, mean of the word brahman by denotation vs Conn](https://www.youtube.com/watch?v=XXodFXxMk3k) — available=[hi]
+- [ ] `yges3C8B7gE` | - | 11:03 | [Part 5 - Further Objections and answers, meaning of the word Brahman by Denotation and Connotation](https://www.youtube.com/watch?v=yges3C8B7gE) — available=[hi]
+- [ ] `9b2Gd9OacpU` | - | 1:42 | [Part 1 - Overview](https://www.youtube.com/watch?v=9b2Gd9OacpU) — available=[ar]
+- [ ] `-u81_WPz-Ng` | - | 6:25 | [Part 3 -   Definition of Verbal Root, its Meaning as Activity](https://www.youtube.com/watch?v=-u81_WPz-Ng) — available=[hi]
+- [ ] `YGVkKvZ2VCw` | - | 1:23 | [Part 1 - Overview](https://www.youtube.com/watch?v=YGVkKvZ2VCw) — available=[hi]
+- [ ] `4wuca5fW95U` | - | 4:48 | [Part 2 -  Introduction, Creation from Word, Sentence, Sphota, root born](https://www.youtube.com/watch?v=4wuca5fW95U) — available=[hi]
+- [ ] `7UiEkhswdWk` | - | 3:54 | [Part 4 - Meaning of the rules 1.3.1 and 3.1.32, Defining Roots](https://www.youtube.com/watch?v=7UiEkhswdWk) — available=[hi]
+- [ ] `2Lqti1xqhgA` | - | 2:33 | [Part 5 - Refining Definition of Activity and Result](https://www.youtube.com/watch?v=2Lqti1xqhgA) — available=[hi]
+- [ ] `FY3bsjELdCk` | - | 4:27 | [Part 6 - Activity Definition, Explanation of Vakyapadiya Verse](https://www.youtube.com/watch?v=FY3bsjELdCk) — available=[hi]
+- [ ] `PIAH2yeNT9Q` | - | 3:51 | [Part 8 - Meanings of Verbal roots and Suffixes](https://www.youtube.com/watch?v=PIAH2yeNT9Q) — available=[hi]
+- [ ] `-LnJOizdbik` | - | 4:46 | [Part 7 - Decision on denotership delimitation](https://www.youtube.com/watch?v=-LnJOizdbik) — available=[hi]
+- [ ] `O4arOnr-V6M` | - | 1:53 | [Part 1 - Overview](https://www.youtube.com/watch?v=O4arOnr-V6M) — available=[hi]
+- [ ] `GLm_kvnh7q8` | - | 6:03 | [Part3 - Recourse to Unreal only Apperent system to explain, Discussion on potent words form compound](https://www.youtube.com/watch?v=GLm_kvnh7q8) — available=[hi]
+- [ ] `6NVeUM7aGic` | - | 5:38 | [Part4 - Worldy Example in Commentary to Illustrate leaving one's own sense discussion about Manjusha](https://www.youtube.com/watch?v=6NVeUM7aGic) — available=[hi]
+- [ ] `K04kHdAr9ng` | - | 4:27 | [Part 5 -  On Sense denoting potency of words, relations between parts and whole](https://www.youtube.com/watch?v=K04kHdAr9ng) — available=[hi]
+- [ ] `oLYyDDWDJh4` | - | 5:29 | [Part 6 -  If experts are divided in their opinion, what would grammarians do](https://www.youtube.com/watch?v=oLYyDDWDJh4) — available=[hi]
+- [ ] `wtYNXDR7xYk` | - | 0:42 | [Part 7 - Holding sound, meaning and relation eternal,grammarians  are caught in quicksand on this.](https://www.youtube.com/watch?v=wtYNXDR7xYk) — available=[hi]
+- [ ] `bkgNtDX7MAA` | - | 1:48 | [Part 1 - Overview](https://www.youtube.com/watch?v=bkgNtDX7MAA) — available=[hi]
+- [ ] `daajWcpJNuI` | - | 3:21 | [Part 2 - Introduction to the Augment 'it in ashtadhyayi](https://www.youtube.com/watch?v=daajWcpJNuI) — available=[hi]
+- [ ] `QRnMN1hjhY4` | - | 37:21 | [Part 3 - Four Types of Suffixes prescribed after roots in 3rd chap](https://www.youtube.com/watch?v=QRnMN1hjhY4) — available=[hi]
+- [ ] `7kjGXjH5Ofk` | - | 2:23 | [Part 4 - Roots with and without 'it'](https://www.youtube.com/watch?v=7kjGXjH5Ofk) — available=[hi]
+- [ ] `i6hXaMgrqew` | - | 20:35 | [Part 5 - Particulars of Augment 'it' for suffix 'lit'](https://www.youtube.com/watch?v=i6hXaMgrqew) — available=[hi]
+- [ ] `9yQdxh3X0rY` | - | 6:03 | [Part 6 - Particulars of Augment 'it' for suffix 'ksavu'](https://www.youtube.com/watch?v=9yQdxh3X0rY) — available=[hi]
+- [ ] `18I-bKxCQdM` | - | 11:58 | [Part 7 - Particulars of augment 'it' for suffix 'sya'](https://www.youtube.com/watch?v=18I-bKxCQdM) — available=[hi]
+- [ ] `U9wgfei7JvE` | - | 14:59 | [Part 8  - Particulars of Augment 'it' for suffix 'kse' , 'se', 'sen', 'sip', 'sic', 'san'](https://www.youtube.com/watch?v=U9wgfei7JvE) — available=[hi]
+- [ ] `QHkC_cW_VVk` | - | 1:56 | [Part 9 - Particulars of Augment 'it' for suffix  'siyut', and 'tas'](https://www.youtube.com/watch?v=QHkC_cW_VVk) — available=[hi]
+- [ ] `I-JsKOpfGKs` | - | 3:23 | [Part 10  - Particulars of Augment 'it for suffix Trc, Trumun to Ktin](https://www.youtube.com/watch?v=I-JsKOpfGKs) — available=[hi]
+- [ ] `2c_-z-la3uU` | - | 8:05 | [Part 11 - Particulars of Augment 'it' for suffix 'ktva'](https://www.youtube.com/watch?v=2c_-z-la3uU) — available=[hi]
+- [ ] `2xQB--KNsVo` | - | 3:44 | [Part 6 - Discussion in TatvaMuktaKalapa](https://www.youtube.com/watch?v=2xQB--KNsVo) — available=[hi]
+- [ ] `CnadY1tljjQ` | - | 21:02 | [Part 12 -  Particulars of Augment 'it' for suffix 'kta' and 'ktavatu'](https://www.youtube.com/watch?v=CnadY1tljjQ) — available=[hi]
+- [ ] `KbHCOGvwYNM` | - | 18:42 | [प्रा. पण्डितराजः एन्. टी. श्रीनिवास अय्यङ्गार -  व्याकरण शास्त्र परिचयः](https://www.youtube.com/watch?v=KbHCOGvwYNM) — available=[hi]
+- [ ] `2EzAjD-XvlY` | - | 6:20 | [Part 3 - Preamble of Madhva Bhasya, Lord's Incarnations etc](https://www.youtube.com/watch?v=2EzAjD-XvlY) — available=[hi]
+- [ ] `TQr5xQBuFjs` | - | 6:23 | [Part 4 - Uniqueness of Madhva Bhashya, Duties must even for Seekers](https://www.youtube.com/watch?v=TQr5xQBuFjs) — available=[hi]
+- [ ] `Y_SzDGK1nUo` | - | 6:48 | [Part 5 - On Entrants and Accomplished & Self Dharma, Social etc](https://www.youtube.com/watch?v=Y_SzDGK1nUo) — available=[hi]
+- [ ] `ptlwahWWHhA` | - | 4:54 | [Part 6 - Regarding Meaning of the Word Prajna Vada](https://www.youtube.com/watch?v=ptlwahWWHhA) — available=[hi]
+- [ ] `jK8VF8euXbs` | - | 8:40 | [Part 7 - Sample Special Comments in Madhva Bhasya](https://www.youtube.com/watch?v=jK8VF8euXbs) — available=[hi]
+- [ ] `Po-uCZS_Swk` | - | 1:06 | [Part 1 - Overview](https://www.youtube.com/watch?v=Po-uCZS_Swk) — available=[ar]
+- [ ] `jYwwXV85poo` | - | 6:59 | [Part 2 - Structure and Contents of Mimamsa](https://www.youtube.com/watch?v=jYwwXV85poo) — available=[hi]
+- [ ] `Qd-69UgB0R4` | - | 2:46 | [Part 4 - Bhatta & Prabhakara Khyati Vada and Sentential import.](https://www.youtube.com/watch?v=Qd-69UgB0R4) — available=[hi]
+- [ ] `jFhmvQlFwxA` | - | 0:53 | [Part 7 - Satkhyati Vada of Vishistadvaita](https://www.youtube.com/watch?v=jFhmvQlFwxA) — available=[hi]
+- [ ] `NefjHJYm4co` | - | 15:58 | [Part 9 - Q & A Session](https://www.youtube.com/watch?v=NefjHJYm4co) — available=[hi]
+
+## Not fetched (955)
+
 - [ ] `a403PTURDKE` | - | - | [Part 8 - Non Existence source or object of knowledge](https://www.youtube.com/watch?v=a403PTURDKE) — Raw caption JSON not fetched
 - [ ] `vpao6umTr4U` | - | - | [Part 1 - Overview](https://www.youtube.com/watch?v=vpao6umTr4U) — Raw caption JSON not fetched
 - [ ] `ETNB999j_rE` | - | - | [Part 2 - Epistemology Contents, Topics, Single Discipline.](https://www.youtube.com/watch?v=ETNB999j_rE) — Raw caption JSON not fetched
@@ -1269,4 +1213,15 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `_c9bvQE-D6s` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.1.2 (क,ख) - एषा / सा](https://www.youtube.com/watch?v=_c9bvQE-D6s) — Raw caption JSON not fetched
 - [ ] `Bn85Brc8JBQ` | - | - | [Bn85Brc8JBQ](https://www.youtube.com/watch?v=Bn85Brc8JBQ) — Raw caption JSON not fetched
 - [ ] `eBe2EsNiVVs` | - | - | [eBe2EsNiVVs](https://www.youtube.com/watch?v=eBe2EsNiVVs) — Raw caption JSON not fetched
+
+## Transcripts disabled on YouTube (8)
+
+- [ ] `drUksojTiJQ` | - | 2:36:44 | [INNOVATIVE VEDIC LEARNING COURSE (IVLC) Inauguration - 22.01.2024](https://www.youtube.com/watch?v=drUksojTiJQ) — TranscriptsDisabled
+- [ ] `shF_LVHxn4U` | - | 6:40 | [Part 3 - Invatriable Concomitance,5 Definitions, Fidelity, Valid Cause](https://www.youtube.com/watch?v=shF_LVHxn4U) — TranscriptsDisabled
+- [ ] `ojP9j6IL6vM` | - | 4:56 | [Part 10 - Fourteen Definitions, View of Sondalacaraya](https://www.youtube.com/watch?v=ojP9j6IL6vM) — TranscriptsDisabled
+- [ ] `BZyFAW5TOHk` | - | 3:40 | [Part 6 -  Current Matarule is Transitory Illustration](https://www.youtube.com/watch?v=BZyFAW5TOHk) — TranscriptsDisabled
+- [ ] `LVQDLZqUSlY` | - | 6:24 | [Part 9 - Granting fruits of actions](https://www.youtube.com/watch?v=LVQDLZqUSlY) — TranscriptsDisabled
+- [ ] `algACrm3AXc` | - | 3:23 | [Part 4 - Sanskrit was spoken from Ages](https://www.youtube.com/watch?v=algACrm3AXc) — TranscriptsDisabled
+- [ ] `sgfC9Klkrm4` | - | 2:19 | [Part 9 - Study of Vyakarana essential at three levels](https://www.youtube.com/watch?v=sgfC9Klkrm4) — TranscriptsDisabled
+- [ ] `lOCWIkGLA1c` | - | 0:58 | [Part 8 - Utility of Unadi Section to Sanskrit Literature](https://www.youtube.com/watch?v=lOCWIkGLA1c) — TranscriptsDisabled
 
