@@ -1,5 +1,6 @@
 +++
-title = "23 பெரிய திருமொழி (Periya Tirumoẕi) | பத்தாம் பத்து (Tenth Centum)"
+title = "23 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) | पत्ताम् पत्तु (Tenth Centum)"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (pisvTalks)](https://www.youtube.com/watch?v=er56vxLGjtQ)

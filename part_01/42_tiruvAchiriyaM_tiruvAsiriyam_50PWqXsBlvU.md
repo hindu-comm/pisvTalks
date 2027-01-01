@@ -1,5 +1,5 @@
 +++
-title = "42 திருவாசிரியம் (Tiruvāsiriyam)"
+title = "42 तिरुवासिरियम् (Tiruvāsiriyam)"
 unicode_script = "devanagari"
 +++
 

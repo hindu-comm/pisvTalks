@@ -1,5 +1,6 @@
 +++
 title = "Part 9 - Meaning of Lakaras Tenses and Moods"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (pisvTalks)](https://www.youtube.com/watch?v=-53FGFux9gY)

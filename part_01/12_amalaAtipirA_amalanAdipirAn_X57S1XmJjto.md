@@ -1,5 +1,5 @@
 +++
-title = "12 அமலனாதிபிரான் (Amalaṉādipirāṉ)"
+title = "12 अमलऩादिबिराऩ् (Amalaṉādipirāṉ)"
 unicode_script = "devanagari"
 +++
 

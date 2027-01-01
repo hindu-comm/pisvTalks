@@ -26,26 +26,26 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 - [ ] `i5CUXuqcBiQ` | - | 1:11:06 | [Krishna Yajur Veda Books Release ( in Kannada) -  Talk by U.Ve.Sogathur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=i5CUXuqcBiQ) — available=[kn]
 - [ ] `JycD_jVlz_Q` | - | 1:05:00 | [शास्त्रीयनियमनाधिकारम् - Śāstrīyaniyamanādhikāram - U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=JycD_jVlz_Q) — available=[kn]
-- [ ] `_XOJ45jTzS4` | - | 28:48 | [38 இரண்டாம் திருவந்தாதி (Iraṇḍām Tiruvandādi)](https://www.youtube.com/watch?v=_XOJ45jTzS4) — available=[ml]
-- [ ] `OeYmD4b9BVQ` | - | 28:10 | [39 மூன்றாம் திருவந்தாதி (Mūṉṟām Tiruvandādi)](https://www.youtube.com/watch?v=OeYmD4b9BVQ) — available=[ml]
-- [ ] `wZAeIAxwO-M` | - | 29:20 | [37 முதல் திருவந்தாதி (Mudal Tiruvandādi)](https://www.youtube.com/watch?v=wZAeIAxwO-M) — available=[ml]
-- [ ] `M7fc6RirABY` | - | 6:38 | [11 திருப்பள்ளியெழுச்சி (Tiruppaḷḷiyeẕucci)](https://www.youtube.com/watch?v=M7fc6RirABY) — available=[ml]
-- [ ] `5Qs6s6Prwhg` | - | 16:32 | [10 திருமாலை (Tirumālai)](https://www.youtube.com/watch?v=5Qs6s6Prwhg) — available=[ml]
-- [ ] `0wDQSP_M9Lw` | - | 34:31 | [24 பெரிய திருமொழி (Periya Tirumoẕi) பதினோராம் பத்து (Eleventh Centum)](https://www.youtube.com/watch?v=0wDQSP_M9Lw) — available=[ml]
-- [ ] `ZoVczBVyD4Y` | - | 38:36 | [22 பெரிய திருமொழி (Periya Tirumoẕi) | ஒன்பதாம் பத்து (Ninth Centum)](https://www.youtube.com/watch?v=ZoVczBVyD4Y) — available=[ml]
-- [ ] `QVev9x1TtsU` | - | 38:07 | [21 பெரிய திருமொழி (Periya Tirumoẕi) | எட்டாம் பத்து (Eighth Centum)](https://www.youtube.com/watch?v=QVev9x1TtsU) — available=[ml]
-- [ ] `lIBwEuNS7go` | - | 38:24 | [20 பெரிய திருமொழி (Periya Tirumoẕi) | ஏழாம் பத்து (Seventh Centum)](https://www.youtube.com/watch?v=lIBwEuNS7go) — available=[ml]
-- [ ] `rSu3diHnQU0` | - | 34:45 | [19 பெரிய திருமொழி (Periya Tirumoẕi) | ஆறாம் பத்து (Sixth Centum)](https://www.youtube.com/watch?v=rSu3diHnQU0) — available=[ml]
-- [ ] `4tIcCbZY0fo` | - | 37:38 | [18 பெரிய திருமொழி (Periya Tirumoẕi) | ஐந்தாம் பத்து (Fifth Centum)](https://www.youtube.com/watch?v=4tIcCbZY0fo) — available=[ml]
-- [ ] `JAChM5CxoQw` | - | 35:18 | [17 பெரிய திருமொழி (Periya Tirumoẕi) | நான்காம் பத்து (Fourth Centum)](https://www.youtube.com/watch?v=JAChM5CxoQw) — available=[ml]
-- [ ] `k1Jy-I3X2cI` | - | 44:21 | [16 பெரிய திருமொழி (Periya Tirumoẕi) | மூன்றாம் பத்து (Third Centum)](https://www.youtube.com/watch?v=k1Jy-I3X2cI) — available=[ml]
-- [ ] `dqgEIaBRoBE` | - | 42:45 | [15 பெரிய திருமொழி (Periya Tirumoẕi) | இரண்டாம் பத்து (Second Centum)](https://www.youtube.com/watch?v=dqgEIaBRoBE) — available=[ml]
-- [ ] `oUk8zkIi-I0` | - | 42:04 | [14 பெரிய திருமொழி (Periya Tirumoẕi) | முதற் பத்து (First Centum)](https://www.youtube.com/watch?v=oUk8zkIi-I0) — available=[ml]
-- [ ] `YUs43F8K6OI` | - | 55:15 | [36 திருவாய்மொழி (Tiruvāymoẕi) | பத்தாம் பத்து (Tenth Centum)](https://www.youtube.com/watch?v=YUs43F8K6OI) — available=[ml]
-- [ ] `nunO2sN-_lQ` | - | 45:10 | [35 திருவாய்மொழி (Tiruvāymoẕi) | ஒன்பதாம் பத்து (Ninth Centum)](https://www.youtube.com/watch?v=nunO2sN-_lQ) — available=[ml]
-- [ ] `-UXWEcvwEkQ` | - | 33:54 | [34 திருவாய்மொழி (Tiruvāymoẕi) | எட்டாம் பத்து (Eighth Centum)](https://www.youtube.com/watch?v=-UXWEcvwEkQ) — available=[ml]
-- [ ] `a9ZR9aVsjjU` | - | 38:31 | [33 திருவாய்மொழி (Tiruvāymoẕi) | ஏழாம் பத்து (Seventh Centum)](https://www.youtube.com/watch?v=a9ZR9aVsjjU) — available=[ml]
-- [ ] `kWMn_43S4Qk` | - | 36:55 | [31 திருவாய்மொழி (Tiruvāymoẕi) | ஐந்தாம் பத்து (Fifth Centum)](https://www.youtube.com/watch?v=kWMn_43S4Qk) — available=[ml]
+- [ ] `_XOJ45jTzS4` | - | 28:48 | [38 इरण्डाम् तिरुवन्दादि (Iraṇḍām Tiruvandādi)](https://www.youtube.com/watch?v=_XOJ45jTzS4) — available=[ml]
+- [ ] `OeYmD4b9BVQ` | - | 28:10 | [39 मूऩ्ऱाम् तिरुवन्दादि (Mūṉṟām Tiruvandādi)](https://www.youtube.com/watch?v=OeYmD4b9BVQ) — available=[ml]
+- [ ] `wZAeIAxwO-M` | - | 29:20 | [37 मुदल् तिरुवन्दादि (Mudal Tiruvandādi)](https://www.youtube.com/watch?v=wZAeIAxwO-M) — available=[ml]
+- [ ] `M7fc6RirABY` | - | 6:38 | [11 तिरुप्पळ्ळियॆऴुच्चि (Tiruppaḷḷiyeẕucci)](https://www.youtube.com/watch?v=M7fc6RirABY) — available=[ml]
+- [ ] `5Qs6s6Prwhg` | - | 16:32 | [10 तिरुमालै (Tirumālai)](https://www.youtube.com/watch?v=5Qs6s6Prwhg) — available=[ml]
+- [ ] `0wDQSP_M9Lw` | - | 34:31 | [24 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) पदिऩोराम् पत्तु (Eleventh Centum)](https://www.youtube.com/watch?v=0wDQSP_M9Lw) — available=[ml]
+- [ ] `ZoVczBVyD4Y` | - | 38:36 | [22 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) | ऒऩ्बदाम् पत्तु (Ninth Centum)](https://www.youtube.com/watch?v=ZoVczBVyD4Y) — available=[ml]
+- [ ] `QVev9x1TtsU` | - | 38:07 | [21 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) | ऎट्टाम् पत्तु (Eighth Centum)](https://www.youtube.com/watch?v=QVev9x1TtsU) — available=[ml]
+- [ ] `lIBwEuNS7go` | - | 38:24 | [20 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) | एऴाम् पत्तु (Seventh Centum)](https://www.youtube.com/watch?v=lIBwEuNS7go) — available=[ml]
+- [ ] `rSu3diHnQU0` | - | 34:45 | [19 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) | आऱाम् पत्तु (Sixth Centum)](https://www.youtube.com/watch?v=rSu3diHnQU0) — available=[ml]
+- [ ] `4tIcCbZY0fo` | - | 37:38 | [18 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) | ऐन्दाम् पत्तु (Fifth Centum)](https://www.youtube.com/watch?v=4tIcCbZY0fo) — available=[ml]
+- [ ] `JAChM5CxoQw` | - | 35:18 | [17 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) | नाऩ्गाम् पत्तु (Fourth Centum)](https://www.youtube.com/watch?v=JAChM5CxoQw) — available=[ml]
+- [ ] `k1Jy-I3X2cI` | - | 44:21 | [16 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) | मूऩ्ऱाम् पत्तु (Third Centum)](https://www.youtube.com/watch?v=k1Jy-I3X2cI) — available=[ml]
+- [ ] `dqgEIaBRoBE` | - | 42:45 | [15 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) | इरण्डाम् पत्तु (Second Centum)](https://www.youtube.com/watch?v=dqgEIaBRoBE) — available=[ml]
+- [ ] `oUk8zkIi-I0` | - | 42:04 | [14 पॆरिय तिरुमॊऴि (Periya Tirumoẕi) | मुदऱ् पत्तु (First Centum)](https://www.youtube.com/watch?v=oUk8zkIi-I0) — available=[ml]
+- [ ] `YUs43F8K6OI` | - | 55:15 | [36 तिरुवाय्मॊऴि (Tiruvāymoẕi) | पत्ताम् पत्तु (Tenth Centum)](https://www.youtube.com/watch?v=YUs43F8K6OI) — available=[ml]
+- [ ] `nunO2sN-_lQ` | - | 45:10 | [35 तिरुवाय्मॊऴि (Tiruvāymoẕi) | ऒऩ्बदाम् पत्तु (Ninth Centum)](https://www.youtube.com/watch?v=nunO2sN-_lQ) — available=[ml]
+- [ ] `-UXWEcvwEkQ` | - | 33:54 | [34 तिरुवाय्मॊऴि (Tiruvāymoẕi) | ऎट्टाम् पत्तु (Eighth Centum)](https://www.youtube.com/watch?v=-UXWEcvwEkQ) — available=[ml]
+- [ ] `a9ZR9aVsjjU` | - | 38:31 | [33 तिरुवाय्मॊऴि (Tiruvāymoẕi) | एऴाम् पत्तु (Seventh Centum)](https://www.youtube.com/watch?v=a9ZR9aVsjjU) — available=[ml]
+- [ ] `kWMn_43S4Qk` | - | 36:55 | [31 तिरुवाय्मॊऴि (Tiruvāymoẕi) | ऐन्दाम् पत्तु (Fifth Centum)](https://www.youtube.com/watch?v=kWMn_43S4Qk) — available=[ml]
 - [ ] `Gyl3Or-B37w` | - | 30:29 | [28 Tiruvāymoẕi | Second Centum](https://www.youtube.com/watch?v=Gyl3Or-B37w) — available=[ml]
 - [ ] `nFui9O9d1Dc` | - | 1:08:27 | [Vedartha Sangraha -  Sri .U .Ve.Sohattur Dr .P. Ramanujachar Swami](https://www.youtube.com/watch?v=nFui9O9d1Dc) — available=[kn]
 - [ ] `KFvK95UoRv0` | - | 38:59 | [VEDĀṄGA & VEDA BHĀṢYA Workshop - Keynote Address @ Sastra University - Dr. P. Ramanujachar](https://www.youtube.com/watch?v=KFvK95UoRv0) — available=[kn]
@@ -55,8 +55,8 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `3UOlV_cGTSA` | - | 49:51 | [पदप्रक्रिया - Presentation by Vedanga Atreya (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=3UOlV_cGTSA) — available=[kn]
 - [ ] `Z6VUWTi5KHc` | - | 12:47 | [समुद्रङ्गच्छ स्वाहा (तै.सं.1.3.11.1) - Presentation By Vishnu Vardhan (PIVS-IVLC_Salakshana)](https://www.youtube.com/watch?v=Z6VUWTi5KHc) — available=[te]
 - [ ] `ewn19KZinhU` | - | 25:44 | [Tiruppavai - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami.](https://www.youtube.com/watch?v=ewn19KZinhU) — available=[ar]
-- [ ] `lRch99DurvA` | - | 1:18:00 | [திருவாய்மொழி 5ம் பத்து - Tiruvaimozhi (5th Centum Sāram) - 27-12-2023 (शोभकृत् संवत्सरः)](https://www.youtube.com/watch?v=lRch99DurvA) — available=[id]
-- [ ] `N2ZIQRAd6vA` | - | 37:39 | [Gita Bhāshya -  ಆಚಾರ್ಯ ರಾಮಾನುಜರ ಗೀತಾಚಿಂತನೆ - 23-12-2023 (शोभकृत् संवत्सरः)](https://www.youtube.com/watch?v=N2ZIQRAd6vA) — available=[id]
+- [ ] `lRch99DurvA` | - | 1:18:00 | [तिरुवाय्मॊऴि 5म् पत्तु - Tiruvaimozhi (5th Centum Sāram) - 27-12-2023 (शोभकृत् संवत्सरः)](https://www.youtube.com/watch?v=lRch99DurvA) — available=[id]
+- [ ] `N2ZIQRAd6vA` | - | 37:39 | [Gita Bhāshya -  आचार्य रामानुजर गीताचिंतनॆ - 23-12-2023 (शोभकृत् संवत्सरः)](https://www.youtube.com/watch?v=N2ZIQRAd6vA) — available=[id]
 - [ ] `8M_AjC7Ku0I` | - | 1:07:17 | [Vēdaḥ, Purāṇa, Divyaprabandhaṃ (TTD organized ) -  Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=8M_AjC7Ku0I) — available=[ar]
 - [ ] `wXv-qW7S3F8` | - | 16:29 | [वेदेषु भक्तिः - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami.](https://www.youtube.com/watch?v=wXv-qW7S3F8) — available=[hi]
 - [ ] `MBN4MsTu960` | - | 1:54:27 | [वैदिक अनुसन्धान संशोधने आधुनिक सङ्गणक दूरसम्पर्क माध्यमसहायता](https://www.youtube.com/watch?v=MBN4MsTu960) — available=[hi]
@@ -596,14 +596,14 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `SIiU6PoxlLY` | - | - | [Taittirīya Prātiśākhyam - Bhūmikā 02](https://www.youtube.com/watch?v=SIiU6PoxlLY) — Raw caption JSON not fetched
 - [ ] `GYIH0Vc1rJ0` | - | - | [Taittirīya Prātiśākhyam - Bhūmikā 01](https://www.youtube.com/watch?v=GYIH0Vc1rJ0) — Raw caption JSON not fetched
 - [ ] `2GxlLDCw7Dw` | - | - | [Taittirīya Prātiśākhyam 01 - Table of Contents](https://www.youtube.com/watch?v=2GxlLDCw7Dw) — Raw caption JSON not fetched
-- [ ] `s0zOjy9C1eE` | - | - | [திருவாய்மொழி 5ம் பத்து - Tiruvaimozhi (5th Centum Sāram)](https://www.youtube.com/watch?v=s0zOjy9C1eE) — Raw caption JSON not fetched
-- [ ] `TbiUv6oerxE` | - | - | [Kauṣītakī,Mantrika,Subāla, AgniRahasya, Maha, AṣṭākṣaraNārāyaṇopaniṣatPuruṣasūktam (உபநிஷத் ஸாரம் 8)](https://www.youtube.com/watch?v=TbiUv6oerxE) — Raw caption JSON not fetched
+- [ ] `s0zOjy9C1eE` | - | - | [तिरुवाय्मॊऴि 5म् पत्तु - Tiruvaimozhi (5th Centum Sāram)](https://www.youtube.com/watch?v=s0zOjy9C1eE) — Raw caption JSON not fetched
+- [ ] `TbiUv6oerxE` | - | - | [Kauṣītakī,Mantrika,Subāla, AgniRahasya, Maha, AṣṭākṣaraNārāyaṇopaniṣatPuruṣasūktam (उपनिषत् सारम् 8)](https://www.youtube.com/watch?v=TbiUv6oerxE) — Raw caption JSON not fetched
 - [ ] `wgpLtsTtUSk` | - | - | [U.Ve. Perukkaranai Madabhushi Chakravarthyacharya Svami - Special lecture on his Tirunakshatram.](https://www.youtube.com/watch?v=wgpLtsTtUSk) — Raw caption JSON not fetched
 - [ ] `-G2h_Cbt9tU` | - | - | [ŚrīLakṣmīHayagrīvārādhanam](https://www.youtube.com/watch?v=-G2h_Cbt9tU) — Raw caption JSON not fetched
 - [ ] `xmi9y4kzG4U` | - | - | [ŚrīHayagrīva Prabhāvam in Śatadūṣaṇī](https://www.youtube.com/watch?v=xmi9y4kzG4U) — Raw caption JSON not fetched
 - [ ] `QTw72kBufUs` | - | - | [ŚrīLakṣmīnṛsiṃha-Sahasranāmastōtram -  Sri. U. Ve. Sohattur Dr. P. Ramanujachar Swami.](https://www.youtube.com/watch?v=QTw72kBufUs) — Raw caption JSON not fetched
 - [ ] `Mp4lW4VpiFw` | - | - | [Mukkūr Aẕagiyasiṅgar Vaibhavaṃ (In Tamil)](https://www.youtube.com/watch?v=Mp4lW4VpiFw) — Raw caption JSON not fetched
-- [ ] `cJDcxrZr9hI` | - | - | [திருநாரணன் தாள் (On the presiding deity of Tirunārāyaṇapuram by Nammalwar in Tiruvaymozhi 4.1)](https://www.youtube.com/watch?v=cJDcxrZr9hI) — Raw caption JSON not fetched
+- [ ] `cJDcxrZr9hI` | - | - | [तिरुनारणऩ् ताळ् (On the presiding deity of Tirunārāyaṇapuram by Nammalwar in Tiruvaymozhi 4.1)](https://www.youtube.com/watch?v=cJDcxrZr9hI) — Raw caption JSON not fetched
 - [ ] `WNT4GhD1PyM` | - | - | [IISc-ICPR Talk - Māna Meya Rahasya Śloka Vārttikam (मानमेयरहस्यश्लोकवार्त्तिकम्) Dr. P Ramanujachar.](https://www.youtube.com/watch?v=WNT4GhD1PyM) — Raw caption JSON not fetched
 - [ ] `ia56Zw3j2gw` | - | - | [Glories of HH 43 of Sri Ahobila Mutt](https://www.youtube.com/watch?v=ia56Zw3j2gw) — Raw caption JSON not fetched
 - [ ] `OGwEj0y5dB4` | - | - | [Sribhashya Mahime (In Kannada)](https://www.youtube.com/watch?v=OGwEj0y5dB4) — Raw caption JSON not fetched
@@ -613,20 +613,20 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `tVhDISRBCVg` | - | - | [About Sri U.Ve. Mannargudi Rajagopalacharya Swami](https://www.youtube.com/watch?v=tVhDISRBCVg) — Raw caption JSON not fetched
 - [ ] `55NXYVN1TXY` | - | - | [Purisai Nadadur VatsyaSri Krishnamarya Mahadesika Swami - 100th Thirunatchathiram](https://www.youtube.com/watch?v=55NXYVN1TXY) — Raw caption JSON not fetched
 - [ ] `bjktL-r5l74` | - | - | [Kṛṣṇaṃ Vandē Jagadgurum (कृष्णाष्टकम्) - In English](https://www.youtube.com/watch?v=bjktL-r5l74) — Raw caption JSON not fetched
-- [ ] `AEbo_m14RF4` | - | - | [Śvētāśvatarōpaniṣat, Atharvaśirōpaniṣat, Atharvaśikhōpaniṣat & Kauṣītakyupaniṣat - (உபநிஷத் ஸாரம் 7)](https://www.youtube.com/watch?v=AEbo_m14RF4) — Raw caption JSON not fetched
-- [ ] `9ttDsxcXsPk` | - | - | [Chāndogya & Bṛhadāraṇyakopaniṣat - Upaniṣat Sāram 06 (உபநிஷத் ஸாரம் 06)](https://www.youtube.com/watch?v=9ttDsxcXsPk) — Raw caption JSON not fetched
-- [ ] `qfAkyjYi-Vc` | - | - | [Chāndogyōpaniṣat - Upaniṣat Sāram 05 (உபநிஷத் ஸாரம் 05)](https://www.youtube.com/watch?v=qfAkyjYi-Vc) — Raw caption JSON not fetched
-- [ ] `t_8GISN9Tf4` | - | - | [Mahānārāyaṇa, Aitarēya & Chāndogyōpaniṣat - Upaniṣat Sāram 04 (உபநிஷத் ஸாரம் 04)](https://www.youtube.com/watch?v=t_8GISN9Tf4) — Raw caption JSON not fetched
-- [ ] `jxkgqq3w_PY` | - | - | [Māṇḍūkya & Taittirīya Upaniṣat - Upaniṣat Sāram 03 (உபநிஷத் ஸாரம் 03)](https://www.youtube.com/watch?v=jxkgqq3w_PY) — Raw caption JSON not fetched
-- [ ] `uhjUvQ6-amI` | - | - | [Kaṭhōpaniṣad, Praśnōpaniṣad & Muṇḍakopaniṣat - Upaniṣat Sāram 02 (உபநிஷத் ஸாரம் - 02)](https://www.youtube.com/watch?v=uhjUvQ6-amI) — Raw caption JSON not fetched
-- [ ] `YVmYT_1cACw` | - | - | [Īśāvāsya Upaniṣad & Kēnōpaniṣad - Upaniṣat Sāram 01(உபநிஷத் ஸாரம் 01)](https://www.youtube.com/watch?v=YVmYT_1cACw) — Raw caption JSON not fetched
-- [ ] `zTR__yHKWF8` | - | - | [Tiruccinnamālai 06 - திருச்சின்னமாலை 06](https://www.youtube.com/watch?v=zTR__yHKWF8) — Raw caption JSON not fetched
-- [ ] `tM0M-3LF9tE` | - | - | [Tiruccinnamālai 05 - திருச்சின்னமாலை 05](https://www.youtube.com/watch?v=tM0M-3LF9tE) — Raw caption JSON not fetched
-- [ ] `_04TYoN-f8A` | - | - | [Tiruccinnamālai 04 - திருச்சின்னமாலை 04](https://www.youtube.com/watch?v=_04TYoN-f8A) — Raw caption JSON not fetched
-- [ ] `myXcHGRXdmA` | - | - | [Tiruccinnamālai 03 - திருச்சின்னமாலை 03](https://www.youtube.com/watch?v=myXcHGRXdmA) — Raw caption JSON not fetched
-- [ ] `pBeJCSyj1Jc` | - | - | [Tiruccinnamālai 02 - திருச்சின்னமாலை 02](https://www.youtube.com/watch?v=pBeJCSyj1Jc) — Raw caption JSON not fetched
-- [ ] `01oaBuPoOP4` | - | - | [Tiruccinnamālai 01 - திருச்சின்னமாலை 01](https://www.youtube.com/watch?v=01oaBuPoOP4) — Raw caption JSON not fetched
-- [ ] `zm-vCUbDxbw` | - | - | [Śrīvaiṣṇnava Dinacari 04 (ஸ்ரீவைஷ்ணவதினசரி)](https://www.youtube.com/watch?v=zm-vCUbDxbw) — Raw caption JSON not fetched
+- [ ] `AEbo_m14RF4` | - | - | [Śvētāśvatarōpaniṣat, Atharvaśirōpaniṣat, Atharvaśikhōpaniṣat & Kauṣītakyupaniṣat - (उपनिषत् सारम् 7)](https://www.youtube.com/watch?v=AEbo_m14RF4) — Raw caption JSON not fetched
+- [ ] `9ttDsxcXsPk` | - | - | [Chāndogya & Bṛhadāraṇyakopaniṣat - Upaniṣat Sāram 06 (उपनिषत् सारम् 06)](https://www.youtube.com/watch?v=9ttDsxcXsPk) — Raw caption JSON not fetched
+- [ ] `qfAkyjYi-Vc` | - | - | [Chāndogyōpaniṣat - Upaniṣat Sāram 05 (उपनिषत् सारम् 05)](https://www.youtube.com/watch?v=qfAkyjYi-Vc) — Raw caption JSON not fetched
+- [ ] `t_8GISN9Tf4` | - | - | [Mahānārāyaṇa, Aitarēya & Chāndogyōpaniṣat - Upaniṣat Sāram 04 (उपनिषत् सारम् 04)](https://www.youtube.com/watch?v=t_8GISN9Tf4) — Raw caption JSON not fetched
+- [ ] `jxkgqq3w_PY` | - | - | [Māṇḍūkya & Taittirīya Upaniṣat - Upaniṣat Sāram 03 (उपनिषत् सारम् 03)](https://www.youtube.com/watch?v=jxkgqq3w_PY) — Raw caption JSON not fetched
+- [ ] `uhjUvQ6-amI` | - | - | [Kaṭhōpaniṣad, Praśnōpaniṣad & Muṇḍakopaniṣat - Upaniṣat Sāram 02 (उपनिषत् सारम् - 02)](https://www.youtube.com/watch?v=uhjUvQ6-amI) — Raw caption JSON not fetched
+- [ ] `YVmYT_1cACw` | - | - | [Īśāvāsya Upaniṣad & Kēnōpaniṣad - Upaniṣat Sāram 01(उपनिषत् सारम् 01)](https://www.youtube.com/watch?v=YVmYT_1cACw) — Raw caption JSON not fetched
+- [ ] `zTR__yHKWF8` | - | - | [Tiruccinnamālai 06 - तिरुच्चिऩ्ऩमालै 06](https://www.youtube.com/watch?v=zTR__yHKWF8) — Raw caption JSON not fetched
+- [ ] `tM0M-3LF9tE` | - | - | [Tiruccinnamālai 05 - तिरुच्चिऩ्ऩमालै 05](https://www.youtube.com/watch?v=tM0M-3LF9tE) — Raw caption JSON not fetched
+- [ ] `_04TYoN-f8A` | - | - | [Tiruccinnamālai 04 - तिरुच्चिऩ्ऩमालै 04](https://www.youtube.com/watch?v=_04TYoN-f8A) — Raw caption JSON not fetched
+- [ ] `myXcHGRXdmA` | - | - | [Tiruccinnamālai 03 - तिरुच्चिऩ्ऩमालै 03](https://www.youtube.com/watch?v=myXcHGRXdmA) — Raw caption JSON not fetched
+- [ ] `pBeJCSyj1Jc` | - | - | [Tiruccinnamālai 02 - तिरुच्चिऩ्ऩमालै 02](https://www.youtube.com/watch?v=pBeJCSyj1Jc) — Raw caption JSON not fetched
+- [ ] `01oaBuPoOP4` | - | - | [Tiruccinnamālai 01 - तिरुच्चिऩ्ऩमालै 01](https://www.youtube.com/watch?v=01oaBuPoOP4) — Raw caption JSON not fetched
+- [ ] `zm-vCUbDxbw` | - | - | [Śrīvaiṣṇnava Dinacari 04 (श्रीवैष्णवदिऩसरि)](https://www.youtube.com/watch?v=zm-vCUbDxbw) — Raw caption JSON not fetched
 - [ ] `1WiRSfKDWYw` | - | - | [Part 16 - An Appreciation of Indian Knowledge Sources](https://www.youtube.com/watch?v=1WiRSfKDWYw) — Raw caption JSON not fetched
 - [ ] `lkRQN52s4bk` | - | - | [Part 15 - An Appreciation of Indian Knowledge Sources](https://www.youtube.com/watch?v=lkRQN52s4bk) — Raw caption JSON not fetched
 - [ ] `M26Qq5A5ZDU` | - | - | [Part 14 - An Appreciation of Indian Knowledge Sources](https://www.youtube.com/watch?v=M26Qq5A5ZDU) — Raw caption JSON not fetched
@@ -643,9 +643,9 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `1xOOP0C8q0U` | - | - | [Part 3  - An Appreciation of Indian Knowledge Sources](https://www.youtube.com/watch?v=1xOOP0C8q0U) — Raw caption JSON not fetched
 - [ ] `hJCgJ7BcXPM` | - | - | [Part 2 - An Appreciation of Indian Knowledge Sources](https://www.youtube.com/watch?v=hJCgJ7BcXPM) — Raw caption JSON not fetched
 - [ ] `01bA_IOsdCQ` | - | - | [Part 1 - An Appreciation of Indian Knowledge Sources](https://www.youtube.com/watch?v=01bA_IOsdCQ) — Raw caption JSON not fetched
-- [ ] `BFjYWlTW9rc` | - | - | [Śrīvaiṣṇnava Dinacari 03  - (ஸ்ரீவைஷ்ணவதினசரி)](https://www.youtube.com/watch?v=BFjYWlTW9rc) — Raw caption JSON not fetched
-- [ ] `7Jd1TTGxy-k` | - | - | [Śrīvaiṣṇnava Dinacari 02  - (ஸ்ரீவைஷ்ணவதினசரி)](https://www.youtube.com/watch?v=7Jd1TTGxy-k) — Raw caption JSON not fetched
-- [ ] `qWYZrA5cQAQ` | - | - | [Śrīvaiṣṇnava Dinacari 01 - (ஸ்ரீவைஷ்ணவதினசரி)](https://www.youtube.com/watch?v=qWYZrA5cQAQ) — Raw caption JSON not fetched
+- [ ] `BFjYWlTW9rc` | - | - | [Śrīvaiṣṇnava Dinacari 03  - (श्रीवैष्णवदिऩसरि)](https://www.youtube.com/watch?v=BFjYWlTW9rc) — Raw caption JSON not fetched
+- [ ] `7Jd1TTGxy-k` | - | - | [Śrīvaiṣṇnava Dinacari 02  - (श्रीवैष्णवदिऩसरि)](https://www.youtube.com/watch?v=7Jd1TTGxy-k) — Raw caption JSON not fetched
+- [ ] `qWYZrA5cQAQ` | - | - | [Śrīvaiṣṇnava Dinacari 01 - (श्रीवैष्णवदिऩसरि)](https://www.youtube.com/watch?v=qWYZrA5cQAQ) — Raw caption JSON not fetched
 - [ ] `JXhnUDYY5kw` | - | - | [Śrīmad Bhāgavata Stuti 06 (रुक्मिणीसन्देशः परिणयश्च)](https://www.youtube.com/watch?v=JXhnUDYY5kw) — Raw caption JSON not fetched
 - [ ] `Obsm4IbasK0` | - | - | [Śrīmad Bhāgavata Stuti 07 (श्रुतिगीता)](https://www.youtube.com/watch?v=Obsm4IbasK0) — Raw caption JSON not fetched
 - [ ] `3mwamh29sjM` | - | - | [Śrīmad Bhāgavata Stuti 05 (देवगणस्तुतिः)](https://www.youtube.com/watch?v=3mwamh29sjM) — Raw caption JSON not fetched
@@ -687,7 +687,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `1xILgqfn864` | - | - | [Chap18 - King Rānāprathap -  राणाप्रतापः](https://www.youtube.com/watch?v=1xILgqfn864) — Raw caption JSON not fetched
 - [ ] `yIsraZwIpYI` | - | - | [Gitārthasaṅgraha with Rakṣā 10 - Sri. U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=yIsraZwIpYI) — Raw caption JSON not fetched
 - [ ] `YUFwt44fdz4` | - | - | [Gitārthasaṅgraha with Rakṣā 09 - Sri. U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=YUFwt44fdz4) — Raw caption JSON not fetched
-- [ ] `yvG3BFDklLw` | - | - | [41 திருவிருத்தம் (Tiruviruttam)](https://www.youtube.com/watch?v=yvG3BFDklLw) — Raw caption JSON not fetched
+- [ ] `yvG3BFDklLw` | - | - | [41 तिरुविरुद्धम् (Tiruviruttam)](https://www.youtube.com/watch?v=yvG3BFDklLw) — Raw caption JSON not fetched
 - [ ] `Tl4NgJ-yuWg` | - | - | [Gitārthasaṅgraha with Rakṣā 08 - Sri. U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=Tl4NgJ-yuWg) — Raw caption JSON not fetched
 - [ ] `IJ8oMHlyRWw` | - | - | [Chap17 - Konarka - कोणार्कः](https://www.youtube.com/watch?v=IJ8oMHlyRWw) — Raw caption JSON not fetched
 - [ ] `9qVY8GMWFUw` | - | - | [Gitārthasaṅgraha with Rakṣā 07 - Sri. U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=9qVY8GMWFUw) — Raw caption JSON not fetched
@@ -703,17 +703,17 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `k2Dj8ZNgoEM` | - | - | [Chap12 - Hearing Music - गीतानि शृणोमि](https://www.youtube.com/watch?v=k2Dj8ZNgoEM) — Raw caption JSON not fetched
 - [ ] `i7mEp14_iQQ` | - | - | [Gitārthasaṅgraha with Rakṣā 01 - Sri. U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=i7mEp14_iQQ) — Raw caption JSON not fetched
 - [ ] `AviUNZo5dAU` | - | - | [Chap11 - School - विद्यालयः](https://www.youtube.com/watch?v=AviUNZo5dAU) — Raw caption JSON not fetched
-- [ ] `WR2Ev2ZWhAw` | - | - | [Arthapaṅcakam - அர்த்தபஞ்சகம் 07](https://www.youtube.com/watch?v=WR2Ev2ZWhAw) — Raw caption JSON not fetched
-- [ ] `zHqexVwP7dk` | - | - | [Arthapaṅcakam - அர்த்தபஞ்சகம் 06](https://www.youtube.com/watch?v=zHqexVwP7dk) — Raw caption JSON not fetched
-- [ ] `ebeeRzk4uT8` | - | - | [Arthapaṅcakam - அர்த்தபஞ்சகம் 05](https://www.youtube.com/watch?v=ebeeRzk4uT8) — Raw caption JSON not fetched
+- [ ] `WR2Ev2ZWhAw` | - | - | [Arthapaṅcakam - अर्थबञ्जगम् 07](https://www.youtube.com/watch?v=WR2Ev2ZWhAw) — Raw caption JSON not fetched
+- [ ] `zHqexVwP7dk` | - | - | [Arthapaṅcakam - अर्थबञ्जगम् 06](https://www.youtube.com/watch?v=zHqexVwP7dk) — Raw caption JSON not fetched
+- [ ] `ebeeRzk4uT8` | - | - | [Arthapaṅcakam - अर्थबञ्जगम् 05](https://www.youtube.com/watch?v=ebeeRzk4uT8) — Raw caption JSON not fetched
 - [ ] `gYr5zvLhbB0` | - | - | [Chap10 - We are Indians -  वयं भारतीयाः](https://www.youtube.com/watch?v=gYr5zvLhbB0) — Raw caption JSON not fetched
-- [ ] `UyJpvxS2_l8` | - | - | [Arthapaṅcakam - அர்த்தபஞ்சகம் 04](https://www.youtube.com/watch?v=UyJpvxS2_l8) — Raw caption JSON not fetched
+- [ ] `UyJpvxS2_l8` | - | - | [Arthapaṅcakam - अर्थबञ्जगम् 04](https://www.youtube.com/watch?v=UyJpvxS2_l8) — Raw caption JSON not fetched
 - [ ] `GwT8QcsqB4o` | - | - | [Chap9 - Clever Fish - विवेकयुक्तः मीनः](https://www.youtube.com/watch?v=GwT8QcsqB4o) — Raw caption JSON not fetched
-- [ ] `56ovl8TLxyw` | - | - | [Arthapaṅcakam - அர்த்தபஞ்சகம் 03](https://www.youtube.com/watch?v=56ovl8TLxyw) — Raw caption JSON not fetched
+- [ ] `56ovl8TLxyw` | - | - | [Arthapaṅcakam - अर्थबञ्जगम् 03](https://www.youtube.com/watch?v=56ovl8TLxyw) — Raw caption JSON not fetched
 - [ ] `8kakSvFLJF4` | - | - | [Samashrayana - Bharanyasa - समाश्रयणं - भरन्यासः  - Sri. U. Ve.Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=8kakSvFLJF4) — Raw caption JSON not fetched
 - [ ] `FhHp34qoDJs` | - | - | [Chap8 - My Daily Routine -  मम दिनचर्या](https://www.youtube.com/watch?v=FhHp34qoDJs) — Raw caption JSON not fetched
-- [ ] `39ZYjScqu4w` | - | - | [Arthapaṅcakam - அர்த்தபஞ்சகம் - 02](https://www.youtube.com/watch?v=39ZYjScqu4w) — Raw caption JSON not fetched
-- [ ] `W_EMbIqlNOU` | - | - | [Arthapaṅcakam - அர்த்தபஞ்சகம் - 01](https://www.youtube.com/watch?v=W_EMbIqlNOU) — Raw caption JSON not fetched
+- [ ] `39ZYjScqu4w` | - | - | [Arthapaṅcakam - अर्थबञ्जगम् - 02](https://www.youtube.com/watch?v=39ZYjScqu4w) — Raw caption JSON not fetched
+- [ ] `W_EMbIqlNOU` | - | - | [Arthapaṅcakam - अर्थबञ्जगम् - 01](https://www.youtube.com/watch?v=W_EMbIqlNOU) — Raw caption JSON not fetched
 - [ ] `xtXlM3KYw7k` | - | - | [Chap7 - Question & Answer - प्रश्नोत्तराणि](https://www.youtube.com/watch?v=xtXlM3KYw7k) — Raw caption JSON not fetched
 - [ ] `6FfgSXrq9WU` | - | - | [GuruParampara Prabhava - Q&A Session with Listeners - Sri. U. Ve.Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=6FfgSXrq9WU) — Raw caption JSON not fetched
 - [ ] `qRsM44gyyIs` | - | - | [Chap6 - Mathura Yatra -  मथुरायात्रा](https://www.youtube.com/watch?v=qRsM44gyyIs) — Raw caption JSON not fetched
@@ -733,21 +733,21 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `LazAiReKZY8` | - | - | [Chap1 - My House - मम गृहम्](https://www.youtube.com/watch?v=LazAiReKZY8) — Raw caption JSON not fetched
 - [ ] `vRyro87Xc-Y` | - | - | [Adaikkalappattu 02 - Sri. U. Ve.Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=vRyro87Xc-Y) — Raw caption JSON not fetched
 - [ ] `g35eaPyto78` | - | - | [Adaikkalappattu 01 - Sri. U. Ve.Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=g35eaPyto78) — Raw caption JSON not fetched
-- [ ] `nTEH0B70Hcs` | - | - | [Vedic Stories - വേദ കഥ (മലയാളം) The story of Nābhānediṣṭha](https://www.youtube.com/watch?v=nTEH0B70Hcs) — Raw caption JSON not fetched
-- [ ] `gir00TYZIZ4` | - | - | [HastigiriMahatmyam 13 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 13 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=gir00TYZIZ4) — Raw caption JSON not fetched
-- [ ] `YnJ3dxY54jM` | - | - | [HastigiriMahatmyam 12 ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 12 - Sri. U. Ve.Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=YnJ3dxY54jM) — Raw caption JSON not fetched
-- [ ] `03SwvS8ViKg` | - | - | [HastigiriMahatmyam 11(2) ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 11(2)- Sri. U. Ve.Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=03SwvS8ViKg) — Raw caption JSON not fetched
-- [ ] `CyDsAVr_qF0` | - | - | [HastigiriMahatmyam 11(1) ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 11(1)- Sri. U. Ve.Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=CyDsAVr_qF0) — Raw caption JSON not fetched
-- [ ] `PSOH0IZW9Ms` | - | - | [HastigiriMahatmyam 10 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 10 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=PSOH0IZW9Ms) — Raw caption JSON not fetched
-- [ ] `QQUJe4HwhIg` | - | - | [HastigiriMahatmyam 09 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 09 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=QQUJe4HwhIg) — Raw caption JSON not fetched
-- [ ] `1rMuWG5E2jc` | - | - | [HastigiriMahatmyam 08 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 08 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=1rMuWG5E2jc) — Raw caption JSON not fetched
-- [ ] `ZzJriLOJPYo` | - | - | [HastigiriMahatmyam 07 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 07 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=ZzJriLOJPYo) — Raw caption JSON not fetched
-- [ ] `pKpVi0HFm4c` | - | - | [HastigiriMahatmyam 01 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 01 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=pKpVi0HFm4c) — Raw caption JSON not fetched
-- [ ] `aWbAhn8RlHg` | - | - | [HastigiriMahatmyam 06 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 06 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=aWbAhn8RlHg) — Raw caption JSON not fetched
-- [ ] `i4JjOYjeczo` | - | - | [HastigiriMahatmyam 05 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 05 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=i4JjOYjeczo) — Raw caption JSON not fetched
-- [ ] `NHmazuM0KDU` | - | - | [HastigiriMahatmyam 04 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 04 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=NHmazuM0KDU) — Raw caption JSON not fetched
-- [ ] `s_0L6ytd1Og` | - | - | [HastigiriMahatmyam 03 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 03 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=s_0L6ytd1Og) — Raw caption JSON not fetched
-- [ ] `alDuzaUbqGU` | - | - | [HastigiriMahatmyam 02 - ஸ்ரீஹஸ்திகிரிமாஹாத்ம்யம் 02 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=alDuzaUbqGU) — Raw caption JSON not fetched
+- [ ] `nTEH0B70Hcs` | - | - | [Vedic Stories - वेद कथ (मलयाळं) The story of Nābhānediṣṭha](https://www.youtube.com/watch?v=nTEH0B70Hcs) — Raw caption JSON not fetched
+- [ ] `gir00TYZIZ4` | - | - | [HastigiriMahatmyam 13 - श्रीहस्तिगिरिमाहात्म्यम् 13 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=gir00TYZIZ4) — Raw caption JSON not fetched
+- [ ] `YnJ3dxY54jM` | - | - | [HastigiriMahatmyam 12 श्रीहस्तिगिरिमाहात्म्यम् 12 - Sri. U. Ve.Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=YnJ3dxY54jM) — Raw caption JSON not fetched
+- [ ] `03SwvS8ViKg` | - | - | [HastigiriMahatmyam 11(2) श्रीहस्तिगिरिमाहात्म्यम् 11(2)- Sri. U. Ve.Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=03SwvS8ViKg) — Raw caption JSON not fetched
+- [ ] `CyDsAVr_qF0` | - | - | [HastigiriMahatmyam 11(1) श्रीहस्तिगिरिमाहात्म्यम् 11(1)- Sri. U. Ve.Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=CyDsAVr_qF0) — Raw caption JSON not fetched
+- [ ] `PSOH0IZW9Ms` | - | - | [HastigiriMahatmyam 10 - श्रीहस्तिगिरिमाहात्म्यम् 10 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=PSOH0IZW9Ms) — Raw caption JSON not fetched
+- [ ] `QQUJe4HwhIg` | - | - | [HastigiriMahatmyam 09 - श्रीहस्तिगिरिमाहात्म्यम् 09 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=QQUJe4HwhIg) — Raw caption JSON not fetched
+- [ ] `1rMuWG5E2jc` | - | - | [HastigiriMahatmyam 08 - श्रीहस्तिगिरिमाहात्म्यम् 08 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=1rMuWG5E2jc) — Raw caption JSON not fetched
+- [ ] `ZzJriLOJPYo` | - | - | [HastigiriMahatmyam 07 - श्रीहस्तिगिरिमाहात्म्यम् 07 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=ZzJriLOJPYo) — Raw caption JSON not fetched
+- [ ] `pKpVi0HFm4c` | - | - | [HastigiriMahatmyam 01 - श्रीहस्तिगिरिमाहात्म्यम् 01 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=pKpVi0HFm4c) — Raw caption JSON not fetched
+- [ ] `aWbAhn8RlHg` | - | - | [HastigiriMahatmyam 06 - श्रीहस्तिगिरिमाहात्म्यम् 06 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=aWbAhn8RlHg) — Raw caption JSON not fetched
+- [ ] `i4JjOYjeczo` | - | - | [HastigiriMahatmyam 05 - श्रीहस्तिगिरिमाहात्म्यम् 05 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=i4JjOYjeczo) — Raw caption JSON not fetched
+- [ ] `NHmazuM0KDU` | - | - | [HastigiriMahatmyam 04 - श्रीहस्तिगिरिमाहात्म्यम् 04 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=NHmazuM0KDU) — Raw caption JSON not fetched
+- [ ] `s_0L6ytd1Og` | - | - | [HastigiriMahatmyam 03 - श्रीहस्तिगिरिमाहात्म्यम् 03 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=s_0L6ytd1Og) — Raw caption JSON not fetched
+- [ ] `alDuzaUbqGU` | - | - | [HastigiriMahatmyam 02 - श्रीहस्तिगिरिमाहात्म्यम् 02 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=alDuzaUbqGU) — Raw caption JSON not fetched
 - [ ] `CqkyG7W3U6o` | - | - | [Ancient Knowledge Enterprise - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami.](https://www.youtube.com/watch?v=CqkyG7W3U6o) — Raw caption JSON not fetched
 - [ ] `1YseK_J2Sdg` | - | - | [Sri U. Ve. Sohattur  Parankushacharya's 118th Janmadina &  Completion of 25th Year of PIVS.](https://www.youtube.com/watch?v=1YseK_J2Sdg) — Raw caption JSON not fetched
 - [ ] `Dwi3FB1Lfp0` | - | - | [Veda Vaibhavam 41 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=Dwi3FB1Lfp0) — Raw caption JSON not fetched
@@ -848,8 +848,8 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `YmkpfwJsJbI` | - | - | [Chapter 30 - Do You Know Him ? - तं जानन्ति वा भवन्तः](https://www.youtube.com/watch?v=YmkpfwJsJbI) — Raw caption JSON not fetched
 - [ ] `S_FmexBdI3I` | - | - | [Chapter 30 - Do You Know Him ? - तं जानन्ति वा भवन्तः ?](https://www.youtube.com/watch?v=S_FmexBdI3I) — Raw caption JSON not fetched
 - [ ] `4hFLP92wzGc` | - | - | [Chapter 29 - Worship - पूजा](https://www.youtube.com/watch?v=4hFLP92wzGc) — Raw caption JSON not fetched
-- [ ] `sTUeiezmm3A` | - | - | [Vedic Stories - वेदकथाः । (Kannada) ನಾಭಾನೇದಿಷ್ಠನ ಕಥೆ](https://www.youtube.com/watch?v=sTUeiezmm3A) — Raw caption JSON not fetched
-- [ ] `H6SUM3YzxNk` | - | - | [Vedic Stories - वेदकथाः । (Tamil) நாபாநேதிஷ்டன் கதை](https://www.youtube.com/watch?v=H6SUM3YzxNk) — Raw caption JSON not fetched
+- [ ] `sTUeiezmm3A` | - | - | [Vedic Stories - वेदकथाः । (Kannada) नाभानेदिष्ठन कथॆ](https://www.youtube.com/watch?v=sTUeiezmm3A) — Raw caption JSON not fetched
+- [ ] `H6SUM3YzxNk` | - | - | [Vedic Stories - वेदकथाः । (Tamil) नाबानेदिष्टऩ् कदै](https://www.youtube.com/watch?v=H6SUM3YzxNk) — Raw caption JSON not fetched
 - [ ] `sbOQ471UpgY` | - | - | [वेदकथाः । नाभानेदिष्ठकथा (Sanskrit)](https://www.youtube.com/watch?v=sbOQ471UpgY) — Raw caption JSON not fetched
 - [ ] `5klb1w8oI2M` | - | - | [Chapter 28 - Will Do As You Say - यथा वदति तथा कुर्मः](https://www.youtube.com/watch?v=5klb1w8oI2M) — Raw caption JSON not fetched
 - [ ] `gcY7skWv1d0` | - | - | [Chapter 27 - Likes Teaching - पाठनं रोचते](https://www.youtube.com/watch?v=gcY7skWv1d0) — Raw caption JSON not fetched
@@ -970,14 +970,14 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `OBVEMeuzRZI` | - | - | [Thiruvaimozhi Uyarvara pasuram - Sambandha with 1st 4 sutras in Brahmasutra  - Sri CRS Kannan Swamy](https://www.youtube.com/watch?v=OBVEMeuzRZI) — Raw caption JSON not fetched
 - [ ] `rUVp8WefUKY` | - | - | [Rahasyatrayasara (धर्मभूत ज्ञानं) - Sri.Srinivasa Chakravarti Swami](https://www.youtube.com/watch?v=rUVp8WefUKY) — Raw caption JSON not fetched
 - [ ] `_EfntGJm60k` | - | - | [44th Mukkur Azhagiya Singar Vaibhavam - Sri U.Ve.Pazhaveri.Lakshmi Narasimhachar( Balaji  Swami )](https://www.youtube.com/watch?v=_EfntGJm60k) — Raw caption JSON not fetched
-- [ ] `qfm9dSU38MQ` | - | - | [26 திருநெடுந்தாண்டகம் (Tiruneḍundāṇḍakam)](https://www.youtube.com/watch?v=qfm9dSU38MQ) — Raw caption JSON not fetched
+- [ ] `qfm9dSU38MQ` | - | - | [26 तिरुनॆडुन्दाण्डगम् (Tiruneḍundāṇḍakam)](https://www.youtube.com/watch?v=qfm9dSU38MQ) — Raw caption JSON not fetched
 - [ ] `j1Qu4LUySdQ` | - | - | [Aanandamayadhikarana  - Sri.U.Ve.Narayanan Swamy - Badri (U. Ve. Sohattur  Swami's Kumarar)](https://www.youtube.com/watch?v=j1Qu4LUySdQ) — Raw caption JSON not fetched
-- [ ] `_lSFlc8a0fI` | - | - | [25 திருக்குறுந்தாண்டகம் (Tirukkuṟundāṇḍakam)](https://www.youtube.com/watch?v=_lSFlc8a0fI) — Raw caption JSON not fetched
+- [ ] `_lSFlc8a0fI` | - | - | [25 तिरुक्कुऱुन्दाण्डगम् (Tirukkuṟundāṇḍakam)](https://www.youtube.com/watch?v=_lSFlc8a0fI) — Raw caption JSON not fetched
 - [ ] `pQyNtbdbNh4` | - | - | [44th Mukkur Azhagiya Singar - Karunyam - Sri. U.Ve.Oratti.Sridharachar Swamy](https://www.youtube.com/watch?v=pQyNtbdbNh4) — Raw caption JSON not fetched
 - [ ] `ZyW6O9JNLRQ` | - | - | [Upodgatham -  Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=ZyW6O9JNLRQ) — Raw caption JSON not fetched
 - [ ] `JmJBM4zuOLY` | - | - | [Tiruppavai 24 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=JmJBM4zuOLY) — Raw caption JSON not fetched
-- [ ] `laRFJmmsC1w` | - | - | [46 பெரிய திருமடல் (Periya Tirumaḍal)](https://www.youtube.com/watch?v=laRFJmmsC1w) — Raw caption JSON not fetched
-- [ ] `Q21NOgegFrw` | - | - | [45 சிறிய திருமடல் (Siṟiya Tirumaḍal)](https://www.youtube.com/watch?v=Q21NOgegFrw) — Raw caption JSON not fetched
+- [ ] `laRFJmmsC1w` | - | - | [46 पॆरिय तिरुमडल् (Periya Tirumaḍal)](https://www.youtube.com/watch?v=laRFJmmsC1w) — Raw caption JSON not fetched
+- [ ] `Q21NOgegFrw` | - | - | [45 सिऱिय तिरुमडल् (Siṟiya Tirumaḍal)](https://www.youtube.com/watch?v=Q21NOgegFrw) — Raw caption JSON not fetched
 - [ ] `bJ918ErCH58` | - | - | [Tiruppavai 23 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=bJ918ErCH58) — Raw caption JSON not fetched
 - [ ] `dA68Ov6Z4g4` | - | - | [Tiruppavai 22 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=dA68Ov6Z4g4) — Raw caption JSON not fetched
 - [ ] `fjztl4o1NfY` | - | - | [Tiruppavai 21 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=fjztl4o1NfY) — Raw caption JSON not fetched
@@ -1037,7 +1037,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `A_u6tvGppCk` | - | - | [About PIVS - Tamil](https://www.youtube.com/watch?v=A_u6tvGppCk) — Raw caption JSON not fetched
 - [ ] `lhKyodsRFxs` | - | - | [About PIVS - English](https://www.youtube.com/watch?v=lhKyodsRFxs) — Raw caption JSON not fetched
 - [ ] `SJjKR0gKlZU` | - | - | [Rigveda Vaidika Prakriya Book Release, PIVS + Interaction - K.S.Kannan, Patana Swami, T.N.Sudarshan.](https://www.youtube.com/watch?v=SJjKR0gKlZU) — Raw caption JSON not fetched
-- [ ] `yF8Dtf5Jrds` | - | - | [44 திருவெழுகூற்றிருக்கை (Tiruveẕukūṟṟirukkai)](https://www.youtube.com/watch?v=yF8Dtf5Jrds) — Raw caption JSON not fetched
+- [ ] `yF8Dtf5Jrds` | - | - | [44 तिरुवॆऴुगूऱ्ऱिरुक्कै (Tiruveẕukūṟṟirukkai)](https://www.youtube.com/watch?v=yF8Dtf5Jrds) — Raw caption JSON not fetched
 - [ ] `DYRAHvFC9Zo` | - | - | [Rigveda Prakriya - Book Release by HH 46th Jeer Swami At Ahobila Mutt + Sri.Rangaji's Speech](https://www.youtube.com/watch?v=DYRAHvFC9Zo) — Raw caption JSON not fetched
 - [ ] `dIumE94xh5c` | - | - | [PIVS Website Demo  - by Sri . Rangarajan Swami,](https://www.youtube.com/watch?v=dIumE94xh5c) — Raw caption JSON not fetched
 - [ ] `rFRnTl5gvJo` | - | - | [Honouring - Sri Rangarajan Swami.](https://www.youtube.com/watch?v=rFRnTl5gvJo) — Raw caption JSON not fetched
@@ -1084,9 +1084,9 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `zdbuSZqsgUo` | - | - | [Importance of UbhayaVedanta - Sri U Ve  Sogathoor Ramanujachar (Presentation)](https://www.youtube.com/watch?v=zdbuSZqsgUo) — Raw caption JSON not fetched
 - [ ] `lX4LJ9oO0qk` | - | - | [Anugraham - HH 46th Ahobila Jeer Swami](https://www.youtube.com/watch?v=lX4LJ9oO0qk) — Raw caption JSON not fetched
 - [ ] `Mh34ZEP-Waw` | - | - | [VEDA SATUMURAI](https://www.youtube.com/watch?v=Mh34ZEP-Waw) — Raw caption JSON not fetched
-- [ ] `F_BwYbQm4nQ` | - | - | [13 கண்ணிநுண்சிறுத்தாம்பு (Kaṇṇinuṇsiṟuttāmbu)](https://www.youtube.com/watch?v=F_BwYbQm4nQ) — Raw caption JSON not fetched
-- [ ] `wogR8adVEqQ` | - | - | [08 பெருமாள் திருமொழி (Perumāl̥ Tirumoẕi)](https://www.youtube.com/watch?v=wogR8adVEqQ) — Raw caption JSON not fetched
-- [ ] `BJmnV-JvAXg` | - | - | [07 நாச்சியார் திருமொழி (Nācciyār Tirumoẕi)](https://www.youtube.com/watch?v=BJmnV-JvAXg) — Raw caption JSON not fetched
+- [ ] `F_BwYbQm4nQ` | - | - | [13 कण्णिनुण्सिऱुत्ताम्बु (Kaṇṇinuṇsiṟuttāmbu)](https://www.youtube.com/watch?v=F_BwYbQm4nQ) — Raw caption JSON not fetched
+- [ ] `wogR8adVEqQ` | - | - | [08 पॆरुमाळ् तिरुमॊऴि (Perumāl̥ Tirumoẕi)](https://www.youtube.com/watch?v=wogR8adVEqQ) — Raw caption JSON not fetched
+- [ ] `BJmnV-JvAXg` | - | - | [07 नाच्चियार् तिरुमॊऴि (Nācciyār Tirumoẕi)](https://www.youtube.com/watch?v=BJmnV-JvAXg) — Raw caption JSON not fetched
 - [ ] `BluhaPz9en8` | - | - | [World Samskrita Book Fair - Introduction](https://www.youtube.com/watch?v=BluhaPz9en8) — Raw caption JSON not fetched
 - [ ] `Jf5KFYXMrEY` | - | - | [Interaction with Shri B.N. Vijay Kumar, Honable MLA , Karnataka](https://www.youtube.com/watch?v=Jf5KFYXMrEY) — Raw caption JSON not fetched
 - [ ] `dJHZ4HLrN3Y` | - | - | [Interaction with Joshi - IISc](https://www.youtube.com/watch?v=dJHZ4HLrN3Y) — Raw caption JSON not fetched
@@ -1097,7 +1097,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `tROLHY5GqUM` | - | - | [Interaction with HH Shri Madhava Priya Das Swamiji, Gujarat](https://www.youtube.com/watch?v=tROLHY5GqUM) — Raw caption JSON not fetched
 - [ ] `XKJmSyyRPB0` | - | - | [Interaction with HH Shri Sugunendra Tirtha Swamiji of Puttige Mutt](https://www.youtube.com/watch?v=XKJmSyyRPB0) — Raw caption JSON not fetched
 - [ ] `70ERTjuXudY` | - | - | [Interaction with  H.H. Satyatma Teertha Swamiji, Utharadi Mutt](https://www.youtube.com/watch?v=70ERTjuXudY) — Raw caption JSON not fetched
-- [ ] `6mEFSrancdE` | - | - | [06 திருப்பாவை (Tiruppāvai)](https://www.youtube.com/watch?v=6mEFSrancdE) — Raw caption JSON not fetched
+- [ ] `6mEFSrancdE` | - | - | [06 तिरुप्पावै (Tiruppāvai)](https://www.youtube.com/watch?v=6mEFSrancdE) — Raw caption JSON not fetched
 - [ ] `Ed0mDFHpyUI` | - | - | [62. Manuscripts Nandinagari - Dr.A.V.Nagasampige](https://www.youtube.com/watch?v=Ed0mDFHpyUI) — Raw caption JSON not fetched
 - [ ] `dtclJOEc3KQ` | - | - | [61. Manuscriptology - Grantha Script - Dr.Krishnamachari](https://www.youtube.com/watch?v=dtclJOEc3KQ) — Raw caption JSON not fetched
 - [ ] `OowNZ7A0jU4` | - | - | [60. About Kalā - Dr.P.Ramanujan](https://www.youtube.com/watch?v=OowNZ7A0jU4) — Raw caption JSON not fetched
@@ -1112,7 +1112,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `ObuxgnZxBdU` | - | - | [52. Advaita Vedanta - Upanishad prasthana + Discussion - Shri.Advayanandendra Sarasvati Swamiji](https://www.youtube.com/watch?v=ObuxgnZxBdU) — Raw caption JSON not fetched
 - [ ] `EORXDxxr2vw` | - | - | [50. Siddhitrayam + Disussion - Dr. V. Vasudevan](https://www.youtube.com/watch?v=EORXDxxr2vw) — Raw caption JSON not fetched
 - [ ] `y--DU431tnA` | - | - | [49. Sri Bhashyam + Adhikarana Saravali: Sri.Perukkaranai Chakravarthyachar](https://www.youtube.com/watch?v=y--DU431tnA) — Raw caption JSON not fetched
-- [ ] `S81gV2fUubE` | - | - | [05 பெரியாழ்வார் திருமொழி (Periyāẕvār Tirumoẕi) | ஐந்தாம் பத்து (Fifth Centum)](https://www.youtube.com/watch?v=S81gV2fUubE) — Raw caption JSON not fetched
+- [ ] `S81gV2fUubE` | - | - | [05 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | ऐन्दाम् पत्तु (Fifth Centum)](https://www.youtube.com/watch?v=S81gV2fUubE) — Raw caption JSON not fetched
 - [ ] `eR61fmxdYSM` | - | - | [48. Satadushani - V.Vedanta Shastra - Mahamahopadhyaya Sri.V.Srivatsankachar](https://www.youtube.com/watch?v=eR61fmxdYSM) — Raw caption JSON not fetched
 - [ ] `WOsPBaEZzgU` | - | - | [47. Concept of 'Buddhi' in Vishishtadvaita - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=WOsPBaEZzgU) — Raw caption JSON not fetched
 - [ ] `08kBxGAU0w8` | - | - | [46. Prabhakara Mimamsa + Discussion - Prof K.T.Pandurangi](https://www.youtube.com/watch?v=08kBxGAU0w8) — Raw caption JSON not fetched
@@ -1122,7 +1122,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `mbWJRQY2KGI` | - | - | [42. About Apurva in Mimamsa - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=mbWJRQY2KGI) — Raw caption JSON not fetched
 - [ ] `211Mj9snqmE` | - | - | [41. Nyaya Pakshata + Discussion - Dr. Satchidananda Mishra](https://www.youtube.com/watch?v=211Mj9snqmE) — Raw caption JSON not fetched
 - [ ] `S5D4zBcAk6U` | - | - | [40. Nyaya Pakshata - Dr. RajaRam Sukla](https://www.youtube.com/watch?v=S5D4zBcAk6U) — Raw caption JSON not fetched
-- [ ] `vWDPcLyYSx8` | - | - | [04 பெரியாழ்வார் திருமொழி (Periyāẕvār Tirumoẕi) | நான்காம் பத்து (Fourth Centum)](https://www.youtube.com/watch?v=vWDPcLyYSx8) — Raw caption JSON not fetched
+- [ ] `vWDPcLyYSx8` | - | - | [04 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | नाऩ्गाम् पत्तु (Fourth Centum)](https://www.youtube.com/watch?v=vWDPcLyYSx8) — Raw caption JSON not fetched
 - [ ] `oghanwqdkQ4` | - | - | [39. Vyapti Vada - Prof. Vasishtha Tripathi](https://www.youtube.com/watch?v=oghanwqdkQ4) — Raw caption JSON not fetched
 - [ ] `LnEYdG_7lY4` | - | - | [37. Nyaya Kusumanjali + Q&A (Discussion) Dr.V.Vasudevan](https://www.youtube.com/watch?v=LnEYdG_7lY4) — Raw caption JSON not fetched
 - [ ] `ASHHVo7wOqU` | - | - | [38. Pracina-Nyaya + Discussion - PanditaRatna.Sri.K.S.Varadacharya](https://www.youtube.com/watch?v=ASHHVo7wOqU) — Raw caption JSON not fetched
@@ -1130,14 +1130,14 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `IsW2sulunqw` | - | - | [35. Nyaya Parishudhi + Discussion - Mahamahopadhyaya Sri.V.Srivatsankachar](https://www.youtube.com/watch?v=IsW2sulunqw) — Raw caption JSON not fetched
 - [ ] `sbyzsE2r2Rs` | - | - | [34. VyutpattiVada + Discussion - Prof. D. Prahladachary](https://www.youtube.com/watch?v=sbyzsE2r2Rs) — Raw caption JSON not fetched
 - [ ] `suUFvzP5GEo` | - | - | [33. Gadadhari Avayava + Discussion - Prof. A. Haridas Bhat](https://www.youtube.com/watch?v=suUFvzP5GEo) — Raw caption JSON not fetched
-- [ ] `YOrFTWWklhM` | - | - | [03 பெரியாழ்வார் திருமொழி (Periyāẕvār Tirumoẕi) | மூன்றாம் பத்து (Third Centum)](https://www.youtube.com/watch?v=YOrFTWWklhM) — Raw caption JSON not fetched
+- [ ] `YOrFTWWklhM` | - | - | [03 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | मूऩ्ऱाम् पत्तु (Third Centum)](https://www.youtube.com/watch?v=YOrFTWWklhM) — Raw caption JSON not fetched
 - [ ] `Klkb6sFczWE` | - | - | [31. SankhyaKarika - Prof.P.M.Patnaik](https://www.youtube.com/watch?v=Klkb6sFczWE) — Raw caption JSON not fetched
 - [ ] `fD-4L2hKC8A` | - | - | [About Yoga Sutras - Dr.P.Ramanujan](https://www.youtube.com/watch?v=fD-4L2hKC8A) — Raw caption JSON not fetched
 - [ ] `Rlry2kqtbcE` | - | - | [32. Yoga Sutras - Dr.P.Ramanujan](https://www.youtube.com/watch?v=Rlry2kqtbcE) — Raw caption JSON not fetched
 - [ ] `TtHtVWyH8fg` | - | - | [30. BrahmaVidya - Dr.P.Ramanujan](https://www.youtube.com/watch?v=TtHtVWyH8fg) — Raw caption JSON not fetched
 - [ ] `3hsZ9x_gcYw` | - | - | [28. Apastamba Grhya Sutra - Sri.Kirana Avadhani](https://www.youtube.com/watch?v=3hsZ9x_gcYw) — Raw caption JSON not fetched
 - [ ] `CB35WUz0RxQ` | - | - | [27. Apastamba Paribhasha Sutra + Discussion  - Sri. AsvathaNarayana Avadhani](https://www.youtube.com/watch?v=CB35WUz0RxQ) — Raw caption JSON not fetched
-- [ ] `L-trv0j3x-k` | - | - | [02 பெரியாழ்வார் திருமொழி (Periyāẕvār Tirumoẕi) | இரண்டாம் பத்து (Second Centum)](https://www.youtube.com/watch?v=L-trv0j3x-k) — Raw caption JSON not fetched
+- [ ] `L-trv0j3x-k` | - | - | [02 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | इरण्डाम् पत्तु (Second Centum)](https://www.youtube.com/watch?v=L-trv0j3x-k) — Raw caption JSON not fetched
 - [ ] `QHUR_sM9Nm8` | - | - | [26. Apastamba Dharma Sutra + Discussion - Sri. Aruna Avadhani](https://www.youtube.com/watch?v=QHUR_sM9Nm8) — Raw caption JSON not fetched
 - [ ] `BhhpKVZckDQ` | - | - | [25. Live Recording of Pratar Agnihotra + Darseshti](https://www.youtube.com/watch?v=BhhpKVZckDQ) — Raw caption JSON not fetched
 - [ ] `0KIj4Gr3TWk` | - | - | [24. Live Recording of Sayam Doha + Agnihotra - Ananth Narayana Somayaji](https://www.youtube.com/watch?v=0KIj4Gr3TWk) — Raw caption JSON not fetched
@@ -1145,7 +1145,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `BFCpMMFb4CY` | - | - | [22. Vyakaranam - Sarvadhatuke yak - Prof.ST Nagaraj](https://www.youtube.com/watch?v=BFCpMMFb4CY) — Raw caption JSON not fetched
 - [ ] `gvvIrCXYrGI` | - | - | [21. Vyakarana - yadagamaâ Paribhasha - Dr. Ram Manohar Mishra](https://www.youtube.com/watch?v=gvvIrCXYrGI) — Raw caption JSON not fetched
 - [ ] `F9__gyG-oZw` | - | - | [20. Vyakarana Samasa -  Prof. Purushottama Tripathi](https://www.youtube.com/watch?v=F9__gyG-oZw) — Raw caption JSON not fetched
-- [ ] `h8gv6wtOdUU` | - | - | [01 பெரியாழ்வார் திருமொழி (Periyāẕvār Tirumoẕi) | முதற் பத்து (First Centum)](https://www.youtube.com/watch?v=h8gv6wtOdUU) — Raw caption JSON not fetched
+- [ ] `h8gv6wtOdUU` | - | - | [01 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | मुदऱ् पत्तु (First Centum)](https://www.youtube.com/watch?v=h8gv6wtOdUU) — Raw caption JSON not fetched
 - [ ] `Nxcz3hYKv3w` | - | - | [19. Vyakarana Dhatvarthas - Prof. Ram Yatna Sukla](https://www.youtube.com/watch?v=Nxcz3hYKv3w) — Raw caption JSON not fetched
 - [ ] `Xsi89OHkdS0` | - | - | [18. Unadi' Section and Panini's grammer - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=Xsi89OHkdS0) — Raw caption JSON not fetched
 - [ ] `c9t0t9SQa9o` | - | - | [17. Vyakarana Introduction - Panditaraja Prof.N.T.Srinivasa Iyengar](https://www.youtube.com/watch?v=c9t0t9SQa9o) — Raw caption JSON not fetched

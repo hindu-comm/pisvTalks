@@ -1,5 +1,6 @@
 +++
 title = "5.श्रीतत्वम् from Srimad Azhagiyasingar's श्री तत्वदीपिका - U. Ve. Sogathur Dr.P.Ramanujachar Swami"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (pisvTalks)](https://www.youtube.com/watch?v=NXzL7N03_p4)

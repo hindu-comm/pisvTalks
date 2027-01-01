@@ -1,5 +1,5 @@
 +++
-title = "29 திருவாய்மொழி (Tiruvāymoẕi) | மூன்றாம் பத்து (Third Centum)"
+title = "29 तिरुवाय्मॊऴि (Tiruvāymoẕi) | मूऩ्ऱाम् पत्तु (Third Centum)"
 unicode_script = "devanagari"
 +++
 

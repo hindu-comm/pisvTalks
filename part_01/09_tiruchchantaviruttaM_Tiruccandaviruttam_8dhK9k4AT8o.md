@@ -1,5 +1,5 @@
 +++
-title = "09 திருச்சந்தவிருத்தம் (Tiruccandaviruttam)"
+title = "09 तिरुच्चन्दविरुद्धम् (Tiruccandaviruttam)"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,6 @@
 +++
 title = "Kuñjararañjanam - कुञ्जररञ्जनम् - (Sadas) - Dr. P. Sogathur Dr. P. Ramanujachar Swami."
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (pisvTalks)](https://www.youtube.com/watch?v=wYW3hpWHzO8)
