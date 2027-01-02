@@ -1,6 +1,6 @@
 # Missing Transcripts — PISV Talks पराङ्कुशाचार्य-वैदिक-शोध-संस्था
 
-Videos/episodes lacking reliable YouTube transcripts (**1135** missing out of **1255** total; **120** archived).
+Videos/episodes lacking reliable YouTube transcripts (**1098** missing out of **1255** total; **157** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/@parankushacharinstituteofvedic
@@ -10,13 +10,13 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 | Reason | Count |
 |---|---:|
-| Garbled / hallucinated ASR | 57 |
-| Misdetected caption language | 814 |
-| Not fetched | 235 |
-| Too short / stub caption | 2 |
-| Transcripts disabled on YouTube | 27 |
+| Garbled / hallucinated ASR | 68 |
+| Misdetected caption language | 978 |
+| Not fetched | 2 |
+| Too short / stub caption | 5 |
+| Transcripts disabled on YouTube | 45 |
 
-## Garbled / hallucinated ASR (57)
+## Garbled / hallucinated ASR (68)
 
 - [ ] `N0vqDCUVzDU` | - | 55:28 | [Prapannā's  - Uttarakṛtya- Sri. U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=N0vqDCUVzDU) — en: noise/foreign ratio 42%
 - [ ] `5ng9IoWbxB8` | - | 8:48 | [Part 3 - Bhatta and Prabhakara Systems, works in both](https://www.youtube.com/watch?v=5ng9IoWbxB8) — en: noise/foreign ratio 38%
@@ -75,8 +75,19 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `qA3v9P_f8Bw` | - | 1:39:28 | [Tiruppavai 11 & 12 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=qA3v9P_f8Bw) — en: noise/foreign ratio 81%
 - [ ] `f1uFFz5mRH8` | - | 2:19 | [Sadas Conclusion -  Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami.](https://www.youtube.com/watch?v=f1uFFz5mRH8) — en: noise/foreign ratio 41%
 - [ ] `2NgqtscCEMU` | - | 8:21 | [44th Mukkur Azhagiya Singar -  Kripa & Karunyam - Sri.U.Ve. Pattanna Swamy](https://www.youtube.com/watch?v=2NgqtscCEMU) — en: noise/foreign ratio 57%
+- [ ] `oQ2pnWaf2TY` | - | 1:16:38 | [Tiruppavai 24 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=oQ2pnWaf2TY) — en: noise/foreign ratio 51%
+- [ ] `fsDCAU63mR4` | - | 13:09 | [About PIVS - Kannada](https://www.youtube.com/watch?v=fsDCAU63mR4) — en: noise/foreign ratio 92%
+- [ ] `yMQZBgDXM7c` | - | 5:00 | [Importance of UbhayaVedanta - Sri U.Ve. Pazhaveri LakshmiNarasimhachar (Aradhakar)](https://www.youtube.com/watch?v=yMQZBgDXM7c) — en: noise/foreign ratio 35%
+- [ ] `CUo8Ywh150E` | - | 3:41 | [Importance of UbhayaVedanta - Sri U.Ve. Vaduvur Veeraraghavachar](https://www.youtube.com/watch?v=CUo8Ywh150E) — en: noise/foreign ratio 100%
+- [ ] `BluhaPz9en8` | - | 6:37 | [World Samskrita Book Fair - Introduction](https://www.youtube.com/watch?v=BluhaPz9en8) — en: noise/foreign ratio 42%
+- [ ] `dJHZ4HLrN3Y` | - | 0:40 | [Interaction with Joshi - IISc](https://www.youtube.com/watch?v=dJHZ4HLrN3Y) — en: noise/foreign ratio 50%
+- [ ] `2D8iUS8t-BA` | - | 3:09 | [Interaction with Gautam Patel, Ex-Chairman, Gujarat Sanskrit Academy](https://www.youtube.com/watch?v=2D8iUS8t-BA) — en: noise/foreign ratio 64%
+- [ ] `Rr9-cNCgrAA` | - | 24:04 | [07. About Sukla YajurVeda + Discussion - Brahmasri. Parasurama Ghanapathi](https://www.youtube.com/watch?v=Rr9-cNCgrAA) — en: noise/foreign ratio 67%
+- [ ] `VakvFcyudeM` | - | 1:00:08 | [05. About RigVeda and 'Veda-Paada-Stava' + Discussion           Sri. S V Sham Bhatta](https://www.youtube.com/watch?v=VakvFcyudeM) — en: noise/foreign ratio 74%
+- [ ] `JHtApNjKqMI` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः 2.1.6 - अकारान्तनपुंसकलिङ्गशब्दानां त्रिषु वचनेषु द्वितीयाप्रयोगाः](https://www.youtube.com/watch?v=JHtApNjKqMI) — en: noise/foreign ratio 100%
+- [ ] `lLVtFw2CKr4` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.4.1 - किम् / आम् / न](https://www.youtube.com/watch?v=lLVtFw2CKr4) — en: noise/foreign ratio 67%
 
-## Misdetected caption language (814)
+## Misdetected caption language (978)
 
 - [ ] `i5CUXuqcBiQ` | - | 1:11:06 | [Krishna Yajur Veda Books Release ( in Kannada) -  Talk by U.Ve.Sogathur Dr.P.Ramanujachar Swami](https://www.youtube.com/watch?v=i5CUXuqcBiQ) — available=[kn]
 - [ ] `JycD_jVlz_Q` | - | 1:05:00 | [शास्त्रीयनियमनाधिकारम् - Śāstrīyaniyamanādhikāram - U. Ve. Sohattur Dr. P. Ramanujachar Swami](https://www.youtube.com/watch?v=JycD_jVlz_Q) — available=[kn]
@@ -892,251 +903,185 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `JmJBM4zuOLY` | - | 1:02:38 | [Tiruppavai 24 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=JmJBM4zuOLY) — available=[ar]
 - [ ] `laRFJmmsC1w` | - | 20:53 | [46 पॆरिय तिरुमडल् (Periya Tirumaḍal)](https://www.youtube.com/watch?v=laRFJmmsC1w) — available=[ar]
 - [ ] `Q21NOgegFrw` | - | 12:22 | [45 सिऱिय तिरुमडल् (Siṟiya Tirumaḍal)](https://www.youtube.com/watch?v=Q21NOgegFrw) — available=[hi]
+- [ ] `bJ918ErCH58` | - | 1:09:24 | [Tiruppavai 23 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=bJ918ErCH58) — available=[ar]
+- [ ] `dA68Ov6Z4g4` | - | 1:21:28 | [Tiruppavai 22 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=dA68Ov6Z4g4) — available=[ar]
+- [ ] `fjztl4o1NfY` | - | 1:17:50 | [Tiruppavai 21 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=fjztl4o1NfY) — available=[ar]
+- [ ] `UuUFBTXWkHE` | - | 1:16:19 | [Tiruppavai 20 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=UuUFBTXWkHE) — available=[ar]
+- [ ] `rgHb0tVOidg` | - | 1:10:53 | [Tiruppavai 19 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=rgHb0tVOidg) — available=[ar]
+- [ ] `jZXxGNxeh_0` | - | 1:08:07 | [Tiruppavai 18 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=jZXxGNxeh_0) — available=[ar]
+- [ ] `mF-cGvK7Mog` | - | 1:07:34 | [Tiruppavai 17 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=mF-cGvK7Mog) — available=[ar]
+- [ ] `y97_sK-j5RA` | - | 1:20:11 | [Tiruppavai 16 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=y97_sK-j5RA) — available=[ar]
+- [ ] `UxKQiF61Zvg` | - | 1:11:05 | [Tiruppavai 14 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=UxKQiF61Zvg) — available=[ar]
+- [ ] `eXCd8qUkZs0` | - | 1:07:01 | [Tiruppavai 15 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=eXCd8qUkZs0) — available=[ar]
+- [ ] `PtBOjWNn-aA` | - | 1:10:46 | [Tiruppavai 13 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=PtBOjWNn-aA) — available=[ar]
+- [ ] `JeOiOWyC5nc` | - | 1:15:08 | [Tiruppavai 12 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=JeOiOWyC5nc) — available=[ar]
+- [ ] `RSD3lP9TsIY` | - | 59:54 | [Tiruppavai 11 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=RSD3lP9TsIY) — available=[ar]
+- [ ] `CsR69c-dRTE` | - | 1:09:55 | [Tiruppavai 10 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=CsR69c-dRTE) — available=[ar]
+- [ ] `6TlqsejdtxI` | - | 1:00:24 | [Tiruppavai 09 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=6TlqsejdtxI) — available=[ar]
+- [ ] `7bkqq1-7ieE` | - | 55:46 | [Tiruppavai 08 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=7bkqq1-7ieE) — available=[ar]
+- [ ] `Y8U3mKVyC-w` | - | 30:00 | [Tiruppavai 07 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=Y8U3mKVyC-w) — available=[hi]
+- [ ] `3NQ8LMoE7Q4` | - | 1:05:17 | [Tiruppavai 06 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=3NQ8LMoE7Q4) — available=[ar]
+- [ ] `hXLDDAWakQA` | - | 1:01:02 | [Tiruppavai 05 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=hXLDDAWakQA) — available=[ar]
+- [ ] `ImQz13iEcU0` | - | 1:09:28 | [Tiruppavai 04 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=ImQz13iEcU0) — available=[ar]
+- [ ] `wV6_111MEy8` | - | 1:05:27 | [Tiruppavai 03 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=wV6_111MEy8) — available=[ar]
+- [ ] `P4duZg5C3ak` | - | 59:49 | [Tiruppavai 02 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=P4duZg5C3ak) — available=[ar]
+- [ ] `UIz249IBJ4E` | - | 1:27:02 | [Tiruppavai 01 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=UIz249IBJ4E) — available=[ar]
+- [ ] `dj3yjwDZi_c` | - | 1:19:59 | [Tiruppavai 29 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=dj3yjwDZi_c) — available=[vi]
+- [ ] `ecTge4bub18` | - | 59:28 | [Tiruppavai 28 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=ecTge4bub18) — available=[ar]
+- [ ] `NUofmVauekw` | - | 1:13:30 | [Tiruppavai 27 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=NUofmVauekw) — available=[id]
+- [ ] `heDtHOuJhEU` | - | 1:25:39 | [Tiruppavai 25 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=heDtHOuJhEU) — available=[vi]
+- [ ] `ua4ECesvf9w` | - | 1:19:49 | [Tiruppavai 22 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=ua4ECesvf9w) — available=[th]
+- [ ] `oOhMHYqgWOw` | - | 1:12:32 | [Tiruppavai 21 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=oOhMHYqgWOw) — available=[id]
+- [ ] `BDsLxrUVhW0` | - | 1:21:32 | [Tiruppavai 20 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=BDsLxrUVhW0) — available=[id]
+- [ ] `iUnCGeGGkxk` | - | 1:19:15 | [Tiruppavai 19 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=iUnCGeGGkxk) — available=[ar]
+- [ ] `soNPOS3193U` | - | 1:24:32 | [Tiruppavai 18 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=soNPOS3193U) — available=[ar]
+- [ ] `WrUNwBM13Kw` | - | 1:12:59 | [Tiruppavai 17 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=WrUNwBM13Kw) — available=[id]
+- [ ] `bWdn9cVDxAk` | - | 1:20:59 | [Tiruppavai 16 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=bWdn9cVDxAk) — available=[id]
+- [ ] `7lhZMdjEm2M` | - | 1:18:00 | [Tiruppavai 15 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=7lhZMdjEm2M) — available=[ar]
+- [ ] `Z2CBjuOrofw` | - | 1:17:16 | [Tiruppavai 13 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=Z2CBjuOrofw) — available=[id]
+- [ ] `rHdAT63Ycdk` | - | 1:25:36 | [Tiruppavai 12 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=rHdAT63Ycdk) — available=[id]
+- [ ] `egntOJwaLIg` | - | 48:33 | [Tiruppavai 06 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=egntOJwaLIg) — available=[id]
+- [ ] `9s_mmil4px8` | - | 1:18:11 | [Tiruppavai 05 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=9s_mmil4px8) — available=[ar]
+- [ ] `9byIxbQ_jDA` | - | 26:50 | [Tiruppavai 03 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=9byIxbQ_jDA) — available=[ar]
+- [ ] `j1z2Eshb9ec` | - | 9:33 | [About PIVS - Sanskrit](https://www.youtube.com/watch?v=j1z2Eshb9ec) — available=[hi]
+- [ ] `A_u6tvGppCk` | - | 11:58 | [About PIVS - Tamil](https://www.youtube.com/watch?v=A_u6tvGppCk) — available=[ro]
+- [ ] `yF8Dtf5Jrds` | - | 8:02 | [44 तिरुवॆऴुगूऱ्ऱिरुक्कै (Tiruveẕukūṟṟirukkai)](https://www.youtube.com/watch?v=yF8Dtf5Jrds) — available=[ar]
+- [ ] `DYRAHvFC9Zo` | - | 19:31 | [Rigveda Prakriya - Book Release by HH 46th Jeer Swami At Ahobila Mutt + Sri.Rangaji's Speech](https://www.youtube.com/watch?v=DYRAHvFC9Zo) — available=[ar]
+- [ ] `NOvwfdwkI8U` | - | 1:12:37 | [Prof.Amai.Ananth Krishna Bhat - VedaLakshana Adhyayanaprakriya - Session 3 (USE HEADPHONE)](https://www.youtube.com/watch?v=NOvwfdwkI8U) — available=[hi]
+- [ ] `elCZpDwgvp8` | - | 43:20 | [Dr.U.Ve.Karunakarachar Swami - Padapata and Vedabhasya (USE HEADPHONE) - Session 2](https://www.youtube.com/watch?v=elCZpDwgvp8) — available=[ar]
+- [ ] `WY-ZBG-x3ag` | - | 35:15 | [Dr  Sowrirajan  - About Vaidikaswara and Avagraha ( USE HEADPHONE ) - Session 2](https://www.youtube.com/watch?v=WY-ZBG-x3ag) — available=[hi]
+- [ ] `b05YCMS3wmo` | - | 1:11:57 | [Dr.P.M. Patnaik - Sesvara Mimamsa](https://www.youtube.com/watch?v=b05YCMS3wmo) — available=[hi]
+- [ ] `jmXRF3AsuE8` | - | 2:06:47 | [Dr. K. E. Madhusudhanacharya Adhikarana 12 - Mantradhikaranam](https://www.youtube.com/watch?v=jmXRF3AsuE8) — available=[hi]
+- [ ] `aHHywzsDuKc` | - | 1:17:10 | [Dr.V.Vasudevachar Vaidika ChandoVishaya ( Veda Lakshana) - Session 1 (Use Headphone)](https://www.youtube.com/watch?v=aHHywzsDuKc) — available=[hi]
+- [ ] `9sdYOWDbcw8` | - | 1:05:29 | [Dr. K. E. Madhusudhanacharya Adhikarana 12 - Mantradhikaranam](https://www.youtube.com/watch?v=9sdYOWDbcw8) — available=[hi]
+- [ ] `eWBPhDWlTiw` | - | 1:48:16 | [Dr. P. Ramanujan Adhikarana 10 - Vidhi(Phala) Vannigadaadhikaranam](https://www.youtube.com/watch?v=eWBPhDWlTiw) — available=[hi]
+- [ ] `aSEIW2CFQP8` | - | 1:39:39 | [Dr. P. Ramanujan Adhikarana 10 - Vidhi(Phala) Vannigadaadhikaranam](https://www.youtube.com/watch?v=aSEIW2CFQP8) — available=[hi]
+- [ ] `dyfdXPF7MD8` | - | 1:23:10 | [Dr. P. Ramanujan Adhikarana 9 - Arthavaadapraamanyadhikaranam](https://www.youtube.com/watch?v=dyfdXPF7MD8) — available=[hi]
+- [ ] `Cq7nIdfej0o` | - | 2:25:24 | [Dr. P. Ramanujan Introduction - Sesvara Mimamsa Workshop](https://www.youtube.com/watch?v=Cq7nIdfej0o) — available=[hi]
+- [ ] `iW33FXauPiM` | - | 2:26:12 | [Dr. K. E. Madhusudhanacharya Adhikarana 11 - Hetuvannigadadhikaranam](https://www.youtube.com/watch?v=iW33FXauPiM) — available=[hi]
+- [ ] `SZtC7CgHe2Q` | - | 1:59:55 | [Dr.T.S.Narayanachar - Adhikarana 8 - Veda Apaurusheyatvadhikaranam](https://www.youtube.com/watch?v=SZtC7CgHe2Q) — available=[hi]
+- [ ] `EwA9ewuDBaU` | - | 1:12:25 | [Dr.T.S.Narayanachar Adhikarana 8 - Veda Apaurusheyatvadhikaranam](https://www.youtube.com/watch?v=EwA9ewuDBaU) — available=[hi]
+- [ ] `h9PuH8L2kcA` | - | 2:33:26 | [Dr. K.E. Devanathachar - Adhikarana 6 VedasyarthaPrathyayakathadikaranam](https://www.youtube.com/watch?v=h9PuH8L2kcA) — available=[hi]
+- [ ] `3yLAQQIXRWc` | - | 2:08:24 | [Dr. K.E. Devanathachar Adhikarana 6 Sabda (Sambandha) Nityadadhikaranam](https://www.youtube.com/watch?v=3yLAQQIXRWc) — available=[hi]
+- [ ] `GNUvbrrocic` | - | 48:08 | [Vidvan Sri.Mannargudi Rajagopalacharya - Sesvara Mimamsa - Adhikarana 5 (Vedapramanakatvadhikaranam)](https://www.youtube.com/watch?v=GNUvbrrocic) — available=[hi]
+- [ ] `S-LJI22qYXA` | - | 2:10:43 | [Vidvan Sri.Mannargudi Rajagopalachar - Adhikarana1 continued (Vedapramanakatvadhikaranam)](https://www.youtube.com/watch?v=S-LJI22qYXA) — available=[hi]
+- [ ] `oh285Vckvgs` | - | 2:59:06 | [Dr. K.E. Dharaneedharachar - Sesvara Mimamsa Adhikarana 4 (Anyapramanakatvaniraasadhikaranam)](https://www.youtube.com/watch?v=oh285Vckvgs) — available=[hi]
+- [ ] `_m7o_c9jxOE` | - | 2:57:48 | [Dr. K.E. Dharaneedharachar - Sesvara Mimamsa Adhikarana 2(Dharmalakshanadhikaranam)](https://www.youtube.com/watch?v=_m7o_c9jxOE) — available=[hi]
+- [ ] `QypUA4XOTuQ` | - | 2:34:54 | [Vidvan Sri. Mannargudi Rajagopalachar - Sesvara Mimamsa - Adhikarana 1 (Dharmajijnasadhikarana)](https://www.youtube.com/watch?v=QypUA4XOTuQ) — available=[hi]
+- [ ] `die_73-ssjo` | - | 31:32 | [Importance of UbhayaVedanta - Sri U.Ve. Sri U.Ve. Esanur Sridharacharya](https://www.youtube.com/watch?v=die_73-ssjo) — available=[hi]
+- [ ] `wqrPTQDJZ2k` | - | 4:44 | [Importance of UbhayaVedanta - U.Ve.Dr.U.Ve. Padmanabhachar Swami, Srikaryam and Aradhakar](https://www.youtube.com/watch?v=wqrPTQDJZ2k) — available=[hi]
+- [ ] `bgmtQjD-M9s` | - | 7:39 | [Importance of UbhayaVedanta - U.Ve.Dr.Vasudevachar Swami](https://www.youtube.com/watch?v=bgmtQjD-M9s) — available=[hi]
+- [ ] `EZiRrkIInOg` | - | 22:26 | [Importance of UbhayaVedanta - Sri U.Ve. Villur Karunakaracharyar](https://www.youtube.com/watch?v=EZiRrkIInOg) — available=[ar]
+- [ ] `h8f8r0vY3kg` | - | 5:42 | [Importance of UbhayaVedanta - Sri U Ve  Sogathoor Ramanujacharyar(Introduction)](https://www.youtube.com/watch?v=h8f8r0vY3kg) — available=[ar]
+- [ ] `AqqJMuFXqxc` | - | 32:33 | [Perumal Dolai - Utsava & Anugraham - HH 46th Ahobila Jeer Swami](https://www.youtube.com/watch?v=AqqJMuFXqxc) — available=[ar]
+- [ ] `lX4LJ9oO0qk` | - | 3:28 | [Anugraham - HH 46th Ahobila Jeer Swami](https://www.youtube.com/watch?v=lX4LJ9oO0qk) — available=[ar]
+- [ ] `Mh34ZEP-Waw` | - | 8:32 | [VEDA SATUMURAI](https://www.youtube.com/watch?v=Mh34ZEP-Waw) — available=[ar]
+- [ ] `wogR8adVEqQ` | - | 48:13 | [08 पॆरुमाळ् तिरुमॊऴि (Perumāl̥ Tirumoẕi)](https://www.youtube.com/watch?v=wogR8adVEqQ) — available=[ar]
+- [ ] `BJmnV-JvAXg` | - | 1:00:06 | [07 नाच्चियार् तिरुमॊऴि (Nācciyār Tirumoẕi)](https://www.youtube.com/watch?v=BJmnV-JvAXg) — available=[hi]
+- [ ] `70ERTjuXudY` | - | 12:06 | [Interaction with  H.H. Satyatma Teertha Swamiji, Utharadi Mutt](https://www.youtube.com/watch?v=70ERTjuXudY) — available=[ar]
+- [ ] `6mEFSrancdE` | - | 21:57 | [06 तिरुप्पावै (Tiruppāvai)](https://www.youtube.com/watch?v=6mEFSrancdE) — available=[hi]
+- [ ] `Ed0mDFHpyUI` | - | 29:21 | [62. Manuscripts Nandinagari - Dr.A.V.Nagasampige](https://www.youtube.com/watch?v=Ed0mDFHpyUI) — available=[hi]
+- [ ] `RgdmYHgjxKE` | - | 59:17 | [59. Dhvani Theory - Prof. Shivji Upadhyaya](https://www.youtube.com/watch?v=RgdmYHgjxKE) — available=[hi]
+- [ ] `2BkuupPb7mQ` | - | 1:22:38 | [58. Dvaita Vedanta - Gita Prasthana - Prof. A. Haridas Bhat](https://www.youtube.com/watch?v=2BkuupPb7mQ) — available=[hi]
+- [ ] `P06GBpzChpI` | - | 48:46 | [57. Dvaitha Vedanta - Vishnu-Tatva-Vinirnaya + Discussion - Prof. K.T. Pandurangi](https://www.youtube.com/watch?v=P06GBpzChpI) — available=[hi]
+- [ ] `Ey83m51bbi8` | - | 1:18:08 | [56. Dvaita Vedanta + Discussion -   Sutra Prasthana - Prof. D. Prahladachary](https://www.youtube.com/watch?v=Ey83m51bbi8) — available=[hi]
+- [ ] `G-IXy5sJ87s` | - | 1:36:35 | [55. Dvaita Vedanta - Upanishad Prasthana + Discussion -Sri.A.V.Nagasampige](https://www.youtube.com/watch?v=G-IXy5sJ87s) — available=[hi]
+- [ ] `J81v47JxLNA` | - | 2:05:58 | [51. Tatva Muktakalapa + Disussion - Dr.V.Vasudevan](https://www.youtube.com/watch?v=J81v47JxLNA) — available=[hi]
+- [ ] `zN7bR4Of9-0` | - | 1:03:40 | [54. Advaita Vedanta - Gita Prasthana - Shri. Pradeepa N](https://www.youtube.com/watch?v=zN7bR4Of9-0) — available=[hi]
+- [ ] `My3hb8a3nXM` | - | 1:14:48 | [53. Advaita Vedanta - Sutra Prasthana - Shri.Keshava Avadhani](https://www.youtube.com/watch?v=My3hb8a3nXM) — available=[hi]
+- [ ] `ObuxgnZxBdU` | - | 1:56:23 | [52. Advaita Vedanta - Upanishad prasthana + Discussion - Shri.Advayanandendra Sarasvati Swamiji](https://www.youtube.com/watch?v=ObuxgnZxBdU) — available=[hi]
+- [ ] `EORXDxxr2vw` | - | 1:16:16 | [50. Siddhitrayam + Disussion - Dr. V. Vasudevan](https://www.youtube.com/watch?v=EORXDxxr2vw) — available=[hi]
+- [ ] `y--DU431tnA` | - | 1:26:29 | [49. Sri Bhashyam + Adhikarana Saravali: Sri.Perukkaranai Chakravarthyachar](https://www.youtube.com/watch?v=y--DU431tnA) — available=[ar]
+- [ ] `S81gV2fUubE` | - | 18:31 | [05 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | ऐन्दाम् पत्तु (Fifth Centum)](https://www.youtube.com/watch?v=S81gV2fUubE) — available=[th]
+- [ ] `eR61fmxdYSM` | - | 53:15 | [48. Satadushani - V.Vedanta Shastra - Mahamahopadhyaya Sri.V.Srivatsankachar](https://www.youtube.com/watch?v=eR61fmxdYSM) — available=[ar]
+- [ ] `WOsPBaEZzgU` | - | 41:26 | [47. Concept of 'Buddhi' in Vishishtadvaita - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=WOsPBaEZzgU) — available=[hi]
+- [ ] `08kBxGAU0w8` | - | 50:27 | [46. Prabhakara Mimamsa + Discussion - Prof K.T.Pandurangi](https://www.youtube.com/watch?v=08kBxGAU0w8) — available=[hi]
+- [ ] `f6rrEVNDLFI` | - | 1:29:11 | [Bhatta Rahasyam - Mani Dravid](https://www.youtube.com/watch?v=f6rrEVNDLFI) — available=[hi]
+- [ ] `V8BF_DUDpN4` | - | 59:32 | [44. Definition of Dharma in Mimamsa Paduka - Prof.N.R.Srinivasan](https://www.youtube.com/watch?v=V8BF_DUDpN4) — available=[hi]
+- [ ] `lsix2AqPgPY` | - | 52:29 | [43. Overview of Mimamsa Shastra - Sri. Srivatsankachar](https://www.youtube.com/watch?v=lsix2AqPgPY) — available=[ar]
+- [ ] `mbWJRQY2KGI` | - | 47:21 | [42. About Apurva in Mimamsa - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=mbWJRQY2KGI) — available=[ar]
+- [ ] `S5D4zBcAk6U` | - | 43:59 | [40. Nyaya Pakshata - Dr. RajaRam Sukla](https://www.youtube.com/watch?v=S5D4zBcAk6U) — available=[hi]
+- [ ] `vWDPcLyYSx8` | - | 40:53 | [04 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | नाऩ्गाम् पत्तु (Fourth Centum)](https://www.youtube.com/watch?v=vWDPcLyYSx8) — available=[id]
+- [ ] `oghanwqdkQ4` | - | 1:10:12 | [39. Vyapti Vada - Prof. Vasishtha Tripathi](https://www.youtube.com/watch?v=oghanwqdkQ4) — available=[hi]
+- [ ] `LnEYdG_7lY4` | - | 1:18:58 | [37. Nyaya Kusumanjali + Q&A (Discussion) Dr.V.Vasudevan](https://www.youtube.com/watch?v=LnEYdG_7lY4) — available=[hi]
+- [ ] `ASHHVo7wOqU` | - | 1:00:51 | [38. Pracina-Nyaya + Discussion - PanditaRatna.Sri.K.S.Varadacharya](https://www.youtube.com/watch?v=ASHHVo7wOqU) — available=[ar]
+- [ ] `EgSV1S_Lauo` | - | 1:35:06 | [36. On Meaning of Injunction 'Vidhi' - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=EgSV1S_Lauo) — available=[ar]
+- [ ] `IsW2sulunqw` | - | 1:14:44 | [35. Nyaya Parishudhi + Discussion - Mahamahopadhyaya Sri.V.Srivatsankachar](https://www.youtube.com/watch?v=IsW2sulunqw) — available=[ar]
+- [ ] `sbyzsE2r2Rs` | - | 58:35 | [34. VyutpattiVada + Discussion - Prof. D. Prahladachary](https://www.youtube.com/watch?v=sbyzsE2r2Rs) — available=[hi]
+- [ ] `suUFvzP5GEo` | - | 54:41 | [33. Gadadhari Avayava + Discussion - Prof. A. Haridas Bhat](https://www.youtube.com/watch?v=suUFvzP5GEo) — available=[hi]
+- [ ] `YOrFTWWklhM` | - | 42:50 | [03 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | मूऩ्ऱाम् पत्तु (Third Centum)](https://www.youtube.com/watch?v=YOrFTWWklhM) — available=[id]
+- [ ] `Klkb6sFczWE` | - | 3:52:09 | [31. SankhyaKarika - Prof.P.M.Patnaik](https://www.youtube.com/watch?v=Klkb6sFczWE) — available=[hi]
+- [ ] `fD-4L2hKC8A` | - | 10:30 | [About Yoga Sutras - Dr.P.Ramanujan](https://www.youtube.com/watch?v=fD-4L2hKC8A) — available=[hi]
+- [ ] `Rlry2kqtbcE` | - | 3:04 | [32. Yoga Sutras - Dr.P.Ramanujan](https://www.youtube.com/watch?v=Rlry2kqtbcE) — available=[hi]
+- [ ] `3hsZ9x_gcYw` | - | 50:20 | [28. Apastamba Grhya Sutra - Sri.Kirana Avadhani](https://www.youtube.com/watch?v=3hsZ9x_gcYw) — available=[hi]
+- [ ] `CB35WUz0RxQ` | - | 2:02:53 | [27. Apastamba Paribhasha Sutra + Discussion  - Sri. AsvathaNarayana Avadhani](https://www.youtube.com/watch?v=CB35WUz0RxQ) — available=[hi]
+- [ ] `L-trv0j3x-k` | - | 43:38 | [02 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | इरण्डाम् पत्तु (Second Centum)](https://www.youtube.com/watch?v=L-trv0j3x-k) — available=[vi]
+- [ ] `QHUR_sM9Nm8` | - | 1:23:45 | [26. Apastamba Dharma Sutra + Discussion - Sri. Aruna Avadhani](https://www.youtube.com/watch?v=QHUR_sM9Nm8) — available=[hi]
+- [ ] `BhhpKVZckDQ` | - | 2:44:23 | [25. Live Recording of Pratar Agnihotra + Darseshti](https://www.youtube.com/watch?v=BhhpKVZckDQ) — available=[ar]
+- [ ] `0KIj4Gr3TWk` | - | 41:51 | [24. Live Recording of Sayam Doha + Agnihotra - Ananth Narayana Somayaji](https://www.youtube.com/watch?v=0KIj4Gr3TWk) — available=[ar]
+- [ ] `YFrCs8ALQto` | - | 3:59:15 | [23. Vyakaranam - Idagama - Dr.(Mrs.) Pushpa Dixit](https://www.youtube.com/watch?v=YFrCs8ALQto) — available=[hi]
+- [ ] `BFCpMMFb4CY` | - | 59:20 | [22. Vyakaranam - Sarvadhatuke yak - Prof.ST Nagaraj](https://www.youtube.com/watch?v=BFCpMMFb4CY) — available=[hi]
+- [ ] `gvvIrCXYrGI` | - | 54:06 | [21. Vyakarana - yadagamaâ Paribhasha - Dr. Ram Manohar Mishra](https://www.youtube.com/watch?v=gvvIrCXYrGI) — available=[hi]
+- [ ] `F9__gyG-oZw` | - | 54:15 | [20. Vyakarana Samasa -  Prof. Purushottama Tripathi](https://www.youtube.com/watch?v=F9__gyG-oZw) — available=[hi]
+- [ ] `h8gv6wtOdUU` | - | 52:56 | [01 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | मुदऱ् पत्तु (First Centum)](https://www.youtube.com/watch?v=h8gv6wtOdUU) — available=[ar]
+- [ ] `Nxcz3hYKv3w` | - | 39:33 | [19. Vyakarana Dhatvarthas - Prof. Ram Yatna Sukla](https://www.youtube.com/watch?v=Nxcz3hYKv3w) — available=[hi]
+- [ ] `Xsi89OHkdS0` | - | 30:08 | [18. Unadi' Section and Panini's grammer - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=Xsi89OHkdS0) — available=[hi]
+- [ ] `c9t0t9SQa9o` | - | 18:42 | [17. Vyakarana Introduction - Panditaraja Prof.N.T.Srinivasa Iyengar](https://www.youtube.com/watch?v=c9t0t9SQa9o) — available=[hi]
+- [ ] `66sa5kmp7vs` | - | 1:17:08 | [16. Vyakarana Shastra as Vedanga - Mahamahopadhyaya Sri.V.Srivatsankachar](https://www.youtube.com/watch?v=66sa5kmp7vs) — available=[ar]
+- [ ] `HKvrybzWxwM` | - | 1:30:08 | [15. Modern Maths Concepts in Vedangas - Prof. Dr. V. Kannan](https://www.youtube.com/watch?v=HKvrybzWxwM) — available=[hi]
+- [ ] `l78ri8xY9vs` | - | 1:20:25 | [14. Lakshana Grantha of Samaveda + Discussion - Sri.MuraliKrishna Srouti](https://www.youtube.com/watch?v=l78ri8xY9vs) — available=[hi]
+- [ ] `7eOrsDWVB5M` | - | 1:00:31 | [13. VedaVikrtis , Veda Bhashya + Discussion - Dr.A.S.Venkatanathan](https://www.youtube.com/watch?v=7eOrsDWVB5M) — available=[hi]
+- [ ] `i24RSM4nB40` | - | 1:14:18 | [12. Krishna Yajurveda Bhashya - Jayadi Mantra + Discussion - Prof.ST Nagaraj](https://www.youtube.com/watch?v=i24RSM4nB40) — available=[hi]
+- [ ] `i9JJyzkNNFw` | - | 1:09:47 | [11. Importance of Veda Bhashya + Discussion - Dr. R. Krishnamurthy Shastri](https://www.youtube.com/watch?v=i9JJyzkNNFw) — available=[hi]
+- [ ] `_2JaelvV4Bc` | - | 53:48 | [10. Veda Samrakshanam + Discussion - Ghanapati Vidwan U.Ve.Satakopacharya Swami](https://www.youtube.com/watch?v=_2JaelvV4Bc) — available=[hi]
+- [ ] `AjUo46WEfZE` | - | 49:10 | [9. Krishna Yajur Veda Bhashya Comparison - Dr. SowriRajan](https://www.youtube.com/watch?v=AjUo46WEfZE) — available=[hi]
+- [ ] `jniPLfMlPQU` | - | 10:59 | [08. Veda Mahima - Prof. Dr. V. Kannan](https://www.youtube.com/watch?v=jniPLfMlPQU) — available=[hi]
+- [ ] `dEV8Zuepyqk` | - | 1:13:43 | [06. About Sukla YajurVeda Study + Discussion - Sri. VijayaRaghava Ghanapathi](https://www.youtube.com/watch?v=dEV8Zuepyqk) — available=[hi]
+- [ ] `xcgwa9w4T_U` | - | 55:54 | [04.Main qualificand in 'Shabda-Bodha - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=xcgwa9w4T_U) — available=[ar]
+- [ ] `gwEIPjuCwzY` | - | 8:26 | [03. Manuscript Processing - Dr. P. Ramanujan](https://www.youtube.com/watch?v=gwEIPjuCwzY) — available=[ar]
+- [ ] `2jsORohO11M` | - | 8:26 | [03. Manuscript Processing - Dr. P. Ramanujan](https://www.youtube.com/watch?v=2jsORohO11M) — available=[ar]
+- [ ] `g6i9bbTvDeA` | - | 1:00:11 | [02. Vedic Processing - Dr. P. Ramanujan](https://www.youtube.com/watch?v=g6i9bbTvDeA) — available=[hi]
+- [ ] `JQTrREAan5A` | - | 51:41 | [01. Introduction to Tarkshya - Dr. P. Ramanujan](https://www.youtube.com/watch?v=JQTrREAan5A) — available=[hi]
+- [ ] `AuS3Re0QJ0k` | - | 33:41 | [Sri U.Ve. Parankusachar Satamana Utsavam - 19/01/2005](https://www.youtube.com/watch?v=AuS3Re0QJ0k) — available=[id]
+- [ ] `YW6zVK09Rno` | - | 12:44 | [Vedic maps by Sri. Rajagopal Sreenivasan](https://www.youtube.com/watch?v=YW6zVK09Rno) — available=[ar]
+- [ ] `yDX9stpvRSs` | - | 19:26 | [Vaidika Vyakarana prakriya by Chi. Vedangah](https://www.youtube.com/watch?v=yDX9stpvRSs) — available=[hi]
+- [ ] `ScThD7e1Dpk` | - | 32:34 | [Vedic tables by Chi. Vishnuvardhan](https://www.youtube.com/watch?v=ScThD7e1Dpk) — available=[ar]
+- [ ] `rjTn_ubz2N0` | - | 37:26 | [Introduction to Sukla Yajurveda Lakshana grantha-s by Sri. U.Ve. Orathi R. Srinivasan, Chennai](https://www.youtube.com/watch?v=rjTn_ubz2N0) — available=[ar]
+- [ ] `D1BPrVv2p1s` | - | 23:36 | [About Rigveda Samhita Vaidika Vyakarana prakriya book published by PIVS - Sri P. Aniruddhan, PIVS](https://www.youtube.com/watch?v=D1BPrVv2p1s) — available=[hi]
+- [ ] `0ukcQRErRG4` | - | 17:19 | [Shubhashamsana by Dr. Sri. Vamshi Krishna Ghanapaathi](https://www.youtube.com/watch?v=0ukcQRErRG4) — available=[id]
+- [ ] `Gf5H0PWS-yw` | - | 9:14 | [Samaveda and Sangeeta by Sri. U.Ve. N. Viraraghavacharya (Pattanna) Swami, Shree Parashara Gurukulam](https://www.youtube.com/watch?v=Gf5H0PWS-yw) — available=[ar]
+- [ ] `HhX-7kGOV8U` | - | 1:21:54 | [Introduction to Samaveda Lakshana grantha-s by Sri. Ganesan Srauti, Tirupati](https://www.youtube.com/watch?v=HhX-7kGOV8U) — available=[id]
+- [ ] `K8cV3LitbKo` | - | 39:19 | [Introduction to Rigveda Lakshana grantha-s by Sri. R. Subramanian Ghanapathi, Tirichy](https://www.youtube.com/watch?v=K8cV3LitbKo) — available=[ar]
+- [ ] `HTzNLl9QkWw` | - | 46:14 | [Introduction to Starting an Innovative academic program for Vedic Enthusiasts by Dr. P. Ramanujachar](https://www.youtube.com/watch?v=HTzNLl9QkWw) — available=[ar]
+- [ ] `R9GNXFnYqtk` | - | - | [TYS - 2.3.1 (क) - लोट् प्रथमपुरुषे प्रयोगाः , 2.3.1 (ख) - त्रिषु वचनेषु त्रिषु पुरुषेषु लोट्](https://www.youtube.com/watch?v=R9GNXFnYqtk) — available=[hi]
+- [ ] `nZ2lHssj46g` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 2.2.8 - पाठयति इत्यादीनि - कानिचित् ण्यन्तक्रियापदानि](https://www.youtube.com/watch?v=nZ2lHssj46g) — available=[hi]
+- [ ] `Ek3Qri5QbuM` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः (द्वितीयः स्तबकः) - 2.1.2 - कुत्र गच्छन्ति ?](https://www.youtube.com/watch?v=Ek3Qri5QbuM) — available=[hi]
+- [ ] `HT39NoQzcUg` | - | - | [TYS -  स्वाध्यायः वाक्यव्यवहारः 1.6.6 - मि / वः / मः & 1.6.7 - वर्त्तमानकाले मध्यमपुरुषे क्रियापदानि](https://www.youtube.com/watch?v=HT39NoQzcUg) — available=[hi]
+- [ ] `DCvvmHLpbcg` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.6.2 - अहम् / आवाम् / वयम् ।](https://www.youtube.com/watch?v=DCvvmHLpbcg) — available=[hi]
+- [ ] `E4EKcNrOXMU` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.6.1 - अहम् / त्वम् ।](https://www.youtube.com/watch?v=E4EKcNrOXMU) — available=[hi]
+- [ ] `9UtGMEORSSw` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.5.3 - वर्तमानकाले प्रथमपुरुषे वचनत्रयम् ।](https://www.youtube.com/watch?v=9UtGMEORSSw) — available=[hi]
+- [ ] `1Od_Efth-ok` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.4.3 - कः अस्ति / कौ स्तः / के सन्ति](https://www.youtube.com/watch?v=1Od_Efth-ok) — available=[hi]
+- [ ] `YTUBRZV9B3Q` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.3.6 - एषः / एतौ / एते। एषा / एते / एताः । एतत् /एते/एतानि](https://www.youtube.com/watch?v=YTUBRZV9B3Q) — available=[hi]
+- [ ] `SNlJv9irjkA` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.3.1 - कः / कौ / के](https://www.youtube.com/watch?v=SNlJv9irjkA) — available=[hi]
+- [ ] `n5QE9VUt2So` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः -  1.2.3 - प्रश्नः0 एतत्/ तत् किम् ? उ0 एतत्  - तत्](https://www.youtube.com/watch?v=n5QE9VUt2So) — available=[hi]
+- [ ] `I8FIVrisU8w` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः -  1.2.2 - प्रश्नः. एषा/ सा का ? उ.. एषा सा](https://www.youtube.com/watch?v=I8FIVrisU8w) — available=[hi]
+- [ ] `vhK5JrZfjnY` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.1.3 - एतत् / तत्](https://www.youtube.com/watch?v=vhK5JrZfjnY) — available=[hi]
+- [ ] `_c9bvQE-D6s` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.1.2 (क,ख) - एषा / सा](https://www.youtube.com/watch?v=_c9bvQE-D6s) — available=[hi]
 
-## Not fetched (235)
+## Not fetched (2)
 
-- [ ] `bJ918ErCH58` | - | - | [Tiruppavai 23 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=bJ918ErCH58) — Raw caption JSON not fetched
-- [ ] `dA68Ov6Z4g4` | - | - | [Tiruppavai 22 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=dA68Ov6Z4g4) — Raw caption JSON not fetched
-- [ ] `fjztl4o1NfY` | - | - | [Tiruppavai 21 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=fjztl4o1NfY) — Raw caption JSON not fetched
-- [ ] `UuUFBTXWkHE` | - | - | [Tiruppavai 20 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=UuUFBTXWkHE) — Raw caption JSON not fetched
-- [ ] `rgHb0tVOidg` | - | - | [Tiruppavai 19 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=rgHb0tVOidg) — Raw caption JSON not fetched
-- [ ] `jZXxGNxeh_0` | - | - | [Tiruppavai 18 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=jZXxGNxeh_0) — Raw caption JSON not fetched
-- [ ] `mF-cGvK7Mog` | - | - | [Tiruppavai 17 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=mF-cGvK7Mog) — Raw caption JSON not fetched
-- [ ] `y97_sK-j5RA` | - | - | [Tiruppavai 16 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=y97_sK-j5RA) — Raw caption JSON not fetched
-- [ ] `UxKQiF61Zvg` | - | - | [Tiruppavai 14 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=UxKQiF61Zvg) — Raw caption JSON not fetched
-- [ ] `eXCd8qUkZs0` | - | - | [Tiruppavai 15 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=eXCd8qUkZs0) — Raw caption JSON not fetched
-- [ ] `PtBOjWNn-aA` | - | - | [Tiruppavai 13 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=PtBOjWNn-aA) — Raw caption JSON not fetched
-- [ ] `JeOiOWyC5nc` | - | - | [Tiruppavai 12 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=JeOiOWyC5nc) — Raw caption JSON not fetched
-- [ ] `RSD3lP9TsIY` | - | - | [Tiruppavai 11 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=RSD3lP9TsIY) — Raw caption JSON not fetched
-- [ ] `CsR69c-dRTE` | - | - | [Tiruppavai 10 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=CsR69c-dRTE) — Raw caption JSON not fetched
-- [ ] `6TlqsejdtxI` | - | - | [Tiruppavai 09 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=6TlqsejdtxI) — Raw caption JSON not fetched
-- [ ] `7bkqq1-7ieE` | - | - | [Tiruppavai 08 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=7bkqq1-7ieE) — Raw caption JSON not fetched
-- [ ] `Y8U3mKVyC-w` | - | - | [Tiruppavai 07 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=Y8U3mKVyC-w) — Raw caption JSON not fetched
-- [ ] `3NQ8LMoE7Q4` | - | - | [Tiruppavai 06 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=3NQ8LMoE7Q4) — Raw caption JSON not fetched
-- [ ] `hXLDDAWakQA` | - | - | [Tiruppavai 05 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=hXLDDAWakQA) — Raw caption JSON not fetched
-- [ ] `ImQz13iEcU0` | - | - | [Tiruppavai 04 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=ImQz13iEcU0) — Raw caption JSON not fetched
-- [ ] `wV6_111MEy8` | - | - | [Tiruppavai 03 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=wV6_111MEy8) — Raw caption JSON not fetched
-- [ ] `P4duZg5C3ak` | - | - | [Tiruppavai 02 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=P4duZg5C3ak) — Raw caption JSON not fetched
-- [ ] `UIz249IBJ4E` | - | - | [Tiruppavai 01 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=UIz249IBJ4E) — Raw caption JSON not fetched
-- [ ] `HpjzckJ5Das` | - | - | [Tiruppavai 30 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=HpjzckJ5Das) — Raw caption JSON not fetched
-- [ ] `dj3yjwDZi_c` | - | - | [Tiruppavai 29 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=dj3yjwDZi_c) — Raw caption JSON not fetched
-- [ ] `ecTge4bub18` | - | - | [Tiruppavai 28 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=ecTge4bub18) — Raw caption JSON not fetched
-- [ ] `NUofmVauekw` | - | - | [Tiruppavai 27 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=NUofmVauekw) — Raw caption JSON not fetched
-- [ ] `DIQBUdee1NE` | - | - | [Tiruppavai 26 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=DIQBUdee1NE) — Raw caption JSON not fetched
-- [ ] `heDtHOuJhEU` | - | - | [Tiruppavai 25 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=heDtHOuJhEU) — Raw caption JSON not fetched
-- [ ] `oQ2pnWaf2TY` | - | - | [Tiruppavai 24 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=oQ2pnWaf2TY) — Raw caption JSON not fetched
-- [ ] `ohRtQHkxJj8` | - | - | [Tiruppavai 23 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=ohRtQHkxJj8) — Raw caption JSON not fetched
-- [ ] `ua4ECesvf9w` | - | - | [Tiruppavai 22 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=ua4ECesvf9w) — Raw caption JSON not fetched
-- [ ] `oOhMHYqgWOw` | - | - | [Tiruppavai 21 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=oOhMHYqgWOw) — Raw caption JSON not fetched
-- [ ] `BDsLxrUVhW0` | - | - | [Tiruppavai 20 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=BDsLxrUVhW0) — Raw caption JSON not fetched
-- [ ] `iUnCGeGGkxk` | - | - | [Tiruppavai 19 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=iUnCGeGGkxk) — Raw caption JSON not fetched
-- [ ] `soNPOS3193U` | - | - | [Tiruppavai 18 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=soNPOS3193U) — Raw caption JSON not fetched
-- [ ] `WrUNwBM13Kw` | - | - | [Tiruppavai 17 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=WrUNwBM13Kw) — Raw caption JSON not fetched
-- [ ] `bWdn9cVDxAk` | - | - | [Tiruppavai 16 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=bWdn9cVDxAk) — Raw caption JSON not fetched
-- [ ] `7lhZMdjEm2M` | - | - | [Tiruppavai 15 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=7lhZMdjEm2M) — Raw caption JSON not fetched
-- [ ] `LMJ25bnP_Fk` | - | - | [Tiruppavai 14 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=LMJ25bnP_Fk) — Raw caption JSON not fetched
-- [ ] `Z2CBjuOrofw` | - | - | [Tiruppavai 13 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=Z2CBjuOrofw) — Raw caption JSON not fetched
-- [ ] `rHdAT63Ycdk` | - | - | [Tiruppavai 12 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=rHdAT63Ycdk) — Raw caption JSON not fetched
-- [ ] `JSTwmlLm_3o` | - | - | [Tiruppavai 11 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=JSTwmlLm_3o) — Raw caption JSON not fetched
-- [ ] `EBfHOY717-M` | - | - | [Tiruppavai 10 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=EBfHOY717-M) — Raw caption JSON not fetched
-- [ ] `3wTB_1Rg-C0` | - | - | [Tiruppavai 09 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=3wTB_1Rg-C0) — Raw caption JSON not fetched
-- [ ] `4aWOzSe-adw` | - | - | [Tiruppavai 08 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=4aWOzSe-adw) — Raw caption JSON not fetched
-- [ ] `Sv1dcSY4wPY` | - | - | [Tiruppavai 07 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=Sv1dcSY4wPY) — Raw caption JSON not fetched
-- [ ] `egntOJwaLIg` | - | - | [Tiruppavai 06 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=egntOJwaLIg) — Raw caption JSON not fetched
-- [ ] `9s_mmil4px8` | - | - | [Tiruppavai 05 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=9s_mmil4px8) — Raw caption JSON not fetched
-- [ ] `mL2Y4hcMJcM` | - | - | [Tiruppavai 04 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=mL2Y4hcMJcM) — Raw caption JSON not fetched
-- [ ] `9byIxbQ_jDA` | - | - | [Tiruppavai 03 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=9byIxbQ_jDA) — Raw caption JSON not fetched
-- [ ] `2vgM0Pdxprs` | - | - | [Tiruppavai 02 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=2vgM0Pdxprs) — Raw caption JSON not fetched
-- [ ] `uUkhlWGXVS0` | - | - | [Tiruppavai 01 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=uUkhlWGXVS0) — Raw caption JSON not fetched
-- [ ] `i7GWDLBso8U` | - | - | [Books & Publications, PIVS](https://www.youtube.com/watch?v=i7GWDLBso8U) — Raw caption JSON not fetched
-- [ ] `fsDCAU63mR4` | - | - | [About PIVS - Kannada](https://www.youtube.com/watch?v=fsDCAU63mR4) — Raw caption JSON not fetched
-- [ ] `j1z2Eshb9ec` | - | - | [About PIVS - Sanskrit](https://www.youtube.com/watch?v=j1z2Eshb9ec) — Raw caption JSON not fetched
-- [ ] `A_u6tvGppCk` | - | - | [About PIVS - Tamil](https://www.youtube.com/watch?v=A_u6tvGppCk) — Raw caption JSON not fetched
-- [ ] `lhKyodsRFxs` | - | - | [About PIVS - English](https://www.youtube.com/watch?v=lhKyodsRFxs) — Raw caption JSON not fetched
-- [ ] `SJjKR0gKlZU` | - | - | [Rigveda Vaidika Prakriya Book Release, PIVS + Interaction - K.S.Kannan, Patana Swami, T.N.Sudarshan.](https://www.youtube.com/watch?v=SJjKR0gKlZU) — Raw caption JSON not fetched
-- [ ] `yF8Dtf5Jrds` | - | - | [44 तिरुवॆऴुगूऱ्ऱिरुक्कै (Tiruveẕukūṟṟirukkai)](https://www.youtube.com/watch?v=yF8Dtf5Jrds) — Raw caption JSON not fetched
-- [ ] `DYRAHvFC9Zo` | - | - | [Rigveda Prakriya - Book Release by HH 46th Jeer Swami At Ahobila Mutt + Sri.Rangaji's Speech](https://www.youtube.com/watch?v=DYRAHvFC9Zo) — Raw caption JSON not fetched
-- [ ] `dIumE94xh5c` | - | - | [PIVS Website Demo  - by Sri . Rangarajan Swami,](https://www.youtube.com/watch?v=dIumE94xh5c) — Raw caption JSON not fetched
-- [ ] `rFRnTl5gvJo` | - | - | [Honouring - Sri Rangarajan Swami.](https://www.youtube.com/watch?v=rFRnTl5gvJo) — Raw caption JSON not fetched
-- [ ] `KfG-MwQypy4` | - | - | [Honouring - U.Ve M.T.Raghavan Swami ( Sri U. Ve. Melma Thirumalachar Swami's Kumara )](https://www.youtube.com/watch?v=KfG-MwQypy4) — Raw caption JSON not fetched
-- [ ] `zfBR_sVK49g` | - | - | [U.Ve.R.Srinivasachar, VedaLakshana - Sukla Yajurveda + Prof K Gopinath+ R.Narayanan( Use Headphone)](https://www.youtube.com/watch?v=zfBR_sVK49g) — Raw caption JSON not fetched
-- [ ] `_v0_qPvb_O0` | - | - | [Souvenir release and HH 46th Jeer Anugraham](https://www.youtube.com/watch?v=_v0_qPvb_O0) — Raw caption JSON not fetched
-- [ ] `ytNrdrJ2vdI` | - | - | [U.Ve.Sogathur.Dr.P.Ramanujachar Swami - Release of 8 Krishna Yajur Ved Lakshana Granta USE HEADPHONE](https://www.youtube.com/watch?v=ytNrdrJ2vdI) — Raw caption JSON not fetched
-- [ ] `NOvwfdwkI8U` | - | - | [Prof.Amai.Ananth Krishna Bhat - VedaLakshana Adhyayanaprakriya - Session 3 (USE HEADPHONE)](https://www.youtube.com/watch?v=NOvwfdwkI8U) — Raw caption JSON not fetched
-- [ ] `elCZpDwgvp8` | - | - | [Dr.U.Ve.Karunakarachar Swami - Padapata and Vedabhasya (USE HEADPHONE) - Session 2](https://www.youtube.com/watch?v=elCZpDwgvp8) — Raw caption JSON not fetched
-- [ ] `WY-ZBG-x3ag` | - | - | [Dr  Sowrirajan  - About Vaidikaswara and Avagraha ( USE HEADPHONE ) - Session 2](https://www.youtube.com/watch?v=WY-ZBG-x3ag) — Raw caption JSON not fetched
-- [ ] `ba3psxRT4IE` | - | - | [Brahmasri. Venkatesan Avadhani - Importance of Yajna Adhyayan - Session 2 ( USE HEADPHONE )](https://www.youtube.com/watch?v=ba3psxRT4IE) — Raw caption JSON not fetched
-- [ ] `b05YCMS3wmo` | - | - | [Dr.P.M. Patnaik - Sesvara Mimamsa](https://www.youtube.com/watch?v=b05YCMS3wmo) — Raw caption JSON not fetched
-- [ ] `jmXRF3AsuE8` | - | - | [Dr. K. E. Madhusudhanacharya Adhikarana 12 - Mantradhikaranam](https://www.youtube.com/watch?v=jmXRF3AsuE8) — Raw caption JSON not fetched
-- [ ] `aHHywzsDuKc` | - | - | [Dr.V.Vasudevachar Vaidika ChandoVishaya ( Veda Lakshana) - Session 1 (Use Headphone)](https://www.youtube.com/watch?v=aHHywzsDuKc) — Raw caption JSON not fetched
-- [ ] `dMKVojtL_4E` | - | - | [Dr.M.S.VijayaRaghavan - Inaugural Session and Speech - Session 1](https://www.youtube.com/watch?v=dMKVojtL_4E) — Raw caption JSON not fetched
-- [ ] `9sdYOWDbcw8` | - | - | [Dr. K. E. Madhusudhanacharya Adhikarana 12 - Mantradhikaranam](https://www.youtube.com/watch?v=9sdYOWDbcw8) — Raw caption JSON not fetched
-- [ ] `eWBPhDWlTiw` | - | - | [Dr. P. Ramanujan Adhikarana 10 - Vidhi(Phala) Vannigadaadhikaranam](https://www.youtube.com/watch?v=eWBPhDWlTiw) — Raw caption JSON not fetched
-- [ ] `aSEIW2CFQP8` | - | - | [Dr. P. Ramanujan Adhikarana 10 - Vidhi(Phala) Vannigadaadhikaranam](https://www.youtube.com/watch?v=aSEIW2CFQP8) — Raw caption JSON not fetched
-- [ ] `dyfdXPF7MD8` | - | - | [Dr. P. Ramanujan Adhikarana 9 - Arthavaadapraamanyadhikaranam](https://www.youtube.com/watch?v=dyfdXPF7MD8) — Raw caption JSON not fetched
-- [ ] `Cq7nIdfej0o` | - | - | [Dr. P. Ramanujan Introduction - Sesvara Mimamsa Workshop](https://www.youtube.com/watch?v=Cq7nIdfej0o) — Raw caption JSON not fetched
-- [ ] `iW33FXauPiM` | - | - | [Dr. K. E. Madhusudhanacharya Adhikarana 11 - Hetuvannigadadhikaranam](https://www.youtube.com/watch?v=iW33FXauPiM) — Raw caption JSON not fetched
-- [ ] `SZtC7CgHe2Q` | - | - | [Dr.T.S.Narayanachar - Adhikarana 8 - Veda Apaurusheyatvadhikaranam](https://www.youtube.com/watch?v=SZtC7CgHe2Q) — Raw caption JSON not fetched
-- [ ] `EwA9ewuDBaU` | - | - | [Dr.T.S.Narayanachar Adhikarana 8 - Veda Apaurusheyatvadhikaranam](https://www.youtube.com/watch?v=EwA9ewuDBaU) — Raw caption JSON not fetched
-- [ ] `bpQZOppO6V8` | - | - | [Acharya Paduka Aradhanam](https://www.youtube.com/watch?v=bpQZOppO6V8) — Raw caption JSON not fetched
-- [ ] `h9PuH8L2kcA` | - | - | [Dr. K.E. Devanathachar - Adhikarana 6 VedasyarthaPrathyayakathadikaranam](https://www.youtube.com/watch?v=h9PuH8L2kcA) — Raw caption JSON not fetched
-- [ ] `3yLAQQIXRWc` | - | - | [Dr. K.E. Devanathachar Adhikarana 6 Sabda (Sambandha) Nityadadhikaranam](https://www.youtube.com/watch?v=3yLAQQIXRWc) — Raw caption JSON not fetched
-- [ ] `GNUvbrrocic` | - | - | [Vidvan Sri.Mannargudi Rajagopalacharya - Sesvara Mimamsa - Adhikarana 5 (Vedapramanakatvadhikaranam)](https://www.youtube.com/watch?v=GNUvbrrocic) — Raw caption JSON not fetched
-- [ ] `S-LJI22qYXA` | - | - | [Vidvan Sri.Mannargudi Rajagopalachar - Adhikarana1 continued (Vedapramanakatvadhikaranam)](https://www.youtube.com/watch?v=S-LJI22qYXA) — Raw caption JSON not fetched
-- [ ] `oh285Vckvgs` | - | - | [Dr. K.E. Dharaneedharachar - Sesvara Mimamsa Adhikarana 4 (Anyapramanakatvaniraasadhikaranam)](https://www.youtube.com/watch?v=oh285Vckvgs) — Raw caption JSON not fetched
-- [ ] `_m7o_c9jxOE` | - | - | [Dr. K.E. Dharaneedharachar - Sesvara Mimamsa Adhikarana 2(Dharmalakshanadhikaranam)](https://www.youtube.com/watch?v=_m7o_c9jxOE) — Raw caption JSON not fetched
-- [ ] `QypUA4XOTuQ` | - | - | [Vidvan Sri. Mannargudi Rajagopalachar - Sesvara Mimamsa - Adhikarana 1 (Dharmajijnasadhikarana)](https://www.youtube.com/watch?v=QypUA4XOTuQ) — Raw caption JSON not fetched
-- [ ] `ucqd0tv9yu8` | - | - | [SesvaraMimamsa -  Introduction, Principal Co-ordinator - Dr.P.Ramanujan, PIVS](https://www.youtube.com/watch?v=ucqd0tv9yu8) — Raw caption JSON not fetched
-- [ ] `cmiLVY7ig8M` | - | - | [Tirumanjanam](https://www.youtube.com/watch?v=cmiLVY7ig8M) — Raw caption JSON not fetched
-- [ ] `yMQZBgDXM7c` | - | - | [Importance of UbhayaVedanta - Sri U.Ve. Pazhaveri LakshmiNarasimhachar (Aradhakar)](https://www.youtube.com/watch?v=yMQZBgDXM7c) — Raw caption JSON not fetched
-- [ ] `die_73-ssjo` | - | - | [Importance of UbhayaVedanta - Sri U.Ve. Sri U.Ve. Esanur Sridharacharya](https://www.youtube.com/watch?v=die_73-ssjo) — Raw caption JSON not fetched
-- [ ] `CUo8Ywh150E` | - | - | [Importance of UbhayaVedanta - Sri U.Ve. Vaduvur Veeraraghavachar](https://www.youtube.com/watch?v=CUo8Ywh150E) — Raw caption JSON not fetched
-- [ ] `fbu3Tbm_gGs` | - | - | [Importance of UbhayaVedanta - Sri U Ve Orathi Srinivasachar](https://www.youtube.com/watch?v=fbu3Tbm_gGs) — Raw caption JSON not fetched
-- [ ] `wqrPTQDJZ2k` | - | - | [Importance of UbhayaVedanta - U.Ve.Dr.U.Ve. Padmanabhachar Swami, Srikaryam and Aradhakar](https://www.youtube.com/watch?v=wqrPTQDJZ2k) — Raw caption JSON not fetched
-- [ ] `bgmtQjD-M9s` | - | - | [Importance of UbhayaVedanta - U.Ve.Dr.Vasudevachar Swami](https://www.youtube.com/watch?v=bgmtQjD-M9s) — Raw caption JSON not fetched
-- [ ] `EZiRrkIInOg` | - | - | [Importance of UbhayaVedanta - Sri U.Ve. Villur Karunakaracharyar](https://www.youtube.com/watch?v=EZiRrkIInOg) — Raw caption JSON not fetched
-- [ ] `h8f8r0vY3kg` | - | - | [Importance of UbhayaVedanta - Sri U Ve  Sogathoor Ramanujacharyar(Introduction)](https://www.youtube.com/watch?v=h8f8r0vY3kg) — Raw caption JSON not fetched
-- [ ] `XYt2PYG8l0E` | - | - | [Panaka Aradhanam](https://www.youtube.com/watch?v=XYt2PYG8l0E) — Raw caption JSON not fetched
-- [ ] `AqqJMuFXqxc` | - | - | [Perumal Dolai - Utsava & Anugraham - HH 46th Ahobila Jeer Swami](https://www.youtube.com/watch?v=AqqJMuFXqxc) — Raw caption JSON not fetched
-- [ ] `zdbuSZqsgUo` | - | - | [Importance of UbhayaVedanta - Sri U Ve  Sogathoor Ramanujachar (Presentation)](https://www.youtube.com/watch?v=zdbuSZqsgUo) — Raw caption JSON not fetched
-- [ ] `lX4LJ9oO0qk` | - | - | [Anugraham - HH 46th Ahobila Jeer Swami](https://www.youtube.com/watch?v=lX4LJ9oO0qk) — Raw caption JSON not fetched
-- [ ] `Mh34ZEP-Waw` | - | - | [VEDA SATUMURAI](https://www.youtube.com/watch?v=Mh34ZEP-Waw) — Raw caption JSON not fetched
-- [ ] `F_BwYbQm4nQ` | - | - | [13 कण्णिनुण्सिऱुत्ताम्बु (Kaṇṇinuṇsiṟuttāmbu)](https://www.youtube.com/watch?v=F_BwYbQm4nQ) — Raw caption JSON not fetched
-- [ ] `wogR8adVEqQ` | - | - | [08 पॆरुमाळ् तिरुमॊऴि (Perumāl̥ Tirumoẕi)](https://www.youtube.com/watch?v=wogR8adVEqQ) — Raw caption JSON not fetched
-- [ ] `BJmnV-JvAXg` | - | - | [07 नाच्चियार् तिरुमॊऴि (Nācciyār Tirumoẕi)](https://www.youtube.com/watch?v=BJmnV-JvAXg) — Raw caption JSON not fetched
-- [ ] `BluhaPz9en8` | - | - | [World Samskrita Book Fair - Introduction](https://www.youtube.com/watch?v=BluhaPz9en8) — Raw caption JSON not fetched
-- [ ] `Jf5KFYXMrEY` | - | - | [Interaction with Shri B.N. Vijay Kumar, Honable MLA , Karnataka](https://www.youtube.com/watch?v=Jf5KFYXMrEY) — Raw caption JSON not fetched
-- [ ] `dJHZ4HLrN3Y` | - | - | [Interaction with Joshi - IISc](https://www.youtube.com/watch?v=dJHZ4HLrN3Y) — Raw caption JSON not fetched
-- [ ] `agtPAiymbsI` | - | - | [Interaction with  Shri B.N. Vijay Kumar, Honable MLA , Karnataka](https://www.youtube.com/watch?v=agtPAiymbsI) — Raw caption JSON not fetched
-- [ ] `4sANtyJ0l1Y` | - | - | [Interaction with Prof. Mrs. Pushpa Dixit, Bilaspur](https://www.youtube.com/watch?v=4sANtyJ0l1Y) — Raw caption JSON not fetched
-- [ ] `vcYbaMDuuMI` | - | - | [Interaction with Mr. HNLN. Simha & Shri N, Gopala Swamy, Ex-CEC](https://www.youtube.com/watch?v=vcYbaMDuuMI) — Raw caption JSON not fetched
-- [ ] `2D8iUS8t-BA` | - | - | [Interaction with Gautam Patel, Ex-Chairman, Gujarat Sanskrit Academy](https://www.youtube.com/watch?v=2D8iUS8t-BA) — Raw caption JSON not fetched
-- [ ] `tROLHY5GqUM` | - | - | [Interaction with HH Shri Madhava Priya Das Swamiji, Gujarat](https://www.youtube.com/watch?v=tROLHY5GqUM) — Raw caption JSON not fetched
-- [ ] `XKJmSyyRPB0` | - | - | [Interaction with HH Shri Sugunendra Tirtha Swamiji of Puttige Mutt](https://www.youtube.com/watch?v=XKJmSyyRPB0) — Raw caption JSON not fetched
-- [ ] `70ERTjuXudY` | - | - | [Interaction with  H.H. Satyatma Teertha Swamiji, Utharadi Mutt](https://www.youtube.com/watch?v=70ERTjuXudY) — Raw caption JSON not fetched
-- [ ] `6mEFSrancdE` | - | - | [06 तिरुप्पावै (Tiruppāvai)](https://www.youtube.com/watch?v=6mEFSrancdE) — Raw caption JSON not fetched
-- [ ] `Ed0mDFHpyUI` | - | - | [62. Manuscripts Nandinagari - Dr.A.V.Nagasampige](https://www.youtube.com/watch?v=Ed0mDFHpyUI) — Raw caption JSON not fetched
-- [ ] `dtclJOEc3KQ` | - | - | [61. Manuscriptology - Grantha Script - Dr.Krishnamachari](https://www.youtube.com/watch?v=dtclJOEc3KQ) — Raw caption JSON not fetched
-- [ ] `OowNZ7A0jU4` | - | - | [60. About Kalā - Dr.P.Ramanujan](https://www.youtube.com/watch?v=OowNZ7A0jU4) — Raw caption JSON not fetched
-- [ ] `RgdmYHgjxKE` | - | - | [59. Dhvani Theory - Prof. Shivji Upadhyaya](https://www.youtube.com/watch?v=RgdmYHgjxKE) — Raw caption JSON not fetched
-- [ ] `2BkuupPb7mQ` | - | - | [58. Dvaita Vedanta - Gita Prasthana - Prof. A. Haridas Bhat](https://www.youtube.com/watch?v=2BkuupPb7mQ) — Raw caption JSON not fetched
-- [ ] `P06GBpzChpI` | - | - | [57. Dvaitha Vedanta - Vishnu-Tatva-Vinirnaya + Discussion - Prof. K.T. Pandurangi](https://www.youtube.com/watch?v=P06GBpzChpI) — Raw caption JSON not fetched
-- [ ] `Ey83m51bbi8` | - | - | [56. Dvaita Vedanta + Discussion -   Sutra Prasthana - Prof. D. Prahladachary](https://www.youtube.com/watch?v=Ey83m51bbi8) — Raw caption JSON not fetched
-- [ ] `G-IXy5sJ87s` | - | - | [55. Dvaita Vedanta - Upanishad Prasthana + Discussion -Sri.A.V.Nagasampige](https://www.youtube.com/watch?v=G-IXy5sJ87s) — Raw caption JSON not fetched
-- [ ] `J81v47JxLNA` | - | - | [51. Tatva Muktakalapa + Disussion - Dr.V.Vasudevan](https://www.youtube.com/watch?v=J81v47JxLNA) — Raw caption JSON not fetched
-- [ ] `zN7bR4Of9-0` | - | - | [54. Advaita Vedanta - Gita Prasthana - Shri. Pradeepa N](https://www.youtube.com/watch?v=zN7bR4Of9-0) — Raw caption JSON not fetched
-- [ ] `My3hb8a3nXM` | - | - | [53. Advaita Vedanta - Sutra Prasthana - Shri.Keshava Avadhani](https://www.youtube.com/watch?v=My3hb8a3nXM) — Raw caption JSON not fetched
-- [ ] `ObuxgnZxBdU` | - | - | [52. Advaita Vedanta - Upanishad prasthana + Discussion - Shri.Advayanandendra Sarasvati Swamiji](https://www.youtube.com/watch?v=ObuxgnZxBdU) — Raw caption JSON not fetched
-- [ ] `EORXDxxr2vw` | - | - | [50. Siddhitrayam + Disussion - Dr. V. Vasudevan](https://www.youtube.com/watch?v=EORXDxxr2vw) — Raw caption JSON not fetched
-- [ ] `y--DU431tnA` | - | - | [49. Sri Bhashyam + Adhikarana Saravali: Sri.Perukkaranai Chakravarthyachar](https://www.youtube.com/watch?v=y--DU431tnA) — Raw caption JSON not fetched
-- [ ] `S81gV2fUubE` | - | - | [05 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | ऐन्दाम् पत्तु (Fifth Centum)](https://www.youtube.com/watch?v=S81gV2fUubE) — Raw caption JSON not fetched
-- [ ] `eR61fmxdYSM` | - | - | [48. Satadushani - V.Vedanta Shastra - Mahamahopadhyaya Sri.V.Srivatsankachar](https://www.youtube.com/watch?v=eR61fmxdYSM) — Raw caption JSON not fetched
-- [ ] `WOsPBaEZzgU` | - | - | [47. Concept of 'Buddhi' in Vishishtadvaita - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=WOsPBaEZzgU) — Raw caption JSON not fetched
-- [ ] `08kBxGAU0w8` | - | - | [46. Prabhakara Mimamsa + Discussion - Prof K.T.Pandurangi](https://www.youtube.com/watch?v=08kBxGAU0w8) — Raw caption JSON not fetched
-- [ ] `f6rrEVNDLFI` | - | - | [Bhatta Rahasyam - Mani Dravid](https://www.youtube.com/watch?v=f6rrEVNDLFI) — Raw caption JSON not fetched
-- [ ] `V8BF_DUDpN4` | - | - | [44. Definition of Dharma in Mimamsa Paduka - Prof.N.R.Srinivasan](https://www.youtube.com/watch?v=V8BF_DUDpN4) — Raw caption JSON not fetched
-- [ ] `lsix2AqPgPY` | - | - | [43. Overview of Mimamsa Shastra - Sri. Srivatsankachar](https://www.youtube.com/watch?v=lsix2AqPgPY) — Raw caption JSON not fetched
-- [ ] `mbWJRQY2KGI` | - | - | [42. About Apurva in Mimamsa - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=mbWJRQY2KGI) — Raw caption JSON not fetched
-- [ ] `211Mj9snqmE` | - | - | [41. Nyaya Pakshata + Discussion - Dr. Satchidananda Mishra](https://www.youtube.com/watch?v=211Mj9snqmE) — Raw caption JSON not fetched
-- [ ] `S5D4zBcAk6U` | - | - | [40. Nyaya Pakshata - Dr. RajaRam Sukla](https://www.youtube.com/watch?v=S5D4zBcAk6U) — Raw caption JSON not fetched
-- [ ] `vWDPcLyYSx8` | - | - | [04 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | नाऩ्गाम् पत्तु (Fourth Centum)](https://www.youtube.com/watch?v=vWDPcLyYSx8) — Raw caption JSON not fetched
-- [ ] `oghanwqdkQ4` | - | - | [39. Vyapti Vada - Prof. Vasishtha Tripathi](https://www.youtube.com/watch?v=oghanwqdkQ4) — Raw caption JSON not fetched
-- [ ] `LnEYdG_7lY4` | - | - | [37. Nyaya Kusumanjali + Q&A (Discussion) Dr.V.Vasudevan](https://www.youtube.com/watch?v=LnEYdG_7lY4) — Raw caption JSON not fetched
-- [ ] `ASHHVo7wOqU` | - | - | [38. Pracina-Nyaya + Discussion - PanditaRatna.Sri.K.S.Varadacharya](https://www.youtube.com/watch?v=ASHHVo7wOqU) — Raw caption JSON not fetched
-- [ ] `EgSV1S_Lauo` | - | - | [36. On Meaning of Injunction 'Vidhi' - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=EgSV1S_Lauo) — Raw caption JSON not fetched
-- [ ] `IsW2sulunqw` | - | - | [35. Nyaya Parishudhi + Discussion - Mahamahopadhyaya Sri.V.Srivatsankachar](https://www.youtube.com/watch?v=IsW2sulunqw) — Raw caption JSON not fetched
-- [ ] `sbyzsE2r2Rs` | - | - | [34. VyutpattiVada + Discussion - Prof. D. Prahladachary](https://www.youtube.com/watch?v=sbyzsE2r2Rs) — Raw caption JSON not fetched
-- [ ] `suUFvzP5GEo` | - | - | [33. Gadadhari Avayava + Discussion - Prof. A. Haridas Bhat](https://www.youtube.com/watch?v=suUFvzP5GEo) — Raw caption JSON not fetched
-- [ ] `YOrFTWWklhM` | - | - | [03 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | मूऩ्ऱाम् पत्तु (Third Centum)](https://www.youtube.com/watch?v=YOrFTWWklhM) — Raw caption JSON not fetched
-- [ ] `Klkb6sFczWE` | - | - | [31. SankhyaKarika - Prof.P.M.Patnaik](https://www.youtube.com/watch?v=Klkb6sFczWE) — Raw caption JSON not fetched
-- [ ] `fD-4L2hKC8A` | - | - | [About Yoga Sutras - Dr.P.Ramanujan](https://www.youtube.com/watch?v=fD-4L2hKC8A) — Raw caption JSON not fetched
-- [ ] `Rlry2kqtbcE` | - | - | [32. Yoga Sutras - Dr.P.Ramanujan](https://www.youtube.com/watch?v=Rlry2kqtbcE) — Raw caption JSON not fetched
-- [ ] `TtHtVWyH8fg` | - | - | [30. BrahmaVidya - Dr.P.Ramanujan](https://www.youtube.com/watch?v=TtHtVWyH8fg) — Raw caption JSON not fetched
-- [ ] `3hsZ9x_gcYw` | - | - | [28. Apastamba Grhya Sutra - Sri.Kirana Avadhani](https://www.youtube.com/watch?v=3hsZ9x_gcYw) — Raw caption JSON not fetched
-- [ ] `CB35WUz0RxQ` | - | - | [27. Apastamba Paribhasha Sutra + Discussion  - Sri. AsvathaNarayana Avadhani](https://www.youtube.com/watch?v=CB35WUz0RxQ) — Raw caption JSON not fetched
-- [ ] `L-trv0j3x-k` | - | - | [02 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | इरण्डाम् पत्तु (Second Centum)](https://www.youtube.com/watch?v=L-trv0j3x-k) — Raw caption JSON not fetched
-- [ ] `QHUR_sM9Nm8` | - | - | [26. Apastamba Dharma Sutra + Discussion - Sri. Aruna Avadhani](https://www.youtube.com/watch?v=QHUR_sM9Nm8) — Raw caption JSON not fetched
-- [ ] `BhhpKVZckDQ` | - | - | [25. Live Recording of Pratar Agnihotra + Darseshti](https://www.youtube.com/watch?v=BhhpKVZckDQ) — Raw caption JSON not fetched
-- [ ] `0KIj4Gr3TWk` | - | - | [24. Live Recording of Sayam Doha + Agnihotra - Ananth Narayana Somayaji](https://www.youtube.com/watch?v=0KIj4Gr3TWk) — Raw caption JSON not fetched
-- [ ] `YFrCs8ALQto` | - | - | [23. Vyakaranam - Idagama - Dr.(Mrs.) Pushpa Dixit](https://www.youtube.com/watch?v=YFrCs8ALQto) — Raw caption JSON not fetched
-- [ ] `BFCpMMFb4CY` | - | - | [22. Vyakaranam - Sarvadhatuke yak - Prof.ST Nagaraj](https://www.youtube.com/watch?v=BFCpMMFb4CY) — Raw caption JSON not fetched
-- [ ] `gvvIrCXYrGI` | - | - | [21. Vyakarana - yadagamaâ Paribhasha - Dr. Ram Manohar Mishra](https://www.youtube.com/watch?v=gvvIrCXYrGI) — Raw caption JSON not fetched
-- [ ] `F9__gyG-oZw` | - | - | [20. Vyakarana Samasa -  Prof. Purushottama Tripathi](https://www.youtube.com/watch?v=F9__gyG-oZw) — Raw caption JSON not fetched
-- [ ] `h8gv6wtOdUU` | - | - | [01 पॆरियाऴ्वार् तिरुमॊऴि (Periyāẕvār Tirumoẕi) | मुदऱ् पत्तु (First Centum)](https://www.youtube.com/watch?v=h8gv6wtOdUU) — Raw caption JSON not fetched
-- [ ] `Nxcz3hYKv3w` | - | - | [19. Vyakarana Dhatvarthas - Prof. Ram Yatna Sukla](https://www.youtube.com/watch?v=Nxcz3hYKv3w) — Raw caption JSON not fetched
-- [ ] `Xsi89OHkdS0` | - | - | [18. Unadi' Section and Panini's grammer - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=Xsi89OHkdS0) — Raw caption JSON not fetched
-- [ ] `c9t0t9SQa9o` | - | - | [17. Vyakarana Introduction - Panditaraja Prof.N.T.Srinivasa Iyengar](https://www.youtube.com/watch?v=c9t0t9SQa9o) — Raw caption JSON not fetched
-- [ ] `66sa5kmp7vs` | - | - | [16. Vyakarana Shastra as Vedanga - Mahamahopadhyaya Sri.V.Srivatsankachar](https://www.youtube.com/watch?v=66sa5kmp7vs) — Raw caption JSON not fetched
-- [ ] `HKvrybzWxwM` | - | - | [15. Modern Maths Concepts in Vedangas - Prof. Dr. V. Kannan](https://www.youtube.com/watch?v=HKvrybzWxwM) — Raw caption JSON not fetched
-- [ ] `l78ri8xY9vs` | - | - | [14. Lakshana Grantha of Samaveda + Discussion - Sri.MuraliKrishna Srouti](https://www.youtube.com/watch?v=l78ri8xY9vs) — Raw caption JSON not fetched
-- [ ] `7eOrsDWVB5M` | - | - | [13. VedaVikrtis , Veda Bhashya + Discussion - Dr.A.S.Venkatanathan](https://www.youtube.com/watch?v=7eOrsDWVB5M) — Raw caption JSON not fetched
-- [ ] `i24RSM4nB40` | - | - | [12. Krishna Yajurveda Bhashya - Jayadi Mantra + Discussion - Prof.ST Nagaraj](https://www.youtube.com/watch?v=i24RSM4nB40) — Raw caption JSON not fetched
-- [ ] `i9JJyzkNNFw` | - | - | [11. Importance of Veda Bhashya + Discussion - Dr. R. Krishnamurthy Shastri](https://www.youtube.com/watch?v=i9JJyzkNNFw) — Raw caption JSON not fetched
-- [ ] `_2JaelvV4Bc` | - | - | [10. Veda Samrakshanam + Discussion - Ghanapati Vidwan U.Ve.Satakopacharya Swami](https://www.youtube.com/watch?v=_2JaelvV4Bc) — Raw caption JSON not fetched
-- [ ] `AjUo46WEfZE` | - | - | [9. Krishna Yajur Veda Bhashya Comparison - Dr. SowriRajan](https://www.youtube.com/watch?v=AjUo46WEfZE) — Raw caption JSON not fetched
-- [ ] `jniPLfMlPQU` | - | - | [08. Veda Mahima - Prof. Dr. V. Kannan](https://www.youtube.com/watch?v=jniPLfMlPQU) — Raw caption JSON not fetched
-- [ ] `Rr9-cNCgrAA` | - | - | [07. About Sukla YajurVeda + Discussion - Brahmasri. Parasurama Ghanapathi](https://www.youtube.com/watch?v=Rr9-cNCgrAA) — Raw caption JSON not fetched
-- [ ] `dEV8Zuepyqk` | - | - | [06. About Sukla YajurVeda Study + Discussion - Sri. VijayaRaghava Ghanapathi](https://www.youtube.com/watch?v=dEV8Zuepyqk) — Raw caption JSON not fetched
-- [ ] `VakvFcyudeM` | - | - | [05. About RigVeda and 'Veda-Paada-Stava' + Discussion           Sri. S V Sham Bhatta](https://www.youtube.com/watch?v=VakvFcyudeM) — Raw caption JSON not fetched
-- [ ] `xcgwa9w4T_U` | - | - | [04.Main qualificand in 'Shabda-Bodha - Prof.N.S.Ramanuja Tatacharya](https://www.youtube.com/watch?v=xcgwa9w4T_U) — Raw caption JSON not fetched
-- [ ] `gwEIPjuCwzY` | - | - | [03. Manuscript Processing - Dr. P. Ramanujan](https://www.youtube.com/watch?v=gwEIPjuCwzY) — Raw caption JSON not fetched
-- [ ] `2jsORohO11M` | - | - | [03. Manuscript Processing - Dr. P. Ramanujan](https://www.youtube.com/watch?v=2jsORohO11M) — Raw caption JSON not fetched
-- [ ] `g6i9bbTvDeA` | - | - | [02. Vedic Processing - Dr. P. Ramanujan](https://www.youtube.com/watch?v=g6i9bbTvDeA) — Raw caption JSON not fetched
-- [ ] `JQTrREAan5A` | - | - | [01. Introduction to Tarkshya - Dr. P. Ramanujan](https://www.youtube.com/watch?v=JQTrREAan5A) — Raw caption JSON not fetched
-- [ ] `AuS3Re0QJ0k` | - | - | [Sri U.Ve. Parankusachar Satamana Utsavam - 19/01/2005](https://www.youtube.com/watch?v=AuS3Re0QJ0k) — Raw caption JSON not fetched
-- [ ] `t0Fepvnsmbs` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 13 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=t0Fepvnsmbs) — Raw caption JSON not fetched
-- [ ] `b5RkMVanPpM` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 12 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=b5RkMVanPpM) — Raw caption JSON not fetched
-- [ ] `uhBh1CX7D1E` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 11 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=uhBh1CX7D1E) — Raw caption JSON not fetched
-- [ ] `wl4Y4z0iA0M` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 10 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=wl4Y4z0iA0M) — Raw caption JSON not fetched
-- [ ] `ik7YIHW0R6M` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 9 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=ik7YIHW0R6M) — Raw caption JSON not fetched
-- [ ] `QVG9UR9UkS0` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 8 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=QVG9UR9UkS0) — Raw caption JSON not fetched
-- [ ] `HEooqQey5IY` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 7 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=HEooqQey5IY) — Raw caption JSON not fetched
-- [ ] `wspcPoGrGhA` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 6 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=wspcPoGrGhA) — Raw caption JSON not fetched
-- [ ] `mSK3jOcDPmc` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 5 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=mSK3jOcDPmc) — Raw caption JSON not fetched
-- [ ] `PPoxqS3w3cI` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 4 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=PPoxqS3w3cI) — Raw caption JSON not fetched
-- [ ] `j0RyoMgCaVs` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 3 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=j0RyoMgCaVs) — Raw caption JSON not fetched
-- [ ] `DeEMvWJx9Q0` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 2 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=DeEMvWJx9Q0) — Raw caption JSON not fetched
-- [ ] `H1k_g68D_Qg` | - | - | [Kumarasambhavam - Canto 5 | Lesson - 1 | Prof. K.S. Kannan](https://www.youtube.com/watch?v=H1k_g68D_Qg) — Raw caption JSON not fetched
-- [ ] `YW6zVK09Rno` | - | - | [Vedic maps by Sri. Rajagopal Sreenivasan](https://www.youtube.com/watch?v=YW6zVK09Rno) — Raw caption JSON not fetched
-- [ ] `1U66S7U9lBw` | - | - | [About PIVS website by Sri S.R. Rangarajan, Principal Engineering Manager, Microsoft](https://www.youtube.com/watch?v=1U66S7U9lBw) — Raw caption JSON not fetched
-- [ ] `yDX9stpvRSs` | - | - | [Vaidika Vyakarana prakriya by Chi. Vedangah](https://www.youtube.com/watch?v=yDX9stpvRSs) — Raw caption JSON not fetched
-- [ ] `ScThD7e1Dpk` | - | - | [Vedic tables by Chi. Vishnuvardhan](https://www.youtube.com/watch?v=ScThD7e1Dpk) — Raw caption JSON not fetched
-- [ ] `rjTn_ubz2N0` | - | - | [Introduction to Sukla Yajurveda Lakshana grantha-s by Sri. U.Ve. Orathi R. Srinivasan, Chennai](https://www.youtube.com/watch?v=rjTn_ubz2N0) — Raw caption JSON not fetched
-- [ ] `D1BPrVv2p1s` | - | - | [About Rigveda Samhita Vaidika Vyakarana prakriya book published by PIVS - Sri P. Aniruddhan, PIVS](https://www.youtube.com/watch?v=D1BPrVv2p1s) — Raw caption JSON not fetched
-- [ ] `0ukcQRErRG4` | - | - | [Shubhashamsana by Dr. Sri. Vamshi Krishna Ghanapaathi](https://www.youtube.com/watch?v=0ukcQRErRG4) — Raw caption JSON not fetched
-- [ ] `Gf5H0PWS-yw` | - | - | [Samaveda and Sangeeta by Sri. U.Ve. N. Viraraghavacharya (Pattanna) Swami, Shree Parashara Gurukulam](https://www.youtube.com/watch?v=Gf5H0PWS-yw) — Raw caption JSON not fetched
-- [ ] `HhX-7kGOV8U` | - | - | [Introduction to Samaveda Lakshana grantha-s by Sri. Ganesan Srauti, Tirupati](https://www.youtube.com/watch?v=HhX-7kGOV8U) — Raw caption JSON not fetched
-- [ ] `K8cV3LitbKo` | - | - | [Introduction to Rigveda Lakshana grantha-s by Sri. R. Subramanian Ghanapathi, Tirichy](https://www.youtube.com/watch?v=K8cV3LitbKo) — Raw caption JSON not fetched
-- [ ] `HTzNLl9QkWw` | - | - | [Introduction to Starting an Innovative academic program for Vedic Enthusiasts by Dr. P. Ramanujachar](https://www.youtube.com/watch?v=HTzNLl9QkWw) — Raw caption JSON not fetched
-- [ ] `qd2evr_VzJI` | - | - | [About PIVS(All Languages)](https://www.youtube.com/watch?v=qd2evr_VzJI) — Raw caption JSON not fetched
-- [ ] `R9GNXFnYqtk` | - | - | [TYS - 2.3.1 (क) - लोट् प्रथमपुरुषे प्रयोगाः , 2.3.1 (ख) - त्रिषु वचनेषु त्रिषु पुरुषेषु लोट्](https://www.youtube.com/watch?v=R9GNXFnYqtk) — Raw caption JSON not fetched
-- [ ] `9mrW2wpkvFM` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 2.3.1 - [ आज्ञा प्रार्थनादिषु अर्थेषु लोट् ] लोट् मध्यमपुरुषे](https://www.youtube.com/watch?v=9mrW2wpkvFM) — Raw caption JSON not fetched
-- [ ] `nZ2lHssj46g` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 2.2.8 - पाठयति इत्यादीनि - कानिचित् ण्यन्तक्रियापदानि](https://www.youtube.com/watch?v=nZ2lHssj46g) — Raw caption JSON not fetched
-- [ ] `JHtApNjKqMI` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः 2.1.6 - अकारान्तनपुंसकलिङ्गशब्दानां त्रिषु वचनेषु द्वितीयाप्रयोगाः](https://www.youtube.com/watch?v=JHtApNjKqMI) — Raw caption JSON not fetched
-- [ ] `Ek3Qri5QbuM` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः (द्वितीयः स्तबकः) - 2.1.2 - कुत्र गच्छन्ति ?](https://www.youtube.com/watch?v=Ek3Qri5QbuM) — Raw caption JSON not fetched
-- [ ] `HT39NoQzcUg` | - | - | [TYS -  स्वाध्यायः वाक्यव्यवहारः 1.6.6 - मि / वः / मः & 1.6.7 - वर्त्तमानकाले मध्यमपुरुषे क्रियापदानि](https://www.youtube.com/watch?v=HT39NoQzcUg) — Raw caption JSON not fetched
-- [ ] `2LEwYKVfYIw` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.6.5 - असि / स्थः / स्थ ।](https://www.youtube.com/watch?v=2LEwYKVfYIw) — Raw caption JSON not fetched
-- [ ] `_A92BgfFmx0` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.6.4 - त्वम् / युवाम् / यूयम् ।](https://www.youtube.com/watch?v=_A92BgfFmx0) — Raw caption JSON not fetched
-- [ ] `DCvvmHLpbcg` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.6.2 - अहम् / आवाम् / वयम् ।](https://www.youtube.com/watch?v=DCvvmHLpbcg) — Raw caption JSON not fetched
-- [ ] `E4EKcNrOXMU` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.6.1 - अहम् / त्वम् ।](https://www.youtube.com/watch?v=E4EKcNrOXMU) — Raw caption JSON not fetched
-- [ ] `9UtGMEORSSw` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.5.3 - वर्तमानकाले प्रथमपुरुषे वचनत्रयम् ।](https://www.youtube.com/watch?v=9UtGMEORSSw) — Raw caption JSON not fetched
-- [ ] `1Od_Efth-ok` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.4.3 - कः अस्ति / कौ स्तः / के सन्ति](https://www.youtube.com/watch?v=1Od_Efth-ok) — Raw caption JSON not fetched
-- [ ] `lLVtFw2CKr4` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.4.1 - किम् / आम् / न](https://www.youtube.com/watch?v=lLVtFw2CKr4) — Raw caption JSON not fetched
-- [ ] `YTUBRZV9B3Q` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.3.6 - एषः / एतौ / एते। एषा / एते / एताः । एतत् /एते/एतानि](https://www.youtube.com/watch?v=YTUBRZV9B3Q) — Raw caption JSON not fetched
-- [ ] `SNlJv9irjkA` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.3.1 - कः / कौ / के](https://www.youtube.com/watch?v=SNlJv9irjkA) — Raw caption JSON not fetched
-- [ ] `n5QE9VUt2So` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः -  1.2.3 - प्रश्नः0 एतत्/ तत् किम् ? उ0 एतत्  - तत्](https://www.youtube.com/watch?v=n5QE9VUt2So) — Raw caption JSON not fetched
-- [ ] `I8FIVrisU8w` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः -  1.2.2 - प्रश्नः. एषा/ सा का ? उ.. एषा सा](https://www.youtube.com/watch?v=I8FIVrisU8w) — Raw caption JSON not fetched
-- [ ] `vhK5JrZfjnY` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.1.3 - एतत् / तत्](https://www.youtube.com/watch?v=vhK5JrZfjnY) — Raw caption JSON not fetched
-- [ ] `_c9bvQE-D6s` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.1.2 (क,ख) - एषा / सा](https://www.youtube.com/watch?v=_c9bvQE-D6s) — Raw caption JSON not fetched
 - [ ] `Bn85Brc8JBQ` | - | - | [Bn85Brc8JBQ](https://www.youtube.com/watch?v=Bn85Brc8JBQ) — Raw caption JSON not fetched
 - [ ] `eBe2EsNiVVs` | - | - | [eBe2EsNiVVs](https://www.youtube.com/watch?v=eBe2EsNiVVs) — Raw caption JSON not fetched
 
-## Too short / stub caption (2)
+## Too short / stub caption (5)
 
 - [ ] `8g9uPk8bmf0` | - | 3:26 | [Part 3 - Rama, Krishna Kalki Incarnations As per Śukla yajurveda](https://www.youtube.com/watch?v=8g9uPk8bmf0) — en: only 7 real words
 - [ ] `ZTaSB9HjHNs` | - | 1:03 | [Part 1 - Overview](https://www.youtube.com/watch?v=ZTaSB9HjHNs) — en: only 3 real words
+- [ ] `9mrW2wpkvFM` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 2.3.1 - [ आज्ञा प्रार्थनादिषु अर्थेषु लोट् ] लोट् मध्यमपुरुषे](https://www.youtube.com/watch?v=9mrW2wpkvFM) — en: only 5 real words
+- [ ] `2LEwYKVfYIw` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.6.5 - असि / स्थः / स्थ ।](https://www.youtube.com/watch?v=2LEwYKVfYIw) — en: only 4 real words
+- [ ] `_A92BgfFmx0` | - | - | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.6.4 - त्वम् / युवाम् / यूयम् ।](https://www.youtube.com/watch?v=_A92BgfFmx0) — en: only 4 real words
 
-## Transcripts disabled on YouTube (27)
+## Transcripts disabled on YouTube (45)
 
 - [ ] `drUksojTiJQ` | - | 2:36:44 | [INNOVATIVE VEDIC LEARNING COURSE (IVLC) Inauguration - 22.01.2024](https://www.youtube.com/watch?v=drUksojTiJQ) — TranscriptsDisabled
 - [ ] `shF_LVHxn4U` | - | 6:40 | [Part 3 - Invatriable Concomitance,5 Definitions, Fidelity, Valid Cause](https://www.youtube.com/watch?v=shF_LVHxn4U) — TranscriptsDisabled
@@ -1165,4 +1110,22 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `iNc7uEBDMdQ` | - | 1:13 | [TYS -  स्वाध्यायः - वाक्यव्यवहारः - 1.5.2 - करोति](https://www.youtube.com/watch?v=iNc7uEBDMdQ) — TranscriptsDisabled
 - [ ] `j1Qu4LUySdQ` | - | 12:10 | [Aanandamayadhikarana  - Sri.U.Ve.Narayanan Swamy - Badri (U. Ve. Sohattur  Swami's Kumarar)](https://www.youtube.com/watch?v=j1Qu4LUySdQ) — TranscriptsDisabled
 - [ ] `pQyNtbdbNh4` | - | 23:24 | [44th Mukkur Azhagiya Singar - Karunyam - Sri. U.Ve.Oratti.Sridharachar Swamy](https://www.youtube.com/watch?v=pQyNtbdbNh4) — TranscriptsDisabled
+- [ ] `ohRtQHkxJj8` | - | 1:12:24 | [Tiruppavai 23 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=ohRtQHkxJj8) — TranscriptsDisabled
+- [ ] `LMJ25bnP_Fk` | - | 1:19:01 | [Tiruppavai 14 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=LMJ25bnP_Fk) — TranscriptsDisabled
+- [ ] `JSTwmlLm_3o` | - | 1:06:57 | [Tiruppavai 11 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=JSTwmlLm_3o) — TranscriptsDisabled
+- [ ] `3wTB_1Rg-C0` | - | 1:08:03 | [Tiruppavai 09 - Sri. U. Ve. Sohattur Dr.P.Ramanujachar Swami, PIVS](https://www.youtube.com/watch?v=3wTB_1Rg-C0) — TranscriptsDisabled
+- [ ] `_v0_qPvb_O0` | - | 5:13 | [Souvenir release and HH 46th Jeer Anugraham](https://www.youtube.com/watch?v=_v0_qPvb_O0) — TranscriptsDisabled
+- [ ] `ba3psxRT4IE` | - | 44:43 | [Brahmasri. Venkatesan Avadhani - Importance of Yajna Adhyayan - Session 2 ( USE HEADPHONE )](https://www.youtube.com/watch?v=ba3psxRT4IE) — TranscriptsDisabled
+- [ ] `bpQZOppO6V8` | - | 21:34 | [Acharya Paduka Aradhanam](https://www.youtube.com/watch?v=bpQZOppO6V8) — TranscriptsDisabled
+- [ ] `cmiLVY7ig8M` | - | 1:08:41 | [Tirumanjanam](https://www.youtube.com/watch?v=cmiLVY7ig8M) — TranscriptsDisabled
+- [ ] `fbu3Tbm_gGs` | - | 6:34 | [Importance of UbhayaVedanta - Sri U Ve Orathi Srinivasachar](https://www.youtube.com/watch?v=fbu3Tbm_gGs) — TranscriptsDisabled
+- [ ] `XYt2PYG8l0E` | - | 54:48 | [Panaka Aradhanam](https://www.youtube.com/watch?v=XYt2PYG8l0E) — TranscriptsDisabled
+- [ ] `zdbuSZqsgUo` | - | 10:33 | [Importance of UbhayaVedanta - Sri U Ve  Sogathoor Ramanujachar (Presentation)](https://www.youtube.com/watch?v=zdbuSZqsgUo) — TranscriptsDisabled
+- [ ] `Jf5KFYXMrEY` | - | 14:58 | [Interaction with Shri B.N. Vijay Kumar, Honable MLA , Karnataka](https://www.youtube.com/watch?v=Jf5KFYXMrEY) — TranscriptsDisabled
+- [ ] `agtPAiymbsI` | - | 14:58 | [Interaction with  Shri B.N. Vijay Kumar, Honable MLA , Karnataka](https://www.youtube.com/watch?v=agtPAiymbsI) — TranscriptsDisabled
+- [ ] `4sANtyJ0l1Y` | - | 2:20 | [Interaction with Prof. Mrs. Pushpa Dixit, Bilaspur](https://www.youtube.com/watch?v=4sANtyJ0l1Y) — TranscriptsDisabled
+- [ ] `vcYbaMDuuMI` | - | 5:56 | [Interaction with Mr. HNLN. Simha & Shri N, Gopala Swamy, Ex-CEC](https://www.youtube.com/watch?v=vcYbaMDuuMI) — TranscriptsDisabled
+- [ ] `tROLHY5GqUM` | - | 1:27 | [Interaction with HH Shri Madhava Priya Das Swamiji, Gujarat](https://www.youtube.com/watch?v=tROLHY5GqUM) — TranscriptsDisabled
+- [ ] `XKJmSyyRPB0` | - | 3:26 | [Interaction with HH Shri Sugunendra Tirtha Swamiji of Puttige Mutt](https://www.youtube.com/watch?v=XKJmSyyRPB0) — TranscriptsDisabled
+- [ ] `TtHtVWyH8fg` | - | 21:10 | [30. BrahmaVidya - Dr.P.Ramanujan](https://www.youtube.com/watch?v=TtHtVWyH8fg) — TranscriptsDisabled
 
