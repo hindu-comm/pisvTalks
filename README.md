@@ -3,11 +3,13 @@
 - **YouTube:** https://www.youtube.com/@parankushacharinstituteofvedic
 - **Archive.org audio:** https://archive.org/details/pisvTalks
 - **Podcast RSS:** https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/auto-built-feeds/ta/pisvTalks.rss
-- **Reliable transcripts archived:** **57** / **1255** (see [MISSING.md](MISSING.md) for **1198** pending ASR)
+- **Reliable transcripts archived:** **120** / **1255** (see [MISSING.md](MISSING.md) for **1135** pending ASR)
 
 ## Folders
 
 | Folder | Transcripts |
 |---|---:|
-| `part_01` | 57 |
+| `part_01` | 58 |
+| `part_02` | 54 |
+| `part_03` | 8 |
 

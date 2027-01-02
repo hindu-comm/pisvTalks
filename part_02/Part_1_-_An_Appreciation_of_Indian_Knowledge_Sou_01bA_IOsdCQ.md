@@ -1,0 +1,27 @@
++++
+title = "Part 1 - An Appreciation of Indian Knowledge Sources"
++++
+
+Source: [YouTube (pisvTalks)](https://www.youtube.com/watch?v=01bA_IOsdCQ)
+Duration: 9:57
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:00]] and this of course not all of them are necessary some might be known to some people some might ask you but it just has I only summarize but this will be shared so that someone who is interested in more deeper discussion we could do that okay okay the first point of course is the word Yana is used to distinguish someone who has knowledge someone who is sentient someone is conscious again someone who is not able to some species which are not able to distinguish between good and bad so the sloka goes like this is General animals and human beings are being compiled in this and one which has a special faculty of discrimination knowing good and bad and then
+
+[[1:10]] choosing the good against the bad or leaving out the back that specifically is unique to the humans if one does not have this faculty will be developed he becomes as good as an animal or non-human for sure okay this is one slogan this is just to make out eating sleeping getting afraid or procreating these are common across all species but what actually distinguishes humans is discrimination knowledge discussion analysis Etc so this is just the kind of is saying which is fine to be aware of what you should be and what is worth in life next of course is in kind of various situations this gives you another personality to you another aspective to you
+
+[[2:14]] apart from the normal visible Roper education knowledge wisdom itself is another aspect of a person which makes him more useful to society and himself which of course is not visible because it is not visible it can't be stolen but this is guptam means protected this is safe safe and hidden pressure is one way of looking at Vijaya video one can achieve various Pleasures in life yes happiness what separates a teacher from a student could feel that a teacher is expected to have higher knowledge more of applications more of foreign
+
+[[3:43]] it also has a Divine angle a person can become more noble or more useful if he was to if he choose us to uh there is another if all other things are equal that's why ability wise common Behavior wise education would make a person more preferable s foreign
+
+[[4:55]] then of course there was another slogan which says the pronunciation is also important Sanskrit of course makes us be more precise more clear about what we want to convey so even if not purchase learn grammar has to be learned so that we convey our feelings better that is what the slogan says much at least minimal you study the grammar of the language grammar meaning how much is necessary to use for precise communication in all these three sets of words sir and share if they are entertained the meaning change drastically it is important that we have clear as to what we want to convey and use the proper words to convey means all your peace
+
+[[6:00]] so instead of saying somebody is knows everything if you would say shuttle away then it would be he hardly knows anything similarly means one small relatives if a person uses it will be as low it's a set of dots rather than relatives one time chakra means so it should not be interchange so this is just to stress arms clear and precise communication and most of our knowledge activities require that we are clear in our minds we also clearly communicate what we have in our mind then of course the next slogan is it is even when you pass time that time pass itself if it is related to thinking about good and bad thinking about novel causes thinking about being useful
+
+[[7:11]] that makes the time well spent kavya shastra even for vinoba even for fun if this is taken then the intelligent people spend their time efficiently and usefully whereas those who do not care so much about knowledge can end up with other than the productive spending of time there could be you may have a lot of problems to discuss you may fall asleep and you may be quarreling with people if we want to avoid this or getting into such a situation it is better all the time to think about normal Concepts Noble things and how to be abuse the cell phone deserve and that comes only by knowing what is worth doing what should be avoided so yeah
+
+[[8:08]] then of course there is the word that I said karma is used it's not only Vidya Vidya Sana is what we are using that is basically to also say the knowledge that is acquired the wisdom that is resulting in applied for common good that is the basic idea foreign there is one thing any amount of knowledge intelligence is not useful unless it is helpful for self one day Society Humanity at last Dharma is one concept we are going to also discuss further so the vidyasana are also called as dharmasthanas Ana is that is related to knowledge is applying and actually conducting oneself the behavioral part that will make it clear that this person
+
+[[9:13]] is knowledgeable so the application map the theoretical aspects those are steps in the Indian systems generally we will understand Vidya in some sense whether knowledge has the same is the debatable dream used to earn knowledge for want of any other suitable work or at least a single word otherwise yes there could be differences between what different people understand from the word knowledge so this is roughly the end of the introduction yeah
